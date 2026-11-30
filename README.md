@@ -2491,16 +2491,25 @@ In a Nutshell:
 @AnitaH(```Why is searching an iterative process?```)
 
 @Susan_(```
-**Searching for research data rarely follows a straight line.** As researchers learn more about the available data, they often need to adjust and refine their approach. For this reason, the most effective search strategies are iterative. **Researchers continuously adapt their search terms, filters, and the resources they search** as they learn more about the available data.
-
+<p>
+**Searching for research data rarely follows a straight line.** 
+</p>
+<p>
+As researchers learn more about the available data, they often need to adjust and refine their approach. For this reason, the most effective search strategies are iterative. **Researchers continuously adapt their search terms, filters, and the resources they search** as they learn more about the available data.
+</p>
+<p>
 Researchers often:
-- test different keywords,
-- explore metadata,
-- apply and remove filters,
-- try alternative platforms,
-- discover new terminology during the search process.
-
+</p>
+<ul>
+  <li>test different keywords,</li>
+  <li>explore metadata,</li>
+  <li>apply and remove filters,</li>
+  <li>try alternative platforms,</li>
+  <li>discover new terminology during the search process.</li>
+</ul>
+<p>
 **Each search result can provide clues for improving the next search.**
+</p>
 ```)
 
 <!-- style="color: #AFCA0B; font-family: Arial; font-size: 1.5em;" -->
@@ -2514,39 +2523,7 @@ In a Nutshell:
 - Refining a search is a normal part of research data discovery.
 </section>
 
----
 
-## Bildverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-699888b3b742a.png` | Anita's head in an orange circle. Anita asks | Anita | U |
-| `images/file-69989fc2600f2.png` | Susan's head in a square frame. Susan explains | Susan explains | U |
-
----
-
-## Hinweisliste
-
-- **Platzhalter:** Keine.
-- **Fehlende Alt-Texte:** Keine.
-- **Unvollständige Texte:** Keine erkennbar.
-- **Korrekturvorschläge:** Keine offensichtlichen Rechtschreib- oder Grammatikfehler festgestellt.
-- **Unklare Persona-Zuordnungen:** Keine. Anita stellt die Frage, Susan gibt die Erklärung.
-- **Quizze:** Keine.
-- **Randomisierung:** Nicht relevant.
-- **Bildlizenzen:** Beide Bilder haben die Lizenzangabe `U` in der Quelle.
-
-
-<!--
-author:
-email:
-version: 1.0
-language: en-GB
-narrator:
-comment: Chapter 4.5 – Summary - Search strategies
-logo:
-license: CC BY 4.0
--->
 
 # 4.5 Summary - Search strategies
 
