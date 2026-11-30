@@ -2774,7 +2774,7 @@ The search still returns many results. Susan therefore applies metadata filters 
 - **Geographic region**: Europe
 - **Taxonomic group**: Coleoptera
 - **Resource type**: Dataset
-- **Basis of record**: Preserved specimen
+- **Basis of record**: Pre##served specimen
 - **Access**: Openly available
 
 Instead of adding more search terms, she uses the available metadata to focus on the most relevant records.
@@ -2801,18 +2801,16 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 <section>
 ![search icon (magnifying glass)](images/icon_search_winnie.jpg)<!-- width="10%"-->
 
-## Step 2: Search using keywords and phraseseywords and phrases list icon (bullet points) | Image Unbenannt | U |
+## Step 2: Search using keywords and phrasess and phraseseywords and phrases list icon (bullet points) | Image Unbenannt | U |
 | `images/file-6a6a158d697f1.jpg` | search icon (magnifying glass) | Image Unbenannt | U |
-| `images/file-6a6a15a6b02af.jpg` | almost-equal icon (wavey equal sign) | Image Unbenannt | U |
-|
-</section>
+| `images/file-6a6a15a6b02af.jpg` | almost-equal icon (wavey equal sign) | Image Unbena</section>
 
 
 {{3}}
 <section>
 ![almost-equal icon (wavey equal sign)](images/icon_similar_winnie.jpg)<!-- width="10%"-->
 
-## Step 3: Expand the search using synonyms and controlled vocabularies(wavey equal sign)](images/icon_similar_winnie.jpg)<!-- width="10%"-->
+## Step 3: Expand the search using synonyms and controlled vocabulariesnd controlled vocabularies(wavey equal sign)](images/icon_similar_winnie.jpg)<!-- width="10%"-->
 
 ## Step 3: Expand the search using synonyms and controlled vocabularies repetition icon (five arrows in a circle) | Image Unbenannt | U |
 
@@ -2824,13 +2822,14 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 - **Fehlende Alt-Texte:** Keine.
 - **Unvollständige Texte:** Keine erkennbar.
 - **Korrekturen:** Keine vorgenommen.
-- **Unklare Persona-Zuordnungen:** Keine. Die Persona Susan wurde im Fließtext genannt, aber nicht als H5P-Persona-Makro ausgezeichnet.
-- **Quizze:** Keine enthalten.
-- **Randomisierung:** Nicht zutreffend.
--</section>
+- **Unklare Persona-Zuordnungen:** Keine. Die Persona Susan wurde im </section>
 
 
 {{4}}
+<section>
+![icon of venn diagramm ("AND")](images/icon_venn_winnie.jpg)<!-- width="10%"-->
+
+## Step 4: Combine concepts using Boolean operators}
 <section>
 ![icon of venn diagramm ("AND")](images/icon_venn_winnie.jpg)<!-- width="10%"-->
 
@@ -2841,10 +2840,14 @@ license: CC BY 4.0
 
 # 4.5.3 Example 3: Collection Management
 
-![Kai standing under a green magnifying glass](images/file-69eb20b57cd8d.PNG "Image unbenannt")
-<!-- license: U -->
+![Kai standing under a green magnifying glass](images/file-69eb20b57cd8d.PNG "Image unbe</section>
 
-Kai is working to make his museum's insect collection more accessible and reusable. The collection has already been digi</section>
+
+{{5}}
+<section>
+![filter icon (a funnel)](images/icon_filter_winnie.jpg)<!-- width="10%"-->
+
+## Step 5: Use metadata searches and filtersdigi</section>
 
 
 {{5}}
@@ -2855,12 +2858,14 @@ Kai is working to make his museum's insect collection more accessible and reusab
 
 ## Step 5: Use metadata searches and filterss they use, and how they make their collections interoperable. Rather than relying on a single search query, he gradually refines his search strategy.
 
-## Step 1: Identify key concepts
+## Step 1: Iden</section>
 
-![list icon (bullet points)](images/file-6a6a1599e4c35.jpg "Image Unbenannt")
-<!-- license: U -->
 
-Kai starts by identifying the main concepts</section>
+{{6}}
+<section>
+![repetition icon (five arrows in a circle)](images/icon_repeat_winnie.png)<!-- width="10%"-->
+
+## Step 6: Refine and repeatmain concepts</section>
 
 
 {{6}}
@@ -2876,7 +2881,8 @@ He begins with a simple keyword search:
 
 **"Linked Open Data".**
 
-To increase precision, he also searches for an exact phrase:
+To increase precision, he also searches for an exact </section>
+</div>ase:
 
 **"natural history collection".**
 
