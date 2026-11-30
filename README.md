@@ -2687,14 +2687,14 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 
 
 
-# 4.5.2 Example 2: Biodiversity
+### 4.5.2 Example 2: Biodiversity
 
 @ExampleB(```<h3>Example 2: Biodiversity</h3>
 <p>
-Susan is studying the distribution of pollinating beetles across Europe to investigate changes in their ranges over time. 
+Susan is studying the distribution of pollinating beetles across Europe to investigate changes in their ranges over time.
 </p>
 <p>
-She wants to find specimen records, occurrence datasets, and related documentation from multiple repositories. 
+She wants to find specimen records, occurrence datasets, and related documentation from multiple repositories.
 </p>
 <p>
 Rather than relying on a single search query, she gradually refines her search strategy.
@@ -2702,6 +2702,7 @@ Rather than relying on a single search query, she gradually refines her search s
 ```)
 
 <div class="persona--susan">
+
 {{1}}
 <section>
 
@@ -2710,28 +2711,34 @@ Rather than relying on a single search query, she gradually refines her search s
 ![list icon (bullet points)](images/icon_list_winnie.jpg)<!-- width="10%"-->
 
 Susan starts by identifying the main concepts from her research question:
-
 - pollinating beetles
 - species distribution
 - Europe
 
 These become her initial search terms.
+</section>
+
+
+{{2}}
+<section>
+
+![search icon (magnifying glass)](images/icon_search_winnie.jpg)<!-- width="10%"-->
 
 ## Step 2: Search using keywords and phrases
-
-![search icon (magnifying glass)](images/file-6a6a158d697f1.jpg "Image Unbenannt")
-<!-- license: U -->
 
 She begins with a simple keyword search: **"pollinating beetles"**.
 
 To increase precision, she also searches for an exact phrase: **"species distribution"**.
 
 This helps her find records that specifically focus on species occurrence and distribution.
+</section>
+
+{{3}}
+<section>
+
+![almost-equal icon (wavey equal sign)](images/icon_similar_winnie.jpg)<!-- width="10%"-->
 
 ## Step 3: Expand the search using synonyms and controlled vocabularies
-
-![almost-equal icon (wavey equal sign)](images/file-6a6a15a6b02af.jpg "Image Unbenannt")
-<!-- license: U -->
 
 While reviewing results, Susan notices that most datasets use scientific names or taxonomies.
 
@@ -2746,11 +2753,15 @@ and
 If she is interested in a particular species, she also searches using its scientific name alongside its common name.
 
 This helps her discover datasets that use different taxonomic naming conventions.
+</section>
+
+
+{{4}}
+<section>
+
+![icon of venn diagramm ("AND")](images/icon_venn_winnie.jpg)<!-- width="10%"-->
 
 ## Step 4: Combine concepts using Boolean operators
-
-![icon of venn diagramm ("AND")](images/file-6a6a15afada9b.jpg "Image Unbenannt")
-<!-- license: U -->
 
 To focus on records relevant to her research question, Susan **combines concepts**:
 
@@ -2763,31 +2774,39 @@ She may further refine the search by adding another concept:
 If unwanted results appear, she can exclude them:
 
 - "Coleoptera" **NOT "fossil".**
+</section>
+
+{{5}}
+<section>
+
+![filter icon (a funnel)](images/icon_filter_winnie.jpg)<!-- width="10%"-->
 
 ## Step 5: Use metadata searches and filters
-
-![filter icon (a funnel)](images/file-6a6a15bbae885.jpg "Image Unbenannt")
-<!-- license: U -->
 
 The search still returns many results. Susan therefore applies metadata filters such as:
 
 - **Geographic region**: Europe
 - **Taxonomic group**: Coleoptera
 - **Resource type**: Dataset
-- **Basis of record**: Pre##served specimen
+- **Basis of record**: Preserved specimen
 - **Access**: Openly available
 
 Instead of adding more search terms, she uses the available metadata to focus on the most relevant records.
+</section>
+
+{{6}}
+<section>
+
+![repetition icon (five arrows in a circle)](images/icon_repeat_winnie.png)<!-- width="10%"-->
 
 ## Step 6: Refine and repeat
 
-![repetition icon (five arrows in a circle)](images/file-6a6a28dce463a.png "Image Unbenannt")
-<!-- license: U -->
-
-As Susan explores datasets, she discovers new species names, taxonomic classifications, repositories, and data providers. She adapts her search accoarticlengly and repeats earlier
- steps with improved search terms and filters.
+As Susan explores datasets, she discovers new species names, taxonomic classifications, repositories, and data providers. She adapts her search accoarticlengly and repeats earlier steps with improved search terms and filters.
 
 By combining keywords, phrases, controlled vocabularies, Boolean operators, metadata searches, and filters, Susan gradually builds a comprehensive set of biodiversity records for her study.
+</section>
+
+</div>.
 
 ---
 
