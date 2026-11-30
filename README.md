@@ -2806,13 +2806,37 @@ As Susan explores datasets, she discovers new species names, taxonomic classific
 By combining keywords, phrases, controlled vocabularies, Boolean operators, metadata searches, and filters, Susan gradually builds a comprehensive set of biodiversity records for her study.
 </section>
 
-</div>.
+</div>
 
----
+##go:
+license: CC BY 4.0
+-->
 
-## Bildverzeichnis
+# 4.5.3 Examp
+@ExampleC(```<h3>Example 3 - Collection Management</h3>
+<p>
+Kai is working to make his museum's insect collection more accessible and reusable. 
+</p>
+<p>
+The collection has already been digitised, and he now wants to connect it with other collections using Linked Open Data. To do this, he looks for examples of how other museums publish their collection data, which standards they use, and how they make their collections interoperable. 
+</p>
+<p>
+Rather than relying on a single search query, he gradually refines his search strategy.</p>
+```)
 
-| Dateiname | Alt-Text | Caption | Lizenz |
+<div class="persona--kai">
+{{1}}
+<section>
+
+![list icon (bullet points)](images/icon_list_winnie.jpg)<!-- width="10%"-->
+
+## Step 1: Identify key concepts
+
+Kai starts by identifying the main concepts for his project:
+- insect collection
+- Linked Open Data
+- specimen identifiers
+These become his initial search terms.
 </section> 
 
 
@@ -2820,186 +2844,71 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 <section>
 ![search icon (magnifying glass)](images/icon_search_winnie.jpg)<!-- width="10%"-->
 
-## Step 2: Search using keywords and phrasess and phraseseywords and phrases list icon (bullet points) | Image Unbenannt | U |
-| `images/file-6a6a158d697f1.jpg` | search icon (magnifying glass) | Image Unbenannt | U |
-| `images/file-6a6a15a6b02af.jpg` | almost-equal icon (wavey equal sign) | Image Unbena</section>
+## Step 2: Search using keywords and phrases
+He begins with a simple keyword search:  
+**Linked Open Data**
+To increase precision, he also searches for an exact phrase:  
+**"natural history collection"**
+This helps him find projects, documentation, and collection records that describe how museums publish and connect their data.
+</section>
 
 
 {{3}}
 <section>
 ![almost-equal icon (wavey equal sign)](images/icon_similar_winnie.jpg)<!-- width="10%"-->
 
-## Step 3: Expand the search using synonyms and controlled vocabulariesnd controlled vocabularies(wavey equal sign)](images/icon_similar_winnie.jpg)<!-- width="10%"-->
-
-## Step 3: Expand the search using synonyms and controlled vocabularies repetition icon (five arrows in a circle) | Image Unbenannt | U |
-
----
-
-## Hinweisliste
-
-- **Platzhalter:** Keine.
-- **Fehlende Alt-Texte:** Keine.
-- **Unvollständige Texte:** Keine erkennbar.
-- **Korrekturen:** Keine vorgenommen.
-- **Unklare Persona-Zuordnungen:** Keine. Die Persona Susan wurde im </section>
+## Step 3: Expand the search using synonyms and controlled vocabularies
+While reviewing results, Kai notices that institutions use different terminology to describe their collections and data. He therefore broadens his search using additional terms:
+- "Linked Open Data" OR LOD
+- "natural history collection" OR "biological collection"
+- specimen OR occurrence
+As he explores further, he discovers additional terms such as **Darwin Core**, **GBIF**, **DiSSCo**, and **Wikidata**. He incorporates these into later searches to find examples of museums using common metadata standards, persistent identifiers, and Linked Open Data.
+</section>
 
 
 {{4}}
 <section>
 ![icon of venn diagramm ("AND")](images/icon_venn_winnie.jpg)<!-- width="10%"-->
 
-## Step 4: Combine concepts using Boolean operators}
-<section>
-![icon of venn diagramm ("AND")](images/icon_venn_winnie.jpg)<!-- width="10%"-->
-
-## Step 4: Combine concepts using Boolean operatorsCombine concepts using Boolean operators 4.5.3 Example 3: Collection Management
-logo:
-license: CC BY 4.0
--->
-
-# 4.5.3 Example 3: Collection Management
-
-![Kai standing under a green magnifying glass](images/file-69eb20b57cd8d.PNG "Image unbe</section>
-
-
-{{5}}
-<section>
-![filter icon (a funnel)](images/icon_filter_winnie.jpg)<!-- width="10%"-->
-
-## Step 5: Use metadata searches and filtersdigi</section>
-
-
-{{5}}
-<section>
-![filter icon (a funnel)](images/icon_filter_winnie.jpg)<!-- width="10%"-->
-
-## Step 5: Use metadata searches and filters"-->
-
-## Step 5: Use metadata searches and filterss they use, and how they make their collections interoperable. Rather than relying on a single search query, he gradually refines his search strategy.
-
-## Step 1: Iden</section>
-
-
-{{6}}
-<section>
-![repetition icon (five arrows in a circle)](images/icon_repeat_winnie.png)<!-- width="10%"-->
-
-## Step 6: Refine and repeatmain concepts</section>
-
-
-{{6}}
-<section>
-![repetition icon (five arrows in a circle)](images/icon_repeat_winnie.png)<!-- width="10%"-->
-
-## Step 6: Refine and repeatt_winnie.png)<!-- width="10%"-->
-
-## Step 6: Refine and repeat](images/file-6a6a158d697f1.jpg "Image Unbenannt")
-<!-- license: U -->
-
-He begins with a simple keyword search:
-
-**"Linked Open Data".**
-
-To increase precision, he also searches for an exact </section>
-</div>ase:
-
-**"natural history collection".**
-
-This helps him find projects, documentation, and collection records that describe how museums publish and connect their data.
-
-</section>
-</div>##ep 3: Expand the search using synonyms and controlled</section>
-</article> vocabularies
-
-![almost-equal icon (wavey equal sign)](images/file-6a6a15a6b02af.jpg "Image Unbenannt")
-<!-- license: U -->
-
-While reviewing results, Kai notices that institutions use different terminology to describe their collections and data. He therefore broadens his search using additional terms:
-
-- "Linked Open Data" OR **"LOD"**
-- "natural history collection" OR **"biological collection"**
-- "identifier" OR **"PID"**
-
-As he explores further, he discovers additional terms such as **"Darwin Core"**, **"GBIF"**, **"DiSSCo"**, and **"Wikidata"**. He incorporates these into later searches to find examples of museums using common metadata standards, persistent identifiers, and Linked Open Data.
-
 ## Step 4: Combine concepts using Boolean operators
-
-![icon of venn diagramm ("AND")](images/file-6a6a15afada9b.jpg "Image Unbenannt")
-<!-- license: U -->
-
 To focus on resources relevant to his project, Kai combines concepts:
-
-- **("natural history collection" OR "biological collection") AND "Linked Open Data".**
-
+("natural history collection" OR "biological collection") AND "Linked Open Data"
 He may further refine the search by adding another concept:
-
-- **("natural history collection" OR "biological collection") AND "Linked Open Data" AND "insects".**
-
+("natural history collection" OR "biological collection") AND "Linked Open Data" AND insects
 As he discovers relevant infrastructures and standards, he also incorporates them into his searches:
-
-- **("natural history collection" OR "biological collection") AND ("GBIF" OR "DiSSCo" OR "Wikidata").**
-
+("natural history collection" OR "biological collection") AND (GBIF OR DiSSCo OR Wikidata)
 If unwanted results appear, he can exclude them:
+"Linked Open Data" NOT archaeology
+</section>
 
-- "Linked Open Data" **NOT "archaeology".**
+
+{{5}}
+<section>
+![filter icon (a funnel)](images/icon_filter_winnie.jpg)<!-- width="10%"-->
 
 ## Step 5: Use metadata searches and filters
-
-![filter icon (a funnel)](images/file-6a6a15bbae885.jpg "Image Unbenannt")
-<!-- license: U -->
-
 The search still returns many results. Kai therefore applies metadata filters such as:
+- Resource type: Dataset or Documentation
+- Collection type: Natural history
+- Access: Openly available
+- Licence: Reuse permitted
+Instead of adding more search terms, he uses the available metadata to identify relevant examples and documentation.
+</section>
 
-- **Resource type:** Dataset or Documentation
-- **Collection type:** Natural history
-- **Access**: Openly available
-- **Licence**: Reuse permitted
 
-Instead of adding more search terms, he uses the available **metadata to identify** relevant examples and documentation.
+{{6}}
+<section>
+![repetition icon (five arrows in a circle)](images/icon_repeat_winnie.png)<!-- width="10%"-->
 
 ## Step 6: Refine and repeat
-
-![repetition icon (five arrows in a circle)](images/file-6a6a28c087d05.png "Image Unbenannt")
-<!-- license: U -->
-
-As Kai explores collections and documentation, he discovers additional standards, repositories, and tools, including Darwin Core, GBIF, DiSSCo, Wikidata, and OpenRefine.
-
-He uses these as new search terms to refine his searches, compare how different museums publish their collections, and learn approaches for improving interoperability and reuse.
+As Kai explores collections and documentation, he discovers additional standards, repositories, and tools, including **Darwin Core**, **GBIF**, **DiSSCo**, **Wikidata**, and **OpenRefine**. He uses these new terms to refine his searches, compare how different museums publish their collections, and learn approaches for improving interoperability and reuse.
 
 By combining keywords, phrases, controlled vocabularies, Boolean operators, metadata searches, and filters, Kai gradually identifies examples, standards, and resources that help make his collection easier to discover, connect, and reuse.
-
----
-
-## Bildverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-69eb20b57cd8d.PNG` | Kai standing under a green magnifying glass | Image unbenannt | U |
-| `images/file-6a6a1599e4c35.jpg` | list icon (bullet points) | Image Unbenannt | U |
-| `images/file-6a6a158d697f1.jpg` | search icon (magnifying glass) | Image Unbenannt | U |
-| `images/file-6a6a15a6b02af.jpg` | almost-equal icon (wavey equal sign) | Image Unbenannt | U |
-| `images/file-6a6a15afada9b.jpg` | icon of venn diagramm ("AND") | Image Unbenannt | U |
-| `images/file-6a6a15bbae885.jpg` | filter icon (a funnel) | Image Unbenannt | U |
-| `images/file-6a6a28c087d05.png` | repetition icon (five arrows in a circle) | Image Unbenannt | U |
-
----
-
-## Hinweisliste
-
-- **Platzhalter:** Keine.
-- **Fehlende Alt-Texte:** Keine.
-- **Unvollständige Texte:** Keine erkennbar.
-- **Korrekturen:** Keine vorgenommen.
-- **Unklare Persona-Zuordnungen:** Keine. Kai wird im Text namentlich genannt, aber nicht durch ein H5P-Persona-Makro ausgezeichnet.
-- **Quizze:** Keine enthalten.
-- **Randomisierung:** Nicht zutreffend.
-- **Bildlizenzen:** Alle sieben Bilder haben in den Quelldaten die Lizenzangabe `U`. Diese wurde unverändert übernommen.
+</section>
+</div>
 
 
-
-<!--
-author: Asta v. Schröder (WiNoDa Knowledge Lab)
-version: 1.0.0
+el: 1.0.0
 language: en
 comment: 4.5.4 Quiz
 license: CC BY 4.0
@@ -3007,8 +2916,7 @@ license: CC BY 4.0
 
 # 4.5.4 Quiz
 
-{{1-2}}
-<section>
+{{1|tion>
 
 <!-- question 1: 04_005_0890_Multiple-Choice_1 -->
 <!-- license: CC BY 4.0 | authors: Asta v. Schröder (WiNoDa Knowledge Lab) | yearFrom: 2026 | contentType: Multiple Choice -->
