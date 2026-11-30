@@ -2030,6 +2030,7 @@ style
 width="100%"-->
 
 </div>
+
 <div class="persona--anita">
 <h3>Scenario 1: Archaeology</h3>
 Anita is searching the ARIADNE Portal 
@@ -2136,24 +2137,48 @@ Open data in aggregators such as GBIF is typically identified through licence in
 
 
 
-# 2.3.4 Scenario 3: Collection Management
+### 2.3.4 Scenario 3: Collection Management
 
-{{1}}
+<!---
+style
+.lia-figure {
+  float: none !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+--->
 
-<section>
+<div style="display: flex; align-items: flex-start; gap: 1em;">
 
-<!-- question 1: 01_008_0149_Multiple-Choice_3 -->
-<!-- license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0007-5852-771X) as part of WiNoDa Knowledge Lab | yearFrom: 2026 | contentType: Multiple Choice -->
+<div style="flex: 0 0 30%; min-width: 0;">
 
-@KaiH(```https://www.re3data.org
+![Kai standing under a large question mark](images/Quiz-Kai.PNG)<!--
+width="100%"-->
 
+</div>
+
+<div class="persona--kai">
+<h3>Scenario 3: Collection Management</h3>
 Kai is preparing a new exhibition on Arctic mammals. He uses re3data to identify repositories that contain natural history collection data.
 
-How can he identify which of these repositories are likely to provide openly available data?
 
-(Select all that apply.)```)
+>>[https://www.re3data.org](https://www.re3data.org)
 
-![ALT-TEXT FEHLT](images/image-P9yB04Y6.png "Untitled Image")
+![Screenshot re3data search](images/Screenshot_re3data.png)
+
+</div>
+</div>
+
+
+<!--- question 1: 01_008_0149_Multiple-Choice_3 | license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0007-5852-771X) as part of WiNoDa Knowledge Lab | yearFrom: 2026 | contentType: Multiple Choice -->
+
+<div class="persona--kai">
+
+<h3>How can he identify which of these repositories are likely to provide openly available data?</h3>
+
+**Select all that apply.**
+
 
 <!--
 data-randomize
@@ -2172,44 +2197,14 @@ data-text-failed="Download individual datasets directly from re3data to test whe
 [[ ]] Use the **number of repositories listed per country** to infer data openness
 
 [[ ]] Rely only on **repository names** to determine whether data are open access
-
 ***
 re3data filters can be used to identify repositories with open or partially open access policies. However, determining whether specific datasets are openly available requires checking access and licence conditions within the individual repositories.
 ***
 
-</section>
-
----
-
-## Bilderverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-699897c4d9937.PNG` | Kai standing under a green question mark | Image unbenannt | U |
-| `images/image-P9yB04Y6.png` | [ALT-TEXT FEHLT] | Untitled Image | U |
-
-## Hinweise und Prüfbedarf
-
-- **Fehlender Alt-Text:** Für `images/image-P9yB04Y6.png` ist im H5P-Export kein Alt-Text angegeben.
-- **Persona-Zuordnung:** `@KaiH` verwendet, da der H5P-Platzhalter den Titel „Kai Quiz“ trägt.
-- **Randomisierung:** `data-randomize` übernommen, da `randomAnswers: true` eingestellt ist.
-- **Feedback:** Alle sechs Antwortoptionen enthalten individuelles Feedback. Die Texte wurden den jeweiligen Optionen zugeordnet.
-- **Unklare Bildzuordnung:** Der Screenshot ist als Quiz-Medium eingebettet. Seine Caption lautet „Untitled Image“ und wurde unverändert übernommen.
-- **Lizenz:** Die Bilder haben im Export die Lizenzangabe `U` (unbekannt). Die Quiz-Metadaten nennen CC BY 4.0.
-
-**Kapitel 2.3.4 abgeschlossen.** Ich warte auf das nächste Kapitel.
+</div>
 
 
-<!--
-author:
-email:
-version: 1.0
-language: en
-narrator:
-comment: Converted from H5P Portfolio chapter 2.3.5
-logo:
-license: CC BY 4.0
--->
+
 
 # 2.3.5 Summary - Finding Open Research Data
 
