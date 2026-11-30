@@ -2410,40 +2410,66 @@ width="100%"-->
 </div>
 
 
-
-
-
-# 4.3 Metadata searches and filters
+## 4.3 Metadata searches and filters
 
 @AnitaH(```What is a metadata search?```)
 
-@Susan_(```
+@Susan_(```<p>
 **Research data are often described using metadata rather than long texts.** Therefore, many repositories and aggregators allow users to search not only across all searchable text but also explicitly within specific metadata fields.
-
+</p>
+<p>
 A **metadata search targets specific descriptive fields** such as:
-- creator,
-- institution,
-- location,
-- time period,
-- subject,
-- resource type,
-- licence.
-
+</p>
+<ul>
+  <li>creator,</li>
+  <li>institution,</li>
+  <li>location,</li>
+  <li>time period,</li>
+  <li>subject,</li>
+  <li>resource type,</li>
+  <li>licence,</li>
+  <li>language,</li>
+  <li>title,</li>
+  <li>description,</li>
+  <li>keywords,</li>
+  <li>format,</li>
+  <li>file size,</li>
+  <li>identifier (e.g. DOI, ISBN, or URL),</li>
+  <li>source or provenance,</li>
+  <li>access rights,</li>
+  <li>version,</li>
+  <li>date of creation or publication,</li>
+  <li>date of last modification.</li>
+</ul>
+<p>
 Metadata searches are often more precise because they focus on structured information rather than all searchable text.
-
+</p>
+<p>
 **Metadata can be used in two ways:** researchers may search specific metadata fields directly, or they may use **filters based on metadata values**.
-
+</p>
+<p>
 **Common filters include:**
-- date or time period,
-- geographic region,
-- resource type,
-- subject,
-- language,
-- institution,
-- licence,
-- access conditions.
-
+</p>
+<ul>
+  <li>date or time period,</li>
+  <li>geographic region or location,</li>
+  <li>resource type or format,</li>
+  <li>subject or topic,</li>
+  <li>language,</li>
+  <li>creator or author,</li>
+  <li>institution or organisation,</li>
+  <li>collection or repository,</li>
+  <li>licence or usage rights,</li>
+  <li>access conditions,</li>
+  <li>keywords or tags,</li>
+  <li>file format,</li>
+  <li>publication status,</li>
+  <li>funding organisation,</li>
+  <li>availability of full text or downloadable files.</li>
+</ul>
+<p>
 Filters are often one of the most effective ways to improve search results. But because filters are usually based on metadata fields, their **effectiveness depends on the quality and consistency of the underlying metadata.**
+</p>
 ```)
 
 <!-- style="color: #AFCA0B; font-family: Arial; font-size: 1.5em;" -->
@@ -2460,42 +2486,7 @@ In a Nutshell:
 - Filters work best when metadata are well structured.
 </section>
 
----
-
-## Bildverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-699888b3b742a.png` | Anita's head in an orange circle. Anita asks | Anita | U |
-| `images/file-69989fc2600f2.png` | Susan's head in a square frame. Susan explains | Susan explains | U |
-
----
-
-## Hinweisliste
-
-- **Platzhalter:** Keine.
-- **Fehlende Alt-Texte:** Keine.
-- **Unvollständige Texte:** Keine erkennbar.
-- **Korrekturvorschläge:** Keine offensichtlichen Rechtschreib- oder Grammatikfehler festgestellt.
-- **Unklare Persona-Zuordnungen:** Keine. Anita stellt die Frage, Susan gibt die Erklärung.
-- **Quizze:** In diesem Kapitel sind keine Quiz-Inhalte enthalten.
-- **Randomisierung:** Nicht relevant.
-- **Lizenz:** Die Kurslizenz wurde gemäß Vorgabe als CC BY 4.0 eingetragen. Die Bildlizenzen wurden unverändert aus der Quelle übernommen.
-
-
-
-<!--
-author:
-email:
-version: 1.0
-language: en-GB
-narrator:
-comment: Chapter 4.4 – Iterative refinement
-logo:
-license: CC BY 4.0
--->
-
-# 4.4 Iterative refinement
+## 4.4 Iterative refinement
 
 @AnitaH(```Why is searching an iterative process?```)
 
