@@ -2794,7 +2794,6 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 ## Bildverzeichnis
 
 | Dateiname | Alt-Text | Caption | Lizenz |
-|---
 </section> 
 
 
@@ -2802,16 +2801,18 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 <section>
 ![search icon (magnifying glass)](images/icon_search_winnie.jpg)<!-- width="10%"-->
 
-## Step 2: Search using keywords and phrases list icon (bullet points) | Image Unbenannt | U |
+## Step 2: Search using keywords and phraseseywords and phrases list icon (bullet points) | Image Unbenannt | U |
 | `images/file-6a6a158d697f1.jpg` | search icon (magnifying glass) | Image Unbenannt | U |
 | `images/file-6a6a15a6b02af.jpg` | almost-equal icon (wavey equal sign) | Image Unbenannt | U |
-| `images/file-6a6a1
+|
 </section>
 
 
 {{3}}
 <section>
 ![almost-equal icon (wavey equal sign)](images/icon_similar_winnie.jpg)<!-- width="10%"-->
+
+## Step 3: Expand the search using synonyms and controlled vocabularies(wavey equal sign)](images/icon_similar_winnie.jpg)<!-- width="10%"-->
 
 ## Step 3: Expand the search using synonyms and controlled vocabularies repetition icon (five arrows in a circle) | Image Unbenannt | U |
 
@@ -2826,14 +2827,14 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 - **Unklare Persona-Zuordnungen:** Keine. Die Persona Susan wurde im Fließtext genannt, aber nicht als H5P-Persona-Makro ausgezeichnet.
 - **Quizze:** Keine enthalten.
 - **Randomisierung:** Nicht zutreffend.
-- **Bildlizenzen:** Alle sieben
-</section>
+-</section>
+
 
 {{4}}
 <section>
 ![icon of venn diagramm ("AND")](images/icon_venn_winnie.jpg)<!-- width="10%"-->
 
-## Step 4: Combine concepts using Boolean operators 4.5.3 Example 3: Collection Management
+## Step 4: Combine concepts using Boolean operatorsCombine concepts using Boolean operators 4.5.3 Example 3: Collection Management
 logo:
 license: CC BY 4.0
 -->
@@ -2843,13 +2844,14 @@ license: CC BY 4.0
 ![Kai standing under a green magnifying glass](images/file-69eb20b57cd8d.PNG "Image unbenannt")
 <!-- license: U -->
 
-Kai is working to make his museum's insect collection more accessible and reusable. The collection has already been digitised, and he now wants to connect it 
-</section>
+Kai is working to make his museum's insect collection more accessible and reusable. The collection has already been digi</section>
 
 
 {{5}}
 <section>
 ![filter icon (a funnel)](images/icon_filter_winnie.jpg)<!-- width="10%"-->
+
+## Step 5: Use metadata searches and filters"-->
 
 ## Step 5: Use metadata searches and filterss they use, and how they make their collections interoperable. Rather than relying on a single search query, he gradually refines his search strategy.
 
@@ -2858,15 +2860,14 @@ Kai is working to make his museum's insect collection more accessible and reusab
 ![list icon (bullet points)](images/file-6a6a1599e4c35.jpg "Image Unbenannt")
 <!-- license: U -->
 
-Kai starts by identifying the main concepts for his project:
-
-- insect collection
-- Linked Open</section>
+Kai starts by identifying the main concepts</section>
 
 
 {{6}}
 <section>
 ![repetition icon (five arrows in a circle)](images/icon_repeat_winnie.png)<!-- width="10%"-->
+
+## Step 6: Refine and repeatt_winnie.png)<!-- width="10%"-->
 
 ## Step 6: Refine and repeat](images/file-6a6a158d697f1.jpg "Image Unbenannt")
 <!-- license: U -->
@@ -2881,7 +2882,8 @@ To increase precision, he also searches for an exact phrase:
 
 This helps him find projects, documentation, and collection records that describe how museums publish and connect their data.
 
-## Step 3: Expand the search using synonyms and controlled</section>
+</section>
+</div>##ep 3: Expand the search using synonyms and controlled</section>
 </article> vocabularies
 
 ![almost-equal icon (wavey equal sign)](images/file-6a6a15a6b02af.jpg "Image Unbenannt")
