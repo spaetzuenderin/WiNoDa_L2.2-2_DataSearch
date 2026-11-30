@@ -2245,7 +2245,7 @@ At the **infrastructure level** (e.g. repository registries such as re3data), us
 </div>
 
 
-# 4 – How to find object-related research data: Search strategies
+# 4 – How to find object-related research data
 
 ![Kai, Winnie, Anita, Dave and Susan sitting around a table with drinks and food](images/4_Coffee-Round_Susan.png)
 @AnitaH(```How do I create a solid search strategy for research data?```)
@@ -2269,8 +2269,9 @@ A good **search strategy** helps you:
 - identify additional sources and related datasets.
 </section>
 
-# 4.1 Keywords, phrases, synonyms, and controlled vocabularies
-
+## 4.1 Keywords, phrases, synonyms, and controlled vocabularies
+{{0}}
+<section>
 @AnitaH(```What is a keyword search?```)
 
 @Susan_(```You are probably already familiar with this strategy from literature searching.
@@ -2283,7 +2284,11 @@ Keyword searches are useful when:
 - conducting a broad search,
 - identifying potentially relevant datasets.```)
 
-@Anita(```What is a phrase search?```)
+</section>
+
+{{1}}
+<section>
+@AnitaH(```What is a phrase search?```)
 
 @Susan_(```Phrase searching is similar to keyword searching, but looks for an **exact sequence of words** rather than individual search terms.
 
@@ -2291,7 +2296,11 @@ This is usually achieved by enclosing the phrase in double quotation marks (e.g.
 
 Phrase searches often improve precision and reduce irrelevant results.```)
 
-@Anita(```How can I use synonyms and controlled vocabularies in my searches?```)
+</section>
+
+{{2}}
+<section>
+@AnitaH(```How can I use synonyms and controlled vocabularies in my searches?```)
 
 @Susan_(```Keyword searches work best when researchers consider **alternative terms and naming conventions** that may have been used to describe the **same concept**.
 
@@ -2317,7 +2326,10 @@ But "*Hordeum vulgare*" is also a taxonomic term from a **controlled vocabulary*
 - object types.
 
 **Controlled vocabularies make searches more reliable and support interoperability between datasets**. They are often used within metadata fields and can therefore improve both metadata searching and filtering.```)
+</section>
 
+{{3}}
+<section>
 <!-- style="color: #AFCA0B; font-family: Arial; font-size: 1.5em;" -->
 In a Nutshell:
 
@@ -2329,35 +2341,8 @@ In a Nutshell:
 - Apply controlled vocabularies where useful and appropriate.
 - Expect to refine your search as you learn more about the available data.
 </section>
+</section>
 
----
-
-## Bildverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-699888b3b742a.png` | Anita's head in an orange circle. Anita asks | Anita | U |
-| `images/file-69989fc2600f2.png` | Susan's head in a square frame. Susan explains | Susan explains | U |
-
-## Hinweise und Korrekturvorschläge
-
-- **Personas:** Die erste Frage des Unterkapitels wurde mit `@AnitaH` umgesetzt. Weitere Fragen verwenden `@Anita`. Sämtliche Erklärungen wurden `@Susan_` zugeordnet.
-- **Bilder:** Die Persona-Bilder werden ausschließlich über die Makros dargestellt.
-- **Lizenz:** Beide Bilder besitzen in den Quelldaten die Lizenzangabe `U`.
-- **Platzhalter:** Keine.
-- **Fehlende Alt-Texte:** Keine.
-- **Unvollständige Texte:** Keine.
-- **Korrekturen:** Keine vorgenommen.
-- **Unklare Zuordnungen:** Keine.
-- **Quizzes:** Keine.
-
-
-<!--
-author: 
-version: 1.0
-language: en-GB
-license: CC BY 4.0
--->
 
 ## 4.2 Booleans and other search operators
 
@@ -2365,26 +2350,22 @@ license: CC BY 4.0
 
 @Susan_(```<p>Search results are rarely perfect on the first attempt. Sometimes a search retrieves too few results. At other times, it retrieves far too many.</p>
 
-<p><strong>Boolean operators</strong> are special search commands that help broaden, narrow, or exclude search results. Many researchers already use Boolean operators when searching for literature, but they are equally useful when searching for research data.</p>
+<p>**Boolean operators** are special search commands that help broaden, narrow, or exclude search results. Many researchers already use Boolean operators when searching for literature, but they are equally useful when searching for research data.</p>
 
-<p><strong>The most important search operators are AND, OR, and NOT</strong>. Many search systems also support <strong>truncation </strong>and <strong>wildcard </strong>symbols, which can be used to broaden searches.</p>
+<p>**The most important search operators are AND, OR, and NOT**. Many search systems also support **truncation** and **wildcard** symbols, which can be used to broaden searches.</p>
 
+![A graphic with Venn diagrams depicting the Boolean operators AND, OR, and NOT](images/Diagram_Explaining_Boolean_Operators.png "Boolean Operators. Cecelia Vetter, 2021. CC BY-SA 4.0. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagram_Explaining_Boolean_Operators.png)")
 <ul>
-<li><strong>AND</strong> narrows a search to results containing <strong>both</strong> keyword A <strong>and</strong> keyword B, e.g. "barley" AND "bronze age" retrieves records containing both concepts.</li>
+<li>`AND` narrows a search to results containing **both** keyword A **and** keyword B, <br>e.g. "barley" AND "bronze age" retrieves records containing both concepts.</li>
 
-<li><strong>OR</strong> broadens a search to results containing <strong>either</strong> keyword A <strong>or</strong> keyword B, e.g. "archaeobotany" OR "palaeoethnobotany" retrieves records using either term.</li>
+<li>`OR` broadens a search to results containing **either** keyword A **or** keyword B, <br>e.g. "archaeobotany" OR "palaeoethnobotany" retrieves records using either term.</li>
 
-<li><strong>NOT</strong> narrows a search to results containing keyword A <strong>but not</strong> keyword B, e.g. "bronze age" NOT "iron age" retrieves Bronze Age records while excluding those mentioning the Iron Age.</li>
-</ul>```)
+<li>`NOT` narrows a search to results containing keyword A **but not** keyword B, <br>e.g. "bronze age" NOT "iron age" retrieves Bronze Age records while excluding those mentioning the Iron Age.</li>
+</ul>
+<ul>
+<li>**Truncations** broaden a search result to include various word endings for a search term. Symbols vary, but asterisks are common, <br>e.g. `archaeobotan*` retrieves terms such as archaeobotany, archaeobotanical, and archaeobotanist.</li>
 
-![A graphic with Venn diagrams depicting the Boolean operators AND, OR, and NOT](images/file-6a4ce6653b331.png "Boolean Operators")
-
-<text style="font-size: 0.8em">Boolean Operators. Cecelia Vetter, 2021. CC BY-SA 4.0. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Diagram_Explaining_Boolean_Operators.png).</text>
-
-@Susan_(```<ul>
-<li><strong>Truncations </strong>broaden a search result to include various word endings for a search term. Symbols vary, but asterisks are common, e.g. "archaeobotan*" retrieves terms such as archaeobotany, archaeobotanical, and archaeobotanist.</li>
-
-<li><strong>Wildcards </strong>broaden a search by including various spellings for a search term. Symbols vary, but question marks are common, e.g. "colo?r" retrieves both the British spelling "colour" and the American spelling "color".</li>
+<li>**Wildcards** broaden a search by including various spellings for a search term. Symbols vary, but question marks are common, <br>e.g. `colo?r` retrieves both the British spelling "colour" and the American spelling "color".</li>
 </ul>```)
 
 <!-- style="color: #AFCA0B; font-family: Arial; font-size: 1.5em;" -->
@@ -2395,54 +2376,42 @@ In a Nutshell:
 - **OR** broadens a search.
 - **AND** narrows a search.
 - **NOT** excludes results.
-
-Truncation and wildcards help capture variations of a search term.
+- **Truncation and wildcards** help capture variations of a search term.
 </section>
 
-![Winnie sitting behind a blue desk with a lime-green telephone, holding the receiver. Above her is a large "i" in a circle](images/file-69989c72f2355.PNG "Winnie")
+### Good to know
+<!---
+style
+.lia-figure {
+  float: none !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+--->
 
-@Winnie(```**Good to know**
+<div style="display: flex; align-items: flex-start; gap: 1em;">
 
-Under the umbrella term **"proximity operators"** are several advanced operators that search for terms occurring within a specified distance of one another, e.g. ADJ3, NEAR, WITHIN, etc.
+<div style="flex: 0 0 30%; min-width: 0;">
 
-While powerful, many repositories do not support proximity operators, and their syntax varies between systems. As a result, they are less widely used and will not be discussed further here.
+![Winnie sitting behind a blue desk with a lime-green telephone, holding the receiver. Above her is a large "i" in a circle](images/Info-Winnie.PNG)<!--
+width="100%"-->
 
-If you would like to learn more about proximity operators, many tutorials and guides are available online.```)
+</div>
 
----
-
-## Bilderverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-6a4ce6653b331.png` | A graphic with Venn diagrams depicting the Boolean operators AND, OR, and NOT | Boolean Operators | CC BY-SA 4.0 |
-| `images/file-69989c72f2355.PNG` | Winnie sitting behind a blue desk with a lime-green telephone, holding the receiver. Above her is a large "i" in a circle | Winnie | U |
-
-## Hinweisliste
-
-- **Header:** Autor, E-Mail, Narrator, Comment und Logo sind in den Kapitelmetadaten nicht angegeben.
-- **Lizenz:** Die Kurslizenz CC BY 4.0 wurde entsprechend der Vorgabe übernommen. Das Bild der Boolean Operators besitzt eine abweichende Lizenz (CC BY-SA 4.0).
-- **Persona-Zuordnung:** Winnie Infopage wurde als @Winnie umgesetzt, da es sich um einen zusätzlichen Informationstext und nicht ausdrücklich um eine Antwort/Erklärung handelt.
-- **Quiz:** In diesem Kapitel sind keine Quiz-Inhalte enthalten.
-- **Randomisierung:** Nicht zutreffend.
-- **Korrekturvorschläge:** Keine.
-- **Platzhalter:** Keine.
-- **Fehlende Alt-Texte:** Keine.
-- **Unvollständige Texte:** Keine.
-- **Unklare Stilzuordnungen:** Keine weiteren.
+<div>
+>[!NOTE] **Good to know**
+>Under the umbrella term **"proximity operators"** are several advanced operators that search for terms occurring within a specified distance of one another, e.g. ADJ3, NEAR, WITHIN, etc.
+>
+>While powerful, many repositories do not support proximity operators, and their syntax varies between systems. As a result, they are less widely used and will not be discussed further here.
+>
+>If you would like to learn more about proximity operators, many tutorials and guides are available online.
+</div>
+</div>
 
 
 
-<!--
-author: 
-email: 
-version: 1.0
-language: en-GB
-narrator: 
-comment: Chapter 4.3 – Metadata searches and filters
-logo: 
-license: CC BY 4.0
--->
+
 
 # 4.3 Metadata searches and filters
 
