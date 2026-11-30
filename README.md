@@ -2525,10 +2525,30 @@ In a Nutshell:
 
 
 
-# 4.5 Summary - Search strategies
+## 4.5 Summary - Search strategies
+<!---
+style
+.lia-figure {
+  float: none !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+--->
 
-@Winnie_(```
-**Summary - Search strategies**
+<div style="display: flex; align-items: flex-start; gap: 1em;">
+
+<div style="flex: 0 0 30%; min-width: 0;">
+
+![Susan standing](images/Susan_standing.jpg)<!--
+width="100%"-->
+
+</div>
+
+<div class="persona--susan">
+
+
+<h3>Summary - Search strategies</h3>
 
 A typical research data search might involve the following steps:
 
@@ -2543,64 +2563,35 @@ A typical research data search might involve the following steps:
 5. **Refine results** using metadata fields and filters.
 
 6. **Adapt the strategy** as new information becomes available.
-```)
-
-![Susan standing](images/file-6a4cecc5f1b38.png "Susan")
-
-![Five arrows with matching icons in lighter blue forming a circle, inscribed: Identify, search, expand, combine and refine](images/file-6a6a291e37f7f.png "Iterative search strategy")
-
-<text></text>
-
-*Iterative search strategy. Asta v. Schröder (ORCID: [https://orcid.org/0009-0007-5852-771X](https://orcid.org/0009-0007-5852-771X)) as part of WiNoDa Knowledge Lab, 2026. CC-BY 4.0 [https://creativecommons.org/licenses/by-sa/4.0](https://creativecommons.org/licenses/by-sa/4.0)*
-
----
-
-## Bildverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-6a4cecc5f1b38.png` | Susan standing | Susan | U |
-| `images/file-6a6a291e37f7f.png` | Five arrows with matching icons in lighter blue forming a circle, inscribed: Identify, search, expand, combine and refine | [Kein Titel angegeben] | U |
-
----
-
-## Hinweisliste
-
-- **Platzhalter:** Keine.
-- **Fehlende Alt-Texte:** Keine.
-- **Unvollständige Texte:** Keine erkennbar.
-- **Korrekturvorschläge:** Keine offensichtlichen Rechtschreib- oder Grammatikfehler festgestellt.
-- **Unklare Persona-Zuordnungen:** Der H5P-Platzhaltertitel lautet „Winnie“. Daher wurde das Makro `@Winnie_` verwendet.
-- **Quizze:** Keine.
-- **Randomisierung:** Nicht relevant.
-- **Bildlizenzen:** Beide Bilder haben die Lizenzangabe `U`.
-- **Abweichende Lizenzangabe:** Die Bildbeschreibung nennt für die iterative Suchstrategie zusätzlich CC-BY 4.0. Die ursprüngliche H5P-Bildmetadaten-Lizenz lautet jedoch `U`.
 
 
+</div>
+</div>
 
-<!--
-author: Asta v. Schröder (WiNoDa Knowledge Lab)
-version: 1.0
-language: en-GB
-narrator: UK English Female
-comment: 4.5.1 Example 1: Archaeology
-logo: 
-license: CC BY 4.0
--->
+ ![Five arrows with matching icons in lighter blue forming a circle, inscribed: Identify, search, expand, combine and refine](images/L2.2-2_Search-strategy.png "Iterative search strategy. Asta v. Schröder (ORCID: [https://orcid.org/0009-0007-5852-771X](https://orcid.org/0009-0007-5852-771X)) as part of WiNoDa Knowledge Lab, 2026. CC-BY 4.0 [https://creativecommons.org/licenses/by-sa/4.0](https://creativecommons.org/licenses/by-sa/4.0)")
+
 
 ### 4.5.1 Example 1: Archaeology
 
-![Anita standing under a green magnifying glass](images/file-69eb204d9b2c3.PNG "Anita")
 
-@Anita(```Example 1 - Archaeology
+@ExampleA(```<h3>Example 1 - Archaeology</h3>
+<p>
+Anita is preparing a comparative study of Early Bronze Age crop remains. 
+</p>
+<p>
+She wants to find datasets, excavation records, and related documentation from multiple countries.
+</p>
+<p>
+Rather than relying on a single search query, she gradually refines her search strategy.</p>
+```)
 
-Anita is preparing a comparative study of Early Bronze Age crop remains. She wants to find datasets, excavation records, and related documentation from multiple countries. Rather than relying on a single search query, she gradually refines her search strategy.```)
+<div class="persona--anita">
+{{1}}
+<section>
 
----
+![list icon (bullet points)](images/icon_list_winnie.jpg)<!-- width="10%"-->
 
-![list icon (bullet points)](images/file-6a6a1599e4c35.jpg " ")
-
-**Step 1: Identify key concepts**
+## Step 1: Identify key concepts
 
 Anita starts by identifying the main concepts from her research question:
 
@@ -2609,24 +2600,28 @@ Anita starts by identifying the main concepts from her research question:
 - archaeobotany
 
 These become her initial search terms.
+</section> 
 
----
 
-![search icon (magnifying glass)](images/file-6a6a158d697f1.jpg " ")
+{{2}}
+<section>
+![search icon (magnifying glass)](images/icon_search_winnie.jpg)<!-- width="10%"-->
 
-**Step 2: Search using keywords and phrases**
+## Step 2: Search using keywords and phrases
 
 She begins with a simple keyword search: **"barley"**.
 
 To increase precision, she also searches for an exact phrase: **"Early Bronze Age".**
 
 This helps her find records that specifically refer to the period she is interested in.
+</section>
 
----
 
-![almost-equal icon (wavey equal sign)](images/file-6a6a15a6b02af.jpg " ")
+{{3}}
+<section>
+![almost-equal icon (wavey equal sign)](images/icon_similar_winnie.jpg)<!-- width="10%"-->
 
-**Step 3: Expand the search using synonyms and controlled vocabularies**
+## Step 3: Expand the search using synonyms and controlled vocabularies
 
 While reviewing results, Anita notices that some datasets use scientific or alternative terminology.
 
@@ -2639,12 +2634,14 @@ and
 - "archaeobotany" OR **palaeoethnobotany**.
 
 This helps her discover datasets that use different naming conventions.
+</section>
 
----
 
-![icon of venn diagramm ("AND")](images/file-6a6a15afada9b.jpg " ")
+{{4}}
+<section>
+![icon of venn diagramm ("AND")](images/icon_venn_winnie.jpg)<!-- width="10%"-->
 
-**Step 4: Combine concepts using Boolean operators**
+## Step 4: Combine concepts using Boolean operators
 
 To focus on records relevant to her research question, Anita **combines concepts:**
 
@@ -2657,12 +2654,14 @@ She may further refine the search by adding another concept:
 If unwanted results appear, she can **exclude** them:
 
 "Bronze Age" **NOT** "Iron Age".
+</section>
 
----
 
-![filter icon (a funnel)](images/file-6a6a15bbae885.jpg " ")
+{{5}}
+<section>
+![filter icon (a funnel)](images/icon_filter_winnie.jpg)<!-- width="10%"-->
 
-**Step 5: Use metadata searches and filters**
+## Step 5: Use metadata searches and filters
 
 The search still returns many results. Anita therefore applies **metadata filters** such as:
 
@@ -2672,53 +2671,22 @@ The search still returns many results. Anita therefore applies **metadata filter
 - **Access:** Openly available
 
 Instead of adding more search terms, she uses the available metadata to **focus** on the most relevant records.
+</section>
 
----
 
-![repetition icon (five arrows in a circle)](images/file-6a6a28f21b63a.png " ")
+{{6}}
+<section>
+![repetition icon (five arrows in a circle)](images/icon_repeat_winnie.png)<!-- width="10%"-->
 
-**Step 6: Refine and repeat**
+## Step 6: Refine and repeat
 
 As Anita explores datasets, she discovers new terminology, repositories, and data providers. She adapts her search accordingly and repeats earlier steps with improved search terms and filters.
 
 By combining keywords, phrases, controlled vocabularies, Boolean operators, metadata searches, and filters, Anita gradually builds a set of relevant datasets for her comparative study.
-
----
-
-## Bildverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-69eb204d9b2c3.PNG` | Anita standing under a green magnifying glass | – | U (unbekannt) |
-| `images/file-6a6a1599e4c35.jpg` | list icon (bullet points) | – | U (unbekannt) |
-| `images/file-6a6a158d697f1.jpg` | search icon (magnifying glass) | – | U (unbekannt) |
-| `images/file-6a6a15a6b02af.jpg` | almost-equal icon (wavey equal sign) | – | U (unbekannt) |
-| `images/file-6a6a15afada9b.jpg` | icon of venn diagramm ("AND") | – | U (unbekannt) |
-| `images/file-6a6a15bbae885.jpg` | filter icon (a funnel) | – | U (unbekannt) |
-| `images/file-6a6a28f21b63a.png` | repetition icon (five arrows in a circle) | – | U (unbekannt) |
-
-## Hinweisliste
-
-- **Lizenz:** Die Bildlizenzen sind jeweils mit `U` angegeben; eine konkrete Lizenz ist in den Bildmetadaten nicht vorhanden.
-- **Caption:** Für die Bilder sind keine `title`-Angaben vorhanden. Daher wurde keine Caption ergänzt.
-- **Persona-Zuordnung:** Der erste Abschnitt „Anita Example“ wurde als @Anita umgesetzt. Die weiteren Schritte enthalten keine expliziten Persona-Fragen oder -Antworten.
-- **Korrekturvorschläge:** Keine offensichtlichen Tippfehler identifiziert.
-- **Unvollständige Texte:** Keine.
-- **Platzhalter:** Keine.
-- **Quizze:** Keine.
+</section>
+</div>
 
 
-
-<!--
-author: 
-email: 
-version: 1.0
-language: en
-narrator: 
-comment: 4.5.2 Example 2: Biodiversity
-logo: 
-license: CC BY 4.0
--->
 
 # 4.5.2 Example 2: Biodiversity
 
