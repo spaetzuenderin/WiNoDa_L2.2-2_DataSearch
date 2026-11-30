@@ -2573,7 +2573,6 @@ A typical research data search might involve the following steps:
 
 ### 4.5.1 Example 1: Archaeology
 
-
 @ExampleA(```<h3>Example 1 - Archaeology</h3>
 <p>
 Anita is preparing a comparative study of Early Bronze Age crop remains. 
@@ -2690,15 +2689,25 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 
 # 4.5.2 Example 2: Biodiversity
 
-![Susan standing under a green magnifying glass](images/file-69eb2086bf569.PNG "Image unbenannt")
-<!-- license: U -->
+@ExampleB(```<h3>Example 2: Biodiversity</h3>
+<p>
+Susan is studying the distribution of pollinating beetles across Europe to investigate changes in their ranges over time. 
+</p>
+<p>
+She wants to find specimen records, occurrence datasets, and related documentation from multiple repositories. 
+</p>
+<p>
+Rather than relying on a single search query, she gradually refines her search strategy.
+</p>
+```)
 
-Susan is studying the distribution of pollinating beetles across Europe to investigate changes in their ranges over time. She wants to find specimen records, occurrence datasets, and related documentation from multiple repositories. Rather than relying on a single search query, she gradually refines her search strategy.
+<div class="persona--susan">
+{{1}}
+<section>
 
 ## Step 1: Identify key concepts
 
-![list icon (bullet points)](images/file-6a6a1599e4c35.jpg "Image Unbenannt")
-<!-- license: U -->
+![list icon (bullet points)](images/icon_list_winnie.jpg)<!-- width="10%"-->
 
 Susan starts by identifying the main concepts from her research question:
 
@@ -2775,7 +2784,8 @@ Instead of adding more search terms, she uses the available metadata to focus on
 ![repetition icon (five arrows in a circle)](images/file-6a6a28dce463a.png "Image Unbenannt")
 <!-- license: U -->
 
-As Susan explores datasets, she discovers new species names, taxonomic classifications, repositories, and data providers. She adapts her search accordingly and repeats earlier steps with improved search terms and filters.
+As Susan explores datasets, she discovers new species names, taxonomic classifications, repositories, and data providers. She adapts her search accoarticlengly and repeats earlier
+ steps with improved search terms and filters.
 
 By combining keywords, phrases, controlled vocabularies, Boolean operators, metadata searches, and filters, Susan gradually builds a comprehensive set of biodiversity records for her study.
 
@@ -2784,14 +2794,26 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 ## Bildverzeichnis
 
 | Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-69eb2086bf569.PNG` | Susan standing under a green magnifying glass | Image unbenannt | U |
-| `images/file-6a6a1599e4c35.jpg` | list icon (bullet points) | Image Unbenannt | U |
+|---
+</section> 
+
+
+{{2}}
+<section>
+![search icon (magnifying glass)](images/icon_search_winnie.jpg)<!-- width="10%"-->
+
+## Step 2: Search using keywords and phrases list icon (bullet points) | Image Unbenannt | U |
 | `images/file-6a6a158d697f1.jpg` | search icon (magnifying glass) | Image Unbenannt | U |
 | `images/file-6a6a15a6b02af.jpg` | almost-equal icon (wavey equal sign) | Image Unbenannt | U |
-| `images/file-6a6a15afada9b.jpg` | icon of venn diagramm ("AND") | Image Unbenannt | U |
-| `images/file-6a6a15bbae885.jpg` | filter icon (a funnel) | Image Unbenannt | U |
-| `images/file-6a6a28dce463a.png` | repetition icon (five arrows in a circle) | Image Unbenannt | U |
+| `images/file-6a6a1
+</section>
+
+
+{{3}}
+<section>
+![almost-equal icon (wavey equal sign)](images/icon_similar_winnie.jpg)<!-- width="10%"-->
+
+## Step 3: Expand the search using synonyms and controlled vocabularies repetition icon (five arrows in a circle) | Image Unbenannt | U |
 
 ---
 
@@ -2804,16 +2826,14 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 - **Unklare Persona-Zuordnungen:** Keine. Die Persona Susan wurde im Fließtext genannt, aber nicht als H5P-Persona-Makro ausgezeichnet.
 - **Quizze:** Keine enthalten.
 - **Randomisierung:** Nicht zutreffend.
-- **Bildlizenzen:** Alle sieben Bilder weisen in den Quelldaten die Lizenzangabe `U` auf. Diese wurde unverändert übernommen.
+- **Bildlizenzen:** Alle sieben
+</section>
 
+{{4}}
+<section>
+![icon of venn diagramm ("AND")](images/icon_venn_winnie.jpg)<!-- width="10%"-->
 
-<!--
-author:
-email:
-version: 1.0
-language: en
-narrator:
-comment: 4.5.3 Example 3: Collection Management
+## Step 4: Combine concepts using Boolean operators 4.5.3 Example 3: Collection Management
 logo:
 license: CC BY 4.0
 -->
@@ -2823,7 +2843,15 @@ license: CC BY 4.0
 ![Kai standing under a green magnifying glass](images/file-69eb20b57cd8d.PNG "Image unbenannt")
 <!-- license: U -->
 
-Kai is working to make his museum's insect collection more accessible and reusable. The collection has already been digitised, and he now wants to connect it with other collections using Linked Open Data. To do this, he looks for examples of how other museums publish their collection data, which standards they use, and how they make their collections interoperable. Rather than relying on a single search query, he gradually refines his search strategy.
+Kai is working to make his museum's insect collection more accessible and reusable. The collection has already been digitised, and he now wants to connect it 
+</section>
+
+
+{{5}}
+<section>
+![filter icon (a funnel)](images/icon_filter_winnie.jpg)<!-- width="10%"-->
+
+## Step 5: Use metadata searches and filterss they use, and how they make their collections interoperable. Rather than relying on a single search query, he gradually refines his search strategy.
 
 ## Step 1: Identify key concepts
 
@@ -2833,14 +2861,14 @@ Kai is working to make his museum's insect collection more accessible and reusab
 Kai starts by identifying the main concepts for his project:
 
 - insect collection
-- Linked Open Data
-- specimen identifiers
+- Linked Open</section>
 
-These become his initial search terms.
 
-## Step 2: Search using keywords and phrases
+{{6}}
+<section>
+![repetition icon (five arrows in a circle)](images/icon_repeat_winnie.png)<!-- width="10%"-->
 
-![search icon (magnifying glass)](images/file-6a6a158d697f1.jpg "Image Unbenannt")
+## Step 6: Refine and repeat](images/file-6a6a158d697f1.jpg "Image Unbenannt")
 <!-- license: U -->
 
 He begins with a simple keyword search:
@@ -2853,7 +2881,8 @@ To increase precision, he also searches for an exact phrase:
 
 This helps him find projects, documentation, and collection records that describe how museums publish and connect their data.
 
-## Step 3: Expand the search using synonyms and controlled vocabularies
+## Step 3: Expand the search using synonyms and controlled</section>
+</article> vocabularies
 
 ![almost-equal icon (wavey equal sign)](images/file-6a6a15a6b02af.jpg "Image Unbenannt")
 <!-- license: U -->
