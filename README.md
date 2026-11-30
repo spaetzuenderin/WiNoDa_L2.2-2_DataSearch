@@ -2204,10 +2204,7 @@ re3data filters can be used to identify repositories with open or partially open
 </div>
 
 
-
-
 ## 3.2 Summary - Finding Open Research Data
-
 
 <!---
 style
@@ -2227,8 +2224,6 @@ style
 width="100%"-->
 
 </div>
-
-
 
 <div>
 <!-- style="color: #AFCA0B; font-family: Arial; font-size: 1.5em;" -->
@@ -2250,19 +2245,16 @@ At the **infrastructure level** (e.g. repository registries such as re3data), us
 </div>
 
 
-
 # 4 – How to find object-related research data: Search strategies
 
+![Kai, Winnie, Anita, Dave and Susan sitting around a table with drinks and food](images/4_Coffee-Round_Susan.png)
 @AnitaH(```How do I create a solid search strategy for research data?```)
 
-![Kai, Winnie, Anita, Dave and Susan sitting around a table with drinks and food](images/file-6a719c51af6f6.png " ")
-<!-- license: U -->
-
-@Susan_(```Once you have identified a suitable repository, aggregator, portal, or research platform, the next step is deciding **how to search effectively**.
-
+@Susan_(```<p>Once you have identified a suitable repository, aggregator, portal, or research platform, the next step is deciding **how to search effectively**.
+</p><p>
 Successful data searches require more than entering a single keyword. Researchers often combine different search techniques, including **keyword or phrase searches**, **controlled vocabularies**, **Boolean operators**, **metadata searches**, and **filters**.
-
-And they **continuously refine their searches** as they learn more about the available data.```)
+</p><p>
+And they **continuously refine their searches** as they learn more about the available data.</p>```)
 
 <!-- style="color: #AFCA0B; font-family: Arial; font-size: 1.5em;" -->
 In a Nutshell:
@@ -2276,39 +2268,6 @@ A good **search strategy** helps you:
 - discover data described using different terminology,
 - identify additional sources and related datasets.
 </section>
-
----
-
-## Bildverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-699888b3b742a.png` | Anita's head in an orange circle. Anita asks | Anita | U |
-| `images/file-6a719c51af6f6.png` | Kai, Winnie, Anita, Dave and Susan sitting around a table with drinks and food | [Keine Caption vorhanden] | U |
-| `images/file-69989fc2600f2.png` | Susan's head in a square frame. Susan explains | Susan explains | U |
-| [Dateiname fehlt] | Susan, Kai, Winnie, Anita and Dave sitting around a table with mugs and pastries. | [Keine Caption vorhanden] | U |
-
-## Hinweise und Korrekturvorschläge
-
-- **Fehlende Bilddatei:** Für das Bild mit Susan, Kai, Winnie, Anita und Dave (sitting around a table with mugs and pastries) ist kein Dateipfad angegeben. Daher wurde es nicht eingebunden.
-- **Persona-Zuordnung:** Die Frage wurde @AnitaH und die Erklärung @Susan_ zugeordnet.
-- **Bilddarstellung:** Die Anita- und Susan-Persona-Bilder werden durch die entsprechenden Makros repräsentiert und nicht separat eingebunden.
-- **Lizenz:** Die Bildlizenz ist in den Quelldaten jeweils mit `U` angegeben.
-- **Korrekturen:** Keine vorgenommen.
-- **Platzhalter:** Keine.
-- **Unvollständige Texte:** Keine.
-
-
-<!--
-author: 
-email: 
-version: 1.0
-language: en
-narrator: 
-comment: 
-logo: 
-license: CC BY 4.0
--->
 
 # 4.1 Keywords, phrases, synonyms, and controlled vocabularies
 
