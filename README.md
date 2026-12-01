@@ -3199,138 +3199,99 @@ width="100%"-->
 
 @AnitaH(```How can identifiers help me follow connections between resources?```)
 
-@Winnie_(```**Searching by a PID can help you locate a specific resource**. More importantly, it can also help you discover **related resources** connected through persistent identifiers.
-
+@Winnie_(```
+<p>
+**Searching by a PID can help you locate a specific resource**. More importantly, it can also help you discover **related resources** connected through persistent identifiers.
+</p>
+<p>
 This can be particularly useful in archaeology, where publications, excavation sites, datasets, objects, images, collections, and researchers are often closely linked.
-
+</p>
+<p>
 PIDs also **support linked-data approaches** by creating machine-readable connections between related resources.
+</p>
+```)
 
-Therefore, many archaeological repositories, aggregators, and research infrastructures use persistent identifiers to connect:```)
+<article class="persona--winnie">
 
-- publications
-- datasets
-- objects
-- images
-- excavations
-- researchers
+Therefore, many archaeological repositories, aggregators, and research infrastructures use persistent identifiers to connect:
+<div style="text-align: center;">
+publications <-> datasets <-> objects <-> images <-> excavations <-> researchers 
+</div>
 
-@Winnie_(```through persistent identifiers.
 
-**For example,** you could start with:
+## For example,
+you could start with:
 
-🔎 a publication DOI
-
-which links to:
-
-➡️ dataset DOI
-
-which may link to:
-
-➡️excavation archive or repository record or collection record or project record...
-
-which links to:
-
-➡️object records in Arachne
-
-which link to:
-
-➡️related publications```)
-
-<!-- style="color: #AFCA0B; font-family: Arial; font-size: 1.5em;" -->
-In a Nutshell:
-
-<!-- style="color: #2581C4" -->
+{{1}}
 <section>
-
-PIDs create a network of connected resources that researchers can navigate to discover additional data and contextual information.
-
+a **publication DOI**
+which links to:
 </section>
 
----
+{{2}}
+<section>
+a **dataset DOI**
 
-## Bildverzeichnis
+which may link to:
+</section>
 
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| images/file-699888b3b742a.png | Anita's head in an orange circle. Anita asks | Anita | U |
-| images/file-6a4bcd1fcc57b.png | Winnie's head in a square frame. Winnie answers | Winnie answers | U |
+{{3}}
+<section>
+an **excavation archive** or a **repository record** or a **collection record** or a **project record**...
 
-## Hinweisliste
+which links to:
+</section>
 
-- **Platzhalter:** Keine.
-- **Fehlende Alt-Texte:** Keine.
-- **Unvollständige Texte:** Keine.
-- **Korrekturvorschläge:**
-  - "➡️excavation" → Vorschlag: "➡️ excavation" (fehlendes Leerzeichen).
-  - "or repository record or collection record or project record" → stilistischer Korrekturvorschlag: Aufzählung mit Kommas.
-- **Unklare Zuordnungen:** Keine.
-- **Quiz-Randomisierung:** Nicht zutreffend.
-- **Bildlizenzen:** Beide Bildlizenzen sind im Export mit "U" angegeben. Die Kurslizenz wurde gemäss Vorgabe als CC BY 4.0 eingetragen.
+{{4}}
+<section>
+**object records** in Arachne
 
-<!--
-author: Asta v. Schröder (WiNoDa Knowledge Lab)
-email:
-version: 1.0
-language: en-GB
-narrator: UK English Female
-comment: Chapter 5.3 – Searching with PIDs
-logo:
-license: CC BY 4.0
--->
+which link to:
+</section>
+
+{{5}}
+<section>
+**related publications**
+</section>
+
+</article>
+
+
 
 ## 5.3 Searching with PIDs
 
 @AnitaH(```How can I use identifiers in a data search?```)
 
-@Winnie_(```Services such as:```)
-
-- DataCite Commons
-- OpenAIRE
-- ARIADNE Portal
-
-@Winnie_(```use persistent identifiers to display **connections between datasets, publications, researchers, projects, and organisations**.
-
-Instead of searching with keywords alone, researchers can search directly for identifiers such as:```)
-
-- **DOI**
-- **ORCID**
-- **project identifiers**
-- **organisation identifiers**
-
-@Winnie_(```to **discover related resources** that keyword searches may miss.
-
-The following examples illustrate two common ways of using persistent identifiers as search tools.```)
-
----
-
-## Bildverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| images/file-699888b3b742a.png | Anita's head in an orange circle. Anita asks | Anita | U |
-| images/file-6a4bcd1fcc57b.png | Winnie's head in a square frame. Winnie answers | Winnie answers | U |
-
-## Hinweisliste
-
-- **Platzhalter:** Keine.
-- **Fehlende Alt-Texte:** Keine.
-- **Unvollständige Texte:** Keine.
-- **Korrekturvorschläge:** Keine offensichtlichen Rechtschreib- oder Grammatikfehler festgestellt.
-- **Unklare Zuordnungen:** Keine.
-- **Quiz-Randomisierung:** Nicht zutreffend.
-- **Bildlizenzen:** Beide Bildlizenzen sind im Export mit "U" angegeben. Die Kurslizenz wurde gemäss Vorgabe als CC BY 4.0 eingetragen.
+@Winnie_(```
+<p>
+Services such as:
+</p>
+<ul>
+<li> DataCite Commons </li>
+<li> OpenAIRE </li>
+<li> ARIADNE Portal </li>
+</ul>
+<p>
+use persistent identifiers to display **connections between datasets, publications, researchers, projects, and organisations**.
+</p>
+<p>
+Instead of searching with keywords alone, researchers can search directly for identifiers such as:
+</p>
+<ul>
+<li> **DOI** </li>
+<li> **ORCID** </li>
+<li> **project identifiers** </li>
+<li> **organisation identifiers** </li>
+</ul>
+<p> 
+to **discover related resources** that keyword searches may miss.
+</p>
+<p>
+The following examples illustrate two common ways of using persistent identifiers as search tools.
+</p>
+```)
 
 
-<!--
-author: Asta v. Schröder (WiNoDa Knowledge Lab)
-email:
-version: 1.0
-language: en-GB
-narrator: UK English Female
-comment: Chapter 5.3.1 – Example 1: DOI
-logo:
-license: CC BY 4.0
--->
 
 ### 5.3.1 Example 1: DOI
 
