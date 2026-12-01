@@ -3132,7 +3132,7 @@ In the previous chapter, we explored search strategies based on keywords, phrase
 
 @Winnie_(```
 <p>
-**PIDs** (like DOI, ORCID, Handle, ARK, GUID, etc) **provide stable, unique references to digital entities.**
+**PIDs** (such as DOI, ORCID, Handle, ARK, or GUID) **provide stable, unique references to digital entities.**
 </p>
 <p>
 They help researchers discover, identify, cite, and connect datasets, publications, people, specimens, collections, and other resources.
@@ -3158,51 +3158,42 @@ In a Nutshell:
 </section>
 
 
-## Further information
+### Good to know
 
-@Winnie(```Want to learn more about PIDs?```)
+<!---
+style
+.lia-figure {
+  float: none !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+--->
 
-- See the previous course in this series on **Reusing object-related data, esp. Chapter 3**
+<div style="display: flex; align-items: flex-start; gap: 1em;">
 
-or
+<div style="flex: 0 0 30%; min-width: 0;">
 
-- check the website of **PID4NFDI** for more information: https://pid.services.base4nfdi.de/
+![Winnie sitting behind a blue desk with a lime-green telephone, holding the receiver. Above her is a large "i" in a circle](images/Info-Winnie.PNG)<!--
+width="100%"-->
 
----
+</div>
 
-## Bildverzeichnis
+<div>
 
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| images/file-699895d334e36.png | Winnie's head in a square frame. Winnie answers | Winnie answers | U |
-| images/file-6a719c672e6e6.png | Kai, Winnie, Anita, Dave and Susan sitting around a table with drinks and food | Image Unbenannt | U |
-| images/file-699888b3b742a.png | Anita's head in an orange circle. Anita asks | Anita | U |
-| images/file-6a4bcd1fcc57b.png | Winnie's head in a square frame. Winnie answers | Winnie answers | U |
-| images/file-69989c72f2355.PNG | Winnie sitting behind a blue desk with a lime-green telephone, holding the receiver. Above her is a large "i" in a circle | Winnie | U |
+>[!NOTE] **Good to know**
+>Do you want to learn more about PIDs?
+>- See the previous course in this series on 
+>> **Reusing Object-related Research Data.** © 2026 by Sophie Kobialka (ORCID: https://orcid.org/0000-0002-6255-0652) as part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0. <br>To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0.
+>, especially Chapter 3
+>or
+>- check the website of **PID4NFDI** for more information: 
+>>[https://pid.services.base4nfdi.de/](https://pid.services.base4nfdi.de/)
 
-## Hinweisliste
+</div>
+</div>
 
-- **Platzhalter:** Keine.
-- **Fehlende Alt-Texte:** Keine.
-- **Unvollständige Texte:** Keine.
-- **Korrekturvorschläge:**
-  - "like DOI, ORCID, Handle, ARK, GUID, etc" → Vorschlag: "such as DOI, ORCID, Handle, ARK and GUID". 
-  - "esp." → Vorschlag: "especially".
-- **Unklare Zuordnungen:** 
-  - Die abschliessende Informationsseite wurde als Winnie-Information übernommen, da sie im H5P-Inhalt den Titel "Winnie Infopage" trägt.
-- **Quiz-Randomisierung:** Nicht zutreffend.
-- **Bildlizenzen:** Die Bildlizenzen sind im Export jeweils mit "U" angegeben. Die Kurslizenz wurde gemäss Vorgabe als CC BY 4.0 eingetragen.
 
-<!--
-author: Asta v. Schröder (WiNoDa Knowledge Lab)
-email:
-version: 1.0
-language: en-GB
-narrator: UK English Female
-comment: Chapter 5.2 – Benefits of PIDs
-logo:
-license: CC BY 4.0
--->
 
 ## 5.2 Benefits of PIDs
 
