@@ -3305,22 +3305,19 @@ The **paper cites a dataset DOI.**
 <p>
 Instead of searching by title or keywords, **Anita can search directly for the DOI** using:
 </p>
-<ul>
-  <li>ADS (Archaeology Data Service)</li>
-  <li>OpenAIRE</li>
-  <li>DataCite Commons</li>
-  <li>Google Dataset Search</li>
-  <li>repository search interfaces</li>
-</ul>
+- ADS (Archaeology Data Service)
+- OpenAIRE
+- DataCite Commons
+- Google Dataset Search
+- repository search interfaces
+
 <p>
 This leads directly to the referenced dataset.
 </p>
 <h3>**Benefit**</h3>
-<ul>
-  <li>precise retrieval</li>
-  <li>no ambiguity</li>
-  <li>direct connection between publication and dataset</li>
-</ul>
+- precise retrieval
+- no ambiguity
+- direct connection between publication and dataset
 ```)
 
 
@@ -3339,20 +3336,17 @@ Susan discovers a researcher who has published extensively on *Sympetrum striola
 <p>
 She **searches the researcher's ORCID profile** and finds:
 </p>
-<ul>
-  <li>datasets</li>
-  <li>publications</li>
-  <li>project outputs</li>
-  <li>linked repositories</li>
-</ul>
+- datasets
+- publications
+- project outputs
+- linked repositories
+
 
 <h3>**Benefit**</h3>
+- discovery of outputs associated with a specific researcher
+- exploration of research networks and collaborations
+- reliably exclusion of search results for works by researchers with similar or identical names
 
-<ul>
-  <li>discovery of outputs associated with a specific researcher</li>
-  <li>exploration of research networks and collaborations</li>
-  <li>reliable exclusion of search results for works by researchers with similar or identical names</li>
-</ul>
 ```)
 
 
