@@ -1962,7 +1962,7 @@ To search through millions of occurrence records, including historical collectio
 
 # 3 - Where to find Open Data
 ![Susan, Kai, Winnie, Anita and Dave sitting around a table with mugs and pastries.](images/2_Coffee-Round_Dave.png)
-@DaveH(```Where can I search specifically for Open Research Data?```)
+@KaiH(```Where can I search specifically for Open Research Data?```)
 
 @Winnie_(```<p>According to the **Open Definition** [https://opendefinition.org](https://opendefinition.org/), “Open data and content can be **freely used, modified, and shared** by **anyone** for **any purpose**.” 
 </p>
@@ -3110,71 +3110,40 @@ To reduce the number of results further, you can apply [->[(filters)]].
 
 # 5 – Persistent identifiers (PIDs)
 
-@AnitaH(```Have you ever considered using persistent identifiers to find research data?```)
+![Susan, Kai, Winnie, Anita and Dave sitting around a table with mugs and pastries.](images/3_Coffee-table.png)
+@DaveH(```Have you ever considered using persistent identifiers to find research data?```)
 
-@Winnie_(```<p>In the previous chapter, we explored search strategies based on keywords, phrases, and metadata.</p>
-
-<p><strong>However, search terms are not the only way to discover data.</strong> Another option is to search by identifier rather than by description.</p>
-
-<p>Most researchers think of <strong>PIDs</strong> primarily as identifiers assigned to datasets, publications, or researchers. However, one of their main purposes is to make these resources <em>findable</em> and connect them to related information.</p>
-
-<p><strong>Therefore, PIDs are also powerful search tools.</strong></p>```)
-
----
-
-## Bildverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-699895d334e36.png` | Winnie's head in a square frame. Winnie answers | Winnie answers | U |
-| `images/file-6a719c672e6e6.png` | Kai, Winnie, Anita, Dave and Susan sitting around a table with drinks and food | Image Unbenannt | U |
-| Kein Dateipfad vorhanden | Susan, Kai, Winnie, Anita and Dave sitting around a table with mugs and pastries. | Image Unbenannt | U |
-
-## Hinweise zur Kapiteldatei
-
-- **Platzhalter:** Keine.
-- **Fehlende Alt-Texte:** Keine.
-- **Unvollständige Texte:** Keine.
-- **Korrekturen:** Keine.
-- **Persona-Zuordnung:** Die Frage wurde aufgrund des Kapiteltitels „Anita Question“ mit `@AnitaH` umgesetzt. Die Erklärung wurde aufgrund des H5P-Titels „Winnie Answer / Explanation“ mit `@Winnie_` umgesetzt.
-- **Stilzuordnung:** Die beiden Bilder der Gesprächssituation wurden dokumentiert, aber nicht separat eingebunden, da Persona-Makros verwendet werden.
-- **Unklare Bildzuordnung:** Das dritte Bild besitzt keinen Dateipfad. Es kann daher nicht als Markdown-Bild eingebunden werden.
-- **Lizenz:** Die Kurslizenz CC BY 4.0 wurde im Header angegeben. Die Bildlizenzen sind in der Quelle jeweils mit `U` angegeben.
-
-<!--
-author: Asta v. Schröder (WiNoDa Knowledge Lab)
-email:
-version: 1.0
-language: en-GB
-narrator: UK English Female
-comment: Chapter 5.1 – Importance of PIDs
-logo:
-license: CC BY 4.0
--->
-
-# 5 – Persistent identifiers (PIDs)
+@Winnie_(```
+<p>
+In the previous chapter, we explored search strategies based on keywords, phrases, and metadata.
+</p>
+<p>
+**However, search terms are not the only way to discover data.** Another option is to search by identifier rather than by description.
+</p>
+<p>Most researchers think of **PIDs** primarily as identifiers assigned to datasets, publications, or researchers. However, one of their main purposes is to make these resources ***findable*** and connect them to related information.</p>
+<p>
+**Therefore, PIDs are also powerful search tools.**
+</p>
+```)
 
 ## 5.1 Importance of PIDs
 
-@AnitaH(```Have you ever considered using persistent identifiers to find research data?```)
+@AnitaH(```Why are persistent identifiers important?```)
 
-@Winnie_(```In the previous chapter, we explored search strategies based on keywords, phrases, and metadata.
-
-**However, search terms are not the only way to discover data.** Another option is to search by identifier rather than by description.
-
-Most researchers think of **PIDs** primarily as identifiers assigned to datasets, publications, or researchers. However, one of their main purposes is to make these resources *findable* and connect them to related information.
-
-**Therefore, PIDs are also powerful search tools.**```)
-
-@Anita(```Why are persistent identifiers important?```)
-
-@Winnie_(```**PIDs** (like DOI, ORCID, Handle, ARK, GUID, etc) **provide stable, unique references to digital entities.**
-
+@Winnie_(```
+<p>
+**PIDs** (like DOI, ORCID, Handle, ARK, GUID, etc) **provide stable, unique references to digital entities.**
+</p>
+<p>
 They help researchers discover, identify, cite, and connect datasets, publications, people, specimens, collections, and other resources.
-
+</p>
+<p>
 Because identifiers remain stable even when web addresses change, they **support long-term access and interoperability**.
-
-Many repositories, aggregators, and research infrastructures use PIDs to connect related resources.```)
+</p>
+<p>
+Many repositories, aggregators, and research infrastructures use PIDs to connect related resources.
+</p>
+```)
 
 <!-- style="color: #AFCA0B; font-family: Arial; font-size: 1.5em;" -->
 In a Nutshell:
@@ -3188,7 +3157,8 @@ In a Nutshell:
 
 </section>
 
-### Further information
+
+## Further information
 
 @Winnie(```Want to learn more about PIDs?```)
 
