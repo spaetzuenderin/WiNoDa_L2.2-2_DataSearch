@@ -2993,7 +2993,7 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 
 </div>
 
-### 4.5.4 Quiz
+## 4.6 Quiz
 <!---
 
 style
@@ -3417,18 +3417,51 @@ These connections allow researchers to discover related resources that might not
 
 
 ## 5.5 Quiz
+<!---
 
-![Anita standing under a green question mark](images/file-699897ee8561b.PNG "[ALT-TEXT FEHLT]")
-<!-- Lizenz: U -->
+style
 
+.lia-figure {
+
+  float: none !important;
+
+  max-width: 100% !important;
+
+  width: 100% !important;
+
+  margin: 0 !important;
+
+}
+
+--->
+
+<div style="display: flex; align-items: flex-start; gap: 1em;">
+<div style="flex: 0 0 30%; min-width: 0;">
+
+![Anita standing under a large question mark](images/Quiz-Anita.PNG)<!--
+
+width="100%"-->
+
+</div>
+
+<div class="persona--anita">
+
+Let's repeat what we have learned.<br>
+Klick the arrows on the green button to proceed.
+
+</div>
+</div>
+
+
+
+{{1-2}}
 <section>
 
-<!-- question 1: WiNoDa_03_004_0683a_Multiple-Choice_1 -->
-<!-- license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0007-5852-771X) as part of WiNoDa Knowledge Lab | yearFrom: 2026 | contentType: Multiple Choice -->
+<!--- question 1: WiNoDa_03_004_0683a_Multiple-Choice_1 | license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0007-5852-771X) as part of WiNoDa Knowledge Lab | yearFrom: 2026 | contentType: Multiple Choice --->
 
 **You find a publication relevant to your current research.**
 
-The article provides a dataset DOI.
+**The article provides a dataset DOI.**
 
 **What is your best search strategy for finding the referenced dataset?**
 
@@ -3437,7 +3470,6 @@ data-randomize
 data-text-solved="Correct. A DOI is a unique and persistent identifier. Searching for it directly is the most precise way to locate the referenced dataset and any associated metadata."
 data-text-failed="Search for keywords from the dataset title instead: Keyword searches may retrieve multiple similar datasets or miss the dataset entirely if different terminology is used. The DOI provides a direct route to the exact dataset. | Search for \"Bronze Age barley\" in several repositories: This may retrieve relevant datasets, but it is less precise than using the DOI, which uniquely identifies the referenced dataset. | Search for the author's ORCID profile first: An ORCID profile may lead to datasets associated with the researcher, but the DOI already provides a direct link to the specific dataset cited in the publication."
 -->
-
 [(X)] Search the DOI directly in a repository or aggregator.
 
 [( )] Search for keywords from the dataset title instead.
@@ -3448,7 +3480,8 @@ data-text-failed="Search for keywords from the dataset title instead: Keyword se
 
 </section>
 
-     {{2-3}}
+
+{{2-3}}
 <section>
 
 <!-- question 2: WiNoDa_03_004_0683a_Multiple-Choice_2 -->
@@ -3474,7 +3507,8 @@ data-text-failed="DOI: A DOI identifies a specific research output, such as a da
 
 </section>
 
-     {{3-4}}
+
+{{3-4}}
 <section>
 
 <!-- question 3: WiNoDa_03_004_0683a_Multiple-Choice_3 -->
