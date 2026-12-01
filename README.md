@@ -3379,43 +3379,44 @@ From the ROR record and linked resources, he finds:
 ```)
 
 
-### 5.4 Summary - PIDs
+## 5.4 Summary - Searching with PIDs
+<!---
+style
+.lia-figure {
+  float: none !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+--->
 
-@Winnie_(```Summary - Searching with PIDs
+<div style="display: flex; align-items: flex-start; gap: 1em;">
+
+<div style="flex: 0 0 30%; min-width: 0;">
+
+![Winnie standing](images/Winnie_standing.png)<!--
+width="100%"-->
+
+</div>
+
+<div>
+<!-- style="color: #AFCA0B; font-family: Arial; font-size: 1.5em;" -->
+In a Nutshell
+
+<!-- style="color: #2581C4" -->
+<section>
 
 In the examples, the identifier acts as a starting point for discovering additional connected resources.
 
 Persistent identifiers help create links between many different types of research outputs, people, organisations, collections, and infrastructures.
 
-These connections allow researchers to discover related resources that might not be found through keyword searches alone.```)
-
----
-
-## Bildverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-6a4bcd1fcc57b.png` | Winnie's head in a square frame. Winnie answers | Winnie answers | U (unbekannt) |
-
-## Hinweisliste
-
-- **Lizenz:** Die Bildlizenz ist im Export mit `U` angegeben. Die Kurslizenz wurde gemäß Vorgabe als CC BY 4.0 übernommen.
-- **Persona:** Die Zuordnung zu `@Winnie_` erfolgt aufgrund des H5P-Titels „Winnie Answer / Explanation“.
-- **Keine Quizfragen** in diesem Kapitel.
-- **Keine fehlenden Alt-Texte** oder abgeschnittenen Texte.
-- **Keine Platzhalter** erkannt.
-- **Keine Korrekturvorschläge.**
+These connections allow researchers to discover related resources that might not be found through keyword searches alone.
+</section>
+</div>
+</div>
 
 
-<!--
-author: Asta v. Schröder (WiNoDa Knowledge Lab)
-version: 1.0.0
-language: en
-comment: Chapter 5.5 Quiz – Persistent Identifiers (PIDs)
-license: CC BY 4.0
--->
-
-# 5.5 Quiz
+## 5.5 Quiz
 
 ![Anita standing under a green question mark](images/file-699897ee8561b.PNG "[ALT-TEXT FEHLT]")
 <!-- Lizenz: U -->
