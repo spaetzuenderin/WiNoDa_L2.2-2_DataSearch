@@ -100,6 +100,8 @@ script:   https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.js
 
 -->
 
+# Searching for object-related research data
+
 # About this course
 <article>
 ![AI-generated image of our protagonists as brick toy minifigures in a museum workspace. Shelves with archive boxes, several laptops and a poster with boolean search operators on the wall](images/L2.2-2_Title-image_framed.png)
@@ -3543,7 +3545,7 @@ data-text-failed="Not quite... Persistent identifiers only connect resources tha
 
 
 
-# TODO 6 – Practical exercises
+# TO-DO / WIP 6 – Practical exercises
 
 - Independent search tasks
 - Reflection + comparison across systems
@@ -3567,38 +3569,40 @@ This is the **performance / transfer module**:
 - domain-specific application
 - integration of all previous modules
 
----
-
-## Bilderverzeichnis
-
-Keine Bilder im Kapitel vorhanden.
-
-## Hinweise und Korrekturvorschläge
-
-1. **Platzhalter:** Der Kapitelinhalt enthält den Titel „ToDo“ im H5P-Platzhalter. Dieser wurde nicht als zusätzliche Überschrift übernommen.
-2. **Unvollständige Inhalte:** Keine erkennbar.
-3. **Fehlende Metadaten:** Autor, E-Mail und Narrator sind in der Quelle nicht angegeben.
-4. **Korrekturen:** Keine sprachlichen Korrekturen vorgenommen.
-5. **Unklare Zuordnungen:** Keine.
 
 
+# 6.1 Quiz - Scenario-based Exercise
+<!---
+style
+.lia-figure {
+  float: none !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+--->
 
-<!--
-version: 1.0
-language: en
-comment: Chapter 6.1 Quiz – Practical exercises
-license: CC BY 4.0
--->
+<div style="display: flex; align-items: flex-start; gap: 1em;">
+<div style="flex: 0 0 30%; min-width: 0;">
 
-# 6.1 Quiz
+![Susan standing under a large question mark](images/Quiz-Susan.PNG)<!--
 
-## Historical occurrence data from Bavaria
+width="100%"-->
 
-@Winnie(```Historical occurrence data from Bavaria
+</div>
+
+<div class="persona--susan">
+
+<h3>Historical occurrence data from Bavaria</h3>
 
 In the 19th century, the Bavarian government carried out a survey of selected vertebrates. To do this, a pre-printed questionnaire was sent to all forestry offices in existence at the time, asking them to record the relevant species on it.
 
-Many of the forestry offices complied with the request, and the hand-completed forms have been preserved in the Bavarian State Archives. The information has been transferred to a dataset and is now available to researchers.```)
+Many of the forestry offices complied with the request, and the hand-completed forms have been preserved in the Bavarian State Archives. The information has been transferred to a dataset and is now available to researchers.
+
+</div>
+</div>
+
+
 
 ![A scan of a document containing a table and handwritten notes.](images/file-6afef93733dd2.png "A scan of a document containing a table and handwritten notes.")
 
@@ -3608,16 +3612,17 @@ ill.1 Meles meles (Linnaeus, 1758) observed in Germany (licensed under CC BY 4.0
 
 [PLATZHALTER: Source: to find out / make the quiz]
 
-## 6.1.1 Quiz
 
-{{1}}
+<article class="persona--susan">
+{{0}}
 
 <section>
 
-<!-- question 1: Unbenannt: Single Choice Set -->
-<!-- license: U | authors: [keine Angaben in den Quiz-Metadaten] | yearFrom: [keine Angabe] | contentType: Single Choice Set -->
+<!--- question 1: Unbenannt: Single Choice Set | license: U | authors: [keine Angaben in den Quiz-Metadaten] | yearFrom: [keine Angabe] | contentType: Single Choice Set --->
 
-@SusanH(```As well as dragonflies, Susan is a big fan of brown bears and also grew up in southern Germany. She would therefore like to know where brown bears were found in Bavaria in the mid-19th century.
+**As well as dragonflies, Susan is a big fan of brown bears and also grew up in southern Germany.** 
+
+**She would therefore like to know where brown bears were found in Bavaria in the mid-19th century.**
 
 **Which forestry office (location according to GADM) reported the brown bear (Ursus arctos)?**```)
 
@@ -3632,8 +3637,7 @@ ill.1 Meles meles (Linnaeus, 1758) observed in Germany (licensed under CC BY 4.0
 [( )] Zwiesel
 
 </section>
-
----
+</article>
 
 ## Bilderverzeichnis
 
@@ -3641,43 +3645,20 @@ ill.1 Meles meles (Linnaeus, 1758) observed in Germany (licensed under CC BY 4.0
 |---|---|---|---|
 | `images/file-6afef93733dd2.png` | A scan of a document containing a table and handwritten notes. | A scan of a document containing a table and handwritten notes. | U |
 
-*Das Winnie- und Susan-Persona-Bild wird nicht separat eingebunden, da die Persona-Makros verwendet werden.*
-
----
-
-## Hinweisliste
-
-1. **Platzhalter:** `Source: to find out / make the quiz` – Quelle noch zu ergänzen.
-2. **Korrekturvorschlag:** `therefound` wurde zu `therefore` korrigiert.
-3. **Quiz-Metadaten:** Autoren und `yearFrom` sind im ursprünglichen Single Choice Set nicht angegeben.
-4. **Quiz-Randomisierung:** Die Antwortreihenfolge wurde als randomisierbar behandelt, da keine sachlich vorgegebene Reihenfolge erkennbar ist.
-5. **Quiz-Lizenz:** Im ursprünglichen Quiz ist `U` angegeben. Keine Umdeutung zu CC BY 4.0.
-6. **Persona-Zuordnung:** Winnie wurde als erklärende Persona (@Winnie) und Susan als fragende Persona (@SusanH) zugeordnet.
-7. **Kursmetadaten:** Autor, E-Mail, Narrator und Logo sind in den übermittelten Kapiteldaten nicht enthalten.
 
 
-<!--
-author: N. N. (WiNoDa Knowledge Lab)
-version: 1.0.0
-language: en
-narrator: UK English Female
-comment: Attribution page of the WiNoDa Knowledge Lab course.
-logo: images/file-699c0bf6edb51.png
-
-license: CC BY 4.0
--->
 
 # Attribution page
 
 This course was created as part of
 
-![Logo WiNoDa Knowledge Lab](images/file-699c0bf6edb51.png)
+![Logo WiNoDa Knowledge Lab](images/Attribution/logo.png)<!-- width="30%"-->
 
 ---
 
-![CC BY icon](images/file-699c0e50a8839.png)
+![CC BY icon](images/Attribution/by.png)
 
-**Title of Course or H5P activity.**
+**Searching for object-related research data**
 
 © 2026 by N. N. (ORCID: XXXXXXX https://orcid.org/0009-0007-5852-771X) as part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0.
 
@@ -3723,31 +3704,5 @@ All content created or edited in this way is carefully checked and selected by u
 
 ![Funder's logo: NextGenerationEU](images/file-699c0e138cd1c.png)
 
----
 
-## Bildverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-699c0bf6edb51.png` | Logo WiNoDa Knowledge Lab | – | U |
-| `images/file-699c0e50a8839.png` | CC BY icon | – | U |
-| `images/file-699c0d0d69d2f.png` | Images of WiNoDa personas' minifigures standing in a row, below: attribution text. | – | U |
-| `images/file-699c0ddb35bcd.jpg` | Funder's logo: Federal Ministry of Research, Technology and Space | – | U |
-| `images/file-699c0e138cd1c.png` | Funder's logo: NextGenerationEU | – | U |
-
-## Hinweisliste
-
-**Platzhalter**
-- `Title of Course or H5P activity.`
-- `N. N.` – mehrere Stellen für Autorenschaft, Gestaltung, H5P-Aktivitäten und Peer Review.
-- `XXXXXXX` – ORCID-Platzhalter.
-- `(Institution)` – Institutionsplatzhalter.
-
-**Unklare Zuordnungen**
-- Die Kurslizenz ist als CC BY 4.0 angegeben; die einzelnen Bildlizenzen sind in den H5P-Metadaten lediglich mit `U` gekennzeichnet.
-- Eine Zuordnung der Bilder zu einer abweichenden Bildlizenz ist nicht möglich.
-
-**Korrekturvorschläge (nicht im Kurstext geändert)**
-- Keine offensichtlichen Rechtschreibkorrekturen vorgenommen.
-- „We would like to thank for their peer review and valuable feedback“: möglicherweise fehlt ein Objekt bzw. eine Ergänzung nach „thank“.
 
