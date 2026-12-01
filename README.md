@@ -3296,6 +3296,7 @@ The following examples illustrate two common ways of using persistent identifier
 ### 5.3.1 Example 1: DOI
 
 @ExampleA(```
+<h3>Searching with DOI</h3>
 <p>Anita reads a paper about Bronze Age crop remains.
 </p>
 <p>
@@ -3321,54 +3322,36 @@ This leads directly to the referenced dataset.
 
 
 ### 5.3.2 Example 2: ORCID
-
-Example 2: Searching with ORCID
-
-Many repositories and research infrastructures connect datasets and publications to researchers through **ORCID** identifiers. As a result, **datasets, publications, and other research outputs** can often be discovered through a **researcher's ORCID profile**.
-
-![Susan standing under a green magnifying glass](images/file-69eb2086bf569.PNG "Image unbenannt")
-
+@ExampleB(```
+<h3>Example 2: Searching with ORCID</h3>
+<p>
+Many repositories and research infrastructures connect datasets and publications to researchers through **ORCID** identifiers.
+</p>
+<p> 
+As a result, **datasets, publications, and other research outputs** can often be discovered through a **researcher's ORCID profile**.
+</p>
+<p>
 Susan discovers a researcher who has published extensively on *Sympetrum striolatum* occurrences in Eastern Europe.
-
+</p>
+<p>
 She **searches the researcher's ORCID profile** and finds:
+</p>
+<ul>
+  <li>datasets</li>
+  <li>publications</li>
+  <li>project outputs</li>
+  <li>linked repositories</li>
+</ul>
 
-- datasets
-- publications
-- project outputs
-- linked repositories
+<h3>**Benefit**</h3>
 
-**Benefit**
+<ul>
+  <li>discovery of outputs associated with a specific researcher</li>
+  <li>exploration of research networks and collaborations</li>
+  <li>reliable exclusion of search results for works by researchers with similar or identical names</li>
+</ul>
+```)
 
-- discovery of outputs associated with a specific researcher
-- exploration of research networks and collaborations
-- reliably exclusion of search results for works by researchers with similar or identical names
-
----
-
-## Bildverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-69eb2086bf569.PNG` | Susan standing under a green magnifying glass | Image unbenannt | U (unbekannt) |
-
-## Hinweisliste
-
-- **Lizenz:** Die Bildlizenz ist im Export mit `U` angegeben. Die Kurslizenz wurde gemäß Vorgabe als CC BY 4.0 übernommen.
-- **Korrekturvorschlag:** „reliably exclusion“ ist grammatikalisch auffällig. Vorschlag: „reliable exclusion“. Der Originaltext wurde unverändert übernommen.
-- **Keine Quizfragen** in diesem Kapitel.
-- **Keine fehlenden Alt-Texte** oder abgeschnittenen Texte.
-- **Keine Platzhalter** erkannt.
-- **Keine unklaren Persona-Zuordnungen.**
-
-
-<!--
-author: Asta v. Schröder (WiNoDa Knowledge Lab)
-version: 1.0
-language: en
-narrator: UK English Female
-comment: 5.3.3 Example 3: ROR
-license: CC BY 4.0
--->
 
 ### 5.3.3 Example 3: ROR
 
