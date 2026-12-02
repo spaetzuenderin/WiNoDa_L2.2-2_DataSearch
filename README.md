@@ -102,7 +102,7 @@ script:   https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.js
 
 # Searching for object-related research data
 
-# About this course
+## About this course
 <article>
 ![AI-generated image of our protagonists as brick toy minifigures in a museum workspace. Shelves with archive boxes, several laptops and a poster with boolean search operators on the wall](images/L2.2-2_Title-image_framed.png)
 
@@ -149,7 +149,7 @@ We also aimed to make the course engaging by including interactive material and 
 - **Platzhalter:** „Estimated time: xx hour“ (als [PLATZHALTER: Estimated time: xx hour] markiert). 
 
 
-# Learning Objectives
+## Learning Objectives
 
 ![Title slide for this course, containing the WiNoDa-Logo, the course title "RRP - Searching for object-related research data, and an AI-generated image of our protagonists as brick toy minifigures in a museum workspace. Shelves with archive boxes, several laptops and a poster with boolean search operators on the wall](images/L2.2-2_Title-slide.png)
 
@@ -249,11 +249,11 @@ Thus, the generic LOM-RDM remains a stable reference framework for the creation 
 - geänderte Kapitelüberschriften in Lernzielliste angleichen
 
 
-# Topic and setting
+## Topic and setting
 <article>
-## RRP - Searching for object-related research data.
+### RRP - Searching for object-related research data.
 
-## Our protagonists
+### Our protagonists
 Let's introduce our protagonists. Their questions and answers will guide you through this course.
 
 ![A brick toy minifigure of the WiNoDa persona Anita with reddish hair in a ponytail and an orange jacket. Anita is introduced as a 2nd year PhD student in archaeobotany with deep theoretical knowledge, but limited practical experience.](images/Anita_protagonist.PNG) **Anita** is a graduate student in archaeobotany. She would like to re-use published data - e.g. from museum collections - for her thesis work. Alas, she does not quite know how to go about it.
@@ -270,7 +270,7 @@ Once a week, our protagonists meet at the museum café...
 </article>
 
 
-# 1 - Orientation in the research data landscape
+## 1 - Orientation in the research data landscape
 
 <article>
 
@@ -284,28 +284,28 @@ Once a week, our protagonists meet at the museum café...
 </article>
 
 
-## 1.1 Repositories and aggregators
+### 1.1 Repositories and aggregators
 
 @AnitaH(```What are repositories and aggregators?```)
 
 @Winnie_(```<p>Repositories and aggregators are key components of the research data landscape.</p><p>In many disciplines and institutions, increasing amounts of data are created or reused both by institutions and individual researchers or research teams. To ensure that these data can be found, accessed, shared, and reused, they are often deposited in <strong>repositories</strong> and made more easily discoverable through <strong>aggregators</strong>.</p><p>By providing structured metadata, persistent identifiers, and mechanisms for discovery and access, repositories and aggregators contribute to the implementation of the FAIR principles.</p>```)
 
 
-### 1.1.1 Repositories
+#### 1.1.1 Repositories
 
 @AnitaH(```What is a repository?```)
 
 @Winnie_(```<p>A **repository** is a system that stores and manages digital research outputs, such as datasets, images, 3D models, specimen records, excavation documentation, or publications.</p><p>Repositories are usually operated by universities, research institutions, museums, government agencies, or disciplinary communities. They are responsible for the long-term management and accessibility of the data they hold.</p><p>In addition to storing data, repositories often provide metadata, persistent identifiers, and information about licences and conditions of use.</p>```)
 
 
-### 1.1.2 Aggregators
+#### 1.1.2 Aggregators
 
 @AnitaH(```What is an aggregator?```)
 
 @Winnie_(```<p>An **aggregator** collects metadata from multiple repositories and data providers and makes these records searchable through a single interface.</p><p>Aggregators help users discover relevant data across many collections and institutions.</p><p>They therefore play an important role in improving the visibility and accessibility of research data.</p>```)
 
 
-### 1.1.3 Repository and aggregator operators
+#### 1.1.3 Repository and aggregator operators
 
 @AnitaH(```Who operates repositories and aggregators and manages access to data?```)
 
@@ -325,7 +325,7 @@ Both are essential for making research data visible and reusable.
 Different organisations operate repositories and aggregators and may define different access conditions for their data.
 </section>
 
-### 1.1.4 Quiz: Repositories and aggregators
+#### 1.1.4 Quiz: Repositories and aggregators
 <!---
 
 style
@@ -428,14 +428,14 @@ data-text-failed="Incorrect. The organisation operating the repository or aggreg
 
 </section>
 
-## 1.2 Benefits of repositories and aggregators
+### 1.2 Benefits of repositories and aggregators
 
 @AnitaH(```What are the benefits of repositories and aggregators?```)
 
 @Winnie_(```Repositories and aggregators support research data management in different but complementary ways.```)
 
 
-### 1.2.1 RDM benefitting from repositories
+#### 1.2.1 RDM benefitting from repositories
 
 @AnitaH(```How do repositories contribute to research data management?```)
 
@@ -462,7 +462,7 @@ By ensuring that data remain accessible and understandable over time, repositori
 ```)
 
 
-### 1.2.2 RDM benefitting from aggregators
+#### 1.2.2 RDM benefitting from aggregators
 
 @AnitaH(```How do aggregators contribute to research data management?```)
 
@@ -475,7 +475,7 @@ For researchers, aggregators reduce the effort required to search across many in
 For data providers, they broaden the reach of their collections without requiring duplicate data storage.</p>```)
 
 
-### 1.2.3 FAIR data benefitting from repositories and aggregators
+#### 1.2.3 FAIR data benefitting from repositories and aggregators
 
 @AnitaH(```How do repositories and aggregators support the FAIR principles?```)
 
@@ -512,7 +512,7 @@ Thus, they form an essential part of the infrastructure that enables effective r
 </section>
 
 
-### 1.2.4 Quiz: Repositories and aggregator benefits
+#### 1.2.4 Quiz: Repositories and aggregator benefits
 
 <!---
 style
@@ -633,7 +633,7 @@ license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0
 
 
 
-## 1.3 Types of repositories and aggregators
+### 1.3 Types of repositories and aggregators
 
 @AnitaH(```Are there different types of repositories or aggregators?```)
 
@@ -641,7 +641,7 @@ license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0
 
 
 
-### 1.3.1 Repository types
+#### 1.3.1 Repository types
 
 @AnitaH(```What types of repositories are there?```)
 
@@ -687,7 +687,7 @@ license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0
 wohin mit     <li>~~GFBio submissions [https://submissions.gfbio.org/](https://submissions.gfbio.org/) (German Federation for Biological Data)~~</li>
 
 
-### 1.3.2 Aggregator types
+#### 1.3.2 Aggregator types
 
 @AnitaH(```What types of aggregators are there?```)
 
@@ -733,7 +733,7 @@ Understanding these different types helps researchers identify suitable places t
 </section>
 
 
-### 1.3.3 Quiz: Repository types
+#### 1.3.3 Quiz: Repository types
 
 <!---
 style
@@ -900,7 +900,7 @@ data-text-failed="Not quite. The museum uses both its own institutional reposito
 </section>
 
 
-## 1.4 Portals and Platforms
+### 1.4 Portals and Platforms
 <!---
 style
 .lia-figure {
@@ -961,7 +961,7 @@ In a Nutshell:
 </section>
 
 
-### 1.4.1 Example search: Archaeology
+#### 1.4.1 Example search: Archaeology
 
 @ExampleA(```
 ### Disciplinary search - Archaeology
@@ -979,7 +979,7 @@ Starting locally and then broadening the search helps her find both familiar and
 ```)
 
 
-### 1.4.2 Example search: Biodiversity
+#### 1.4.2 Example search: Biodiversity
 
 @ExampleB(```
 ### Example search - Biodiversity
@@ -995,7 +995,7 @@ Starting with a disciplinary aggregator allows Susan to search broadly across ma
 ```)
 
 
-### 1.4.3 Example search: Collection Management
+#### 1.4.3 Example search: Collection Management
 
 @ExampleC(```
 ### Example search – Collection Management
@@ -1011,7 +1011,7 @@ Starting with a repository registry helps Kai gain an overview of the available 
 
 
 
-### 1.4.4 Quiz: Data sources
+#### 1.4.4 Quiz: Data sources
 <!---
 style
 .lia-figure {
@@ -1112,7 +1112,7 @@ data-text-failed="Not quite. Research data can be found in many places beyond re
 
 
 
-# 2 – Where to find data
+## 2 – Where to find data
 
 ![Susan, Kai, Winnie, Anita and Dave sitting around a table with mugs and pastries.](images/1_Coffee-Round_Anita.png)
 @AnitaH(```Where do I start my search for research data?```)
@@ -1156,7 +1156,7 @@ Common starting points for finding research data include:
 </section>
 
 
-## 2.1 Data sources - general
+### 2.1 Data sources - general
 
 @AnitaH(```What sources can I use to find object-related data?```)
 
@@ -1189,7 +1189,7 @@ Zielgruppenbeschreibung nochmal prüfen
 
 
 
-### 2.1.1 Repositories
+#### 2.1.1 Repositories
 
 @AnitaH(```Which repositories are useful for my data research?```)
 
@@ -1263,7 +1263,7 @@ tDAR provides access to a broad range of archaeological research outputs. It is 
 </details>
 
 
-### 2.1.2 Aggregators
+#### 2.1.2 Aggregators
 
 @AnitaH(```Which archaeological aggregator portals are useful for my data research?```)
 
@@ -1403,7 +1403,7 @@ The data is compiled from open sources such as monitoring programmes, citizen sc
 
 
 
-### 2.1.3 Image and collection databases
+#### 2.1.3 Image and collection databases
 
 @AnitaH(```Which image and collection repositories are useful for my data research?```)
 
@@ -1449,7 +1449,7 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 </details>
 
 
-### 2.1.4 Where can I search for collection objects?
+#### 2.1.4 Where can I search for collection objects?
 
 @AnitaH(```Where can I search for collection objects?```)
 
@@ -1537,7 +1537,7 @@ Herbarium portals provide access to detailed specimen-level information, often i
 - **Unvollständiger Text:** „Geological, mineralogical and palaeontological collections“ enthält im H5P-Export kein Textfeld mit Inhalt.
 
 
-### 2.1.5 Literature and publication databases
+#### 2.1.5 Literature and publication databases
 
 @AnitaH(```Which literature and publication databases are useful for my data research?```)
 
@@ -1672,7 +1672,7 @@ width="100%"-->
 - „During her time“: mögliche Unstimmigkeit zwischen dem genannten Namen Birger Neuhaus und dem verwendeten Pronomen „her“.
 
 
-### 2.1.6 Cross-disciplinary research infrastructures
+#### 2.1.6 Cross-disciplinary research infrastructures
 
 @AnitaH(```Which cross-disciplinary research infrastructures are useful for my data research?```)
 
@@ -1728,7 +1728,7 @@ OpenAIRE supports cross-disciplinary discovery of research outputs and has a str
 
 
 
-### 2.1.7 Knowledge graphs and linked-data services
+#### 2.1.7 Knowledge graphs and linked-data services
 
 @AnitaH(```Which knowledge graphs and linked-data services are useful for my data research?```)
 
@@ -1816,7 +1816,7 @@ width="100%"-->
 
 
 
-## 2.2 AI and LLM-based chatbots
+### 2.2 AI and LLM-based chatbots
 
 @AnitaH(```Can AI-supported search tools be useful for my data research?```)
 
@@ -1838,8 +1838,8 @@ LLM-based assistants can help formulate search queries, identify relevant resour
 
 
 
-## 2.3 Scenario-based Quizzes
-### Scenario 1: Archaeology
+### 2.3 Scenario-based Quizzes
+#### Scenario 1: Archaeology
 
 <!---
 style
@@ -1907,7 +1907,7 @@ No single service covers all her research needs. Combining different search reso
 ***********************************************************************
 </div>
 
-### Scenario 2: Biodiversity
+#### Scenario 2: Biodiversity
 
 <!--- question 2: WiNoDa_04_004_0866b_Drag-the-Words |
 license: CC BY 4.0 | authors: Anna Lisa Schwartz (ORCID: https://orcid.org/0000-0003-0391-3879) as part of WiNoDa Knowledge Lab | yearFrom: 2026 | contentType: Drag the words --->
@@ -1962,7 +1962,7 @@ To search through millions of occurrence records, including historical collectio
 
 
 
-# 3 - Where to find Open Data
+## 3 - Where to find Open Data
 ![Susan, Kai, Winnie, Anita and Dave sitting around a table with mugs and pastries.](images/2_Coffee-Round_Dave.png)
 @KaiH(```Where can I search specifically for Open Research Data?```)
 
@@ -1980,7 +1980,7 @@ You can find open data through many of the same repositories, aggregators, and p
 <p>
 Why don't we give it a go?</p>```)
 
-## 3.1 Exercise: Finding Open Research Data
+### 3.1 Exercise: Finding Open Research Data
 
 <!---
 style
@@ -2012,7 +2012,7 @@ There may be more than one correct answer per question.
 </div>
 </div>
 
-### 3.1.1 Scenario 1: Open Archaeology Data
+#### 3.1.1 Scenario 1: Open Archaeology Data
 
 <!---
 style
@@ -2075,7 +2075,7 @@ Open data are not always identified through a dedicated search filter. Portals s
 
 </div>
 
-### 3.1.2 Scenario 2: Biodiversity
+#### 3.1.2 Scenario 2: Biodiversity
 
 <!---
 style
@@ -2139,7 +2139,7 @@ Open data in aggregators such as GBIF is typically identified through licence in
 
 
 
-### 3.1.3 Scenario 3: Collection Management
+#### 3.1.3 Scenario 3: Collection Management
 
 <!---
 style
@@ -2206,7 +2206,7 @@ re3data filters can be used to identify repositories with open or partially open
 </div>
 
 
-## 3.2 Summary - Finding Open Research Data
+### 3.2 Summary - Finding Open Research Data
 
 <!---
 style
@@ -2247,7 +2247,7 @@ At the **infrastructure level** (e.g. repository registries such as re3data), us
 </div>
 
 
-# 4 – How to find object-related research data
+## 4 – How to find object-related research data
 
 ![Kai, Winnie, Anita, Dave and Susan sitting around a table with drinks and food](images/4_Coffee-Round_Susan.png)
 @AnitaH(```How do I create a solid search strategy for research data?```)
@@ -2271,7 +2271,7 @@ A good **search strategy** helps you:
 - identify additional sources and related datasets.
 </section>
 
-## 4.1 Keywords, phrases, synonyms, and controlled vocabularies
+### 4.1 Keywords, phrases, synonyms, and controlled vocabularies
 {{0}}
 <section>
 @AnitaH(```What is a keyword search?```)
@@ -2346,7 +2346,7 @@ In a Nutshell:
 </section>
 
 
-## 4.2 Booleans and other search operators
+### 4.2 Booleans and other search operators
 
 @AnitaH(```How can I broaden or narrow my search?```)
 
@@ -2381,7 +2381,7 @@ In a Nutshell:
 - **Truncation and wildcards** help capture variations of a search term.
 </section>
 
-### Good to know
+#### Good to know
 <!---
 style
 .lia-figure {
@@ -2412,7 +2412,7 @@ width="100%"-->
 </div>
 
 
-## 4.3 Metadata searches and filters
+### 4.3 Metadata searches and filters
 
 @AnitaH(```What is a metadata search?```)
 
@@ -2488,7 +2488,7 @@ In a Nutshell:
 - Filters work best when metadata are well structured.
 </section>
 
-## 4.4 Iterative refinement
+### 4.4 Iterative refinement
 
 @AnitaH(```Why is searching an iterative process?```)
 
@@ -2527,7 +2527,7 @@ In a Nutshell:
 
 
 
-## 4.5 Summary - Search strategies
+### 4.5 Summary - Search strategies
 <!---
 style
 .lia-figure {
@@ -2573,7 +2573,7 @@ A typical research data search might involve the following steps:
  ![Five arrows with matching icons in lighter blue forming a circle, inscribed: Identify, search, expand, combine and refine](images/L2.2-2_Search-strategy.png "Iterative search strategy. Asta v. Schröder (ORCID: [https://orcid.org/0009-0007-5852-771X](https://orcid.org/0009-0007-5852-771X)) as part of WiNoDa Knowledge Lab, 2026. CC-BY 4.0 [https://creativecommons.org/licenses/by-sa/4.0](https://creativecommons.org/licenses/by-sa/4.0)")
 
 
-### 4.5.1 Example 1: Archaeology
+#### 4.5.1 Example 1: Archaeology
 
 @ExampleA(```<h3>Example 1 - Archaeology</h3>
 <p>
@@ -2689,7 +2689,7 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 
 
 
-### 4.5.2 Example 2: Biodiversity
+#### 4.5.2 Example 2: Biodiversity
 
 @ExampleB(```<h3>Example 2: Biodiversity</h3>
 <p>
@@ -2810,7 +2810,7 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 
 </div>
 
-### 4.5.3 Example 3: Collection Management
+#### 4.5.3 Example 3: Collection Management
 
   
 
@@ -2995,7 +2995,7 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 
 </div>
 
-## 4.6 Quiz
+### 4.6 Quiz
 <!---
 
 style
@@ -3110,7 +3110,7 @@ To reduce the number of results further, you can apply [->[(filters)]].
 
 
 
-# 5 – Persistent identifiers (PIDs)
+## 5 – Persistent identifiers (PIDs)
 
 ![Susan, Kai, Winnie, Anita and Dave sitting around a table with mugs and pastries.](images/3_Coffee-table.png)
 @DaveH(```Have you ever considered using persistent identifiers to find research data?```)
@@ -3128,7 +3128,7 @@ In the previous chapter, we explored search strategies based on keywords, phrase
 </p>
 ```)
 
-## 5.1 Importance of PIDs
+### 5.1 Importance of PIDs
 
 @AnitaH(```Why are persistent identifiers important?```)
 
@@ -3160,7 +3160,7 @@ In a Nutshell:
 </section>
 
 
-### Good to know
+#### Good to know
 
 <!---
 style
@@ -3197,7 +3197,7 @@ width="100%"-->
 
 
 
-## 5.2 Benefits of PIDs
+### 5.2 Benefits of PIDs
 
 @AnitaH(```How can identifiers help me follow connections between resources?```)
 
@@ -3260,7 +3260,7 @@ which link to:
 
 
 
-## 5.3 Searching with PIDs
+### 5.3 Searching with PIDs
 
 @AnitaH(```How can I use identifiers in a data search?```)
 
@@ -3295,7 +3295,7 @@ The following examples illustrate two common ways of using persistent identifier
 
 
 
-### 5.3.1 Example 1: DOI
+#### 5.3.1 Example 1: DOI
 
 @ExampleA(```
 <h3>Searching with DOI</h3>
@@ -3323,7 +3323,7 @@ This leads directly to the referenced dataset.
 ```)
 
 
-### 5.3.2 Example 2: ORCID
+#### 5.3.2 Example 2: ORCID
 @ExampleB(```
 <h3>Example 2: Searching with ORCID</h3>
 <p>
@@ -3352,7 +3352,7 @@ She **searches the researcher's ORCID profile** and finds:
 ```)
 
 
-### 5.3.3 Example 3: ROR
+#### 5.3.3 Example 3: ROR
 @ExampleC(```
 <h3>Example 3: Searching with ROR</h3>
 <p>
@@ -3381,7 +3381,7 @@ From the ROR record and linked resources, he finds:
 ```)
 
 
-## 5.4 Summary - Searching with PIDs
+### 5.4 Summary - Searching with PIDs
 <!---
 style
 .lia-figure {
@@ -3418,7 +3418,7 @@ These connections allow researchers to discover related resources that might not
 </div>
 
 
-## 5.5 Quiz
+### 5.5 Quiz
 <!---
 
 style
@@ -3545,7 +3545,7 @@ data-text-failed="Not quite... Persistent identifiers only connect resources tha
 
 
 
-# TO-DO / WIP 6 – Practical exercises
+## TO-DO / WIP 6 – Practical exercises
 
 - Independent search tasks
 - Reflection + comparison across systems
@@ -3571,7 +3571,7 @@ This is the **performance / transfer module**:
 
 
 
-# 6.1 Quiz - Scenario-based Exercise
+### 6.1 Quiz - Scenario-based Exercise
 <!---
 style
 .lia-figure {
@@ -3648,7 +3648,7 @@ ill.1 Meles meles (Linnaeus, 1758) observed in Germany (licensed under CC BY 4.0
 
 
 
-# Attribution page
+## Attribution page
 <article>
 This course was created as part of
 
