@@ -7,8 +7,8 @@ language: en
 narrator: English Female
 comment: Searching for object-related research data. Part of the series "Research, reuse, and publication of object-related data according to the FAIR principles".
 license: CC BY 4.0
-logo: images/Attribution/logo.png
-
+logo: images/L2.2-2_Title-image_framed.png
+icon: images/Attribution/logo.png
 
 
 link:     https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.css
