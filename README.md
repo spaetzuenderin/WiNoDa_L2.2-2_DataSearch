@@ -1161,7 +1161,7 @@ data-text-failed="Not quite. Research data can be found in many places beyond re
 </article>
 
 ## 2 – Where to find data
-
+<article>
 ![Susan, Kai, Winnie, Anita and Dave sitting around a table with mugs and pastries.](images/1_Coffee-Round_Anita.png)
 @AnitaH(```Where do I start my search for research data?```)
 
@@ -1202,10 +1202,10 @@ Common starting points for finding research data include:
 - Repository registries (e.g. re3data)
 
 </section>
-
+</article>
 
 ### 2.1 Data sources - general
-
+<article>
 @AnitaH(```What sources can I use to find object-related data?```)
 
 @Winnie_(```<p>Research data can be discovered through</p>
@@ -1230,7 +1230,7 @@ In the following pages we will talk about the most common sources and their bene
 >Also, the lists are not meant to be complete, and all sources are listed in alphabetical order within their respective categories.
 >
 >**Again – it depends on your individual search needs to determine which tool will serve you best.**
-
+</article>
 
 ##### klären
 Zielgruppenbeschreibung nochmal prüfen
@@ -1238,7 +1238,7 @@ Zielgruppenbeschreibung nochmal prüfen
 
 
 #### 2.1.1 Repositories
-
+<article>
 @AnitaH(```Which repositories are useful for my data research?```)
 
 @Winnie_(```The following repositories provide access to archaeological research data, documentation, object records, images, and project archives.```)
@@ -1309,10 +1309,10 @@ Open Context emphasises FAIR and linked open data principles. It is particularly
 tDAR provides access to a broad range of archaeological research outputs. It is especially useful for discovering project archives and grey literature from North American archaeology.
 
 </details>
-
+</article>
 
 #### 2.1.2 Aggregators
-
+<article>
 @AnitaH(```Which archaeological aggregator portals are useful for my data research?```)
 
 @Winnie_(```The following archaeological aggregator portals and cross-disciplinary research infrastructures provide access to archaeological, cultural heritage, biodiversity and scientific collection data.```)
@@ -1448,11 +1448,11 @@ GFBio Data Search acts as a central search portal for the German biodiversity co
 The data is compiled from open sources such as monitoring programmes, citizen science projects, museums, etc. The datasets are continuously improved in collaboration with the community.
 
 </details>
-
+</article>
 
 
 #### 2.1.3 Image and collection databases
-
+<article>
 @AnitaH(```Which image and collection repositories are useful for my data research?```)
 
 @Winnie_(```The following image and collection repositories provide access to archaeological visual documentation, object records, and cultural heritage image collections.```)
@@ -1496,9 +1496,9 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 
 </details>
 
-
+</article>
 #### 2.1.4 Where can I search for collection objects?
-
+<article>
 @AnitaH(```Where can I search for collection objects?```)
 
 @Winnie_(```Here is a list of resources where you can find data from natural history museums.```)
@@ -1579,6 +1579,7 @@ Herbarium portals provide access to detailed specimen-level information, often i
 
 </details>
 
+</article>
 
 ##### klären
 - Winnie's Einleitungstext überarbeiten
@@ -1586,7 +1587,7 @@ Herbarium portals provide access to detailed specimen-level information, often i
 
 
 #### 2.1.5 Literature and publication databases
-
+<article>
 @AnitaH(```Which literature and publication databases are useful for my data research?```)
 
 @Winnie_(``` [Platzhalter text]```)
@@ -1714,6 +1715,7 @@ width="100%"-->
 </div>
 </div>
 
+</article>
 
 ##### klären
 - wer oder was ist WoRMS - sehr abrupt eingeführt
@@ -1721,7 +1723,7 @@ width="100%"-->
 
 
 #### 2.1.6 Cross-disciplinary research infrastructures
-
+<article>
 @AnitaH(```Which cross-disciplinary research infrastructures are useful for my data research?```)
 
 @Winnie_(```The following cross-disciplinary research infrastructures provide access to research outputs, datasets, publications and services from different disciplines.```)
@@ -1774,10 +1776,10 @@ OpenAIRE supports cross-disciplinary discovery of research outputs and has a str
 
 </details>
 
-
+</article>
 
 #### 2.1.7 Knowledge graphs and linked-data services
-
+<article>
 @AnitaH(```Which knowledge graphs and linked-data services are useful for my data research?```)
 
 @Winnie_(``` Platzhalter text```)
@@ -1862,10 +1864,10 @@ width="100%"-->
 </div>
 </div>
 
-
+</article>
 
 ### 2.2 AI and LLM-based chatbots
-
+<article>
 @AnitaH(```Can AI-supported search tools be useful for my data research?```)
 
 @Winnie_(```<p> You probably mean chat bots based on **Large Language Models (LLMs)**?</p>
@@ -1883,12 +1885,12 @@ LLM-based assistants can help formulate search queries, identify relevant resour
 >[!CAUTION]
 >**AI-summaries or chat interfaces do not replace authoritative data sources, and any results should be verified using the original repositories, aggregators, or publications.**
 
-
+</article>
 
 
 ### 2.3 Scenario-based Quizzes
 #### Scenario 1: Archaeology
-
+<article>
 <!---
 style
 .lia-figure {
@@ -1954,9 +1956,9 @@ Each of these services provides a different entry point for archaeological resea
 No single service covers all her research needs. Combining different search resources allows Anita to access a broader range of literature, data, and contextual information for her dissertation.
 ***********************************************************************
 </div>
-
+</article>
 #### Scenario 2: Biodiversity
-
+<article>
 <!--- question 2: WiNoDa_04_004_0866b_Drag-the-Words |
 license: CC BY 4.0 | authors: Anna Lisa Schwartz (ORCID: https://orcid.org/0000-0003-0391-3879) as part of WiNoDa Knowledge Lab | yearFrom: 2026 | contentType: Drag the words --->
 
@@ -2007,10 +2009,11 @@ To search through millions of occurrence records, including historical collectio
 ***********************************************************************
 </div>
 
-
+</article>
 
 
 ## 3 - Where to find Open Data
+<article>
 ![Susan, Kai, Winnie, Anita and Dave sitting around a table with mugs and pastries.](images/2_Coffee-Round_Dave.png)
 @KaiH(```Where can I search specifically for Open Research Data?```)
 
@@ -2027,9 +2030,9 @@ You can find open data through many of the same repositories, aggregators, and p
 </p>
 <p>
 Why don't we give it a go?</p>```)
-
+</article>
 ### 3.1 Exercise: Finding Open Research Data
-
+<article>
 <!---
 style
 .lia-figure {
@@ -2059,9 +2062,9 @@ There may be more than one correct answer per question.
 **Feel free to open the respective search portals in a separate browser window to evaluate the available options.**
 </div>
 </div>
-
+</article>
 #### 3.1.1 Scenario 1: Open Archaeology Data
-
+<article>
 <!---
 style
 .lia-figure {
@@ -2122,9 +2125,9 @@ Open data are not always identified through a dedicated search filter. Portals s
 ***
 
 </div>
-
+</article>
 #### 3.1.2 Scenario 2: Biodiversity
-
+<article>
 <!---
 style
 .lia-figure {
@@ -2185,10 +2188,10 @@ Open data in aggregators such as GBIF is typically identified through licence in
 
 </div>
 
-
+</article>
 
 #### 3.1.3 Scenario 3: Collection Management
-
+<article>
 <!---
 style
 .lia-figure {
@@ -2253,9 +2256,10 @@ re3data filters can be used to identify repositories with open or partially open
 
 </div>
 
+</article>
 
 ### 3.2 Summary - Finding Open Research Data
-
+<article>
 <!---
 style
 .lia-figure {
@@ -2293,7 +2297,7 @@ At the **infrastructure level** (e.g. repository registries such as re3data), us
 </section>
 </div>
 </div>
-
+</article>
 
 ## 4 – How to find object-related research data
 
