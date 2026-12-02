@@ -7,6 +7,7 @@ language: en
 narrator: English Female
 comment: Searching for object-related research data. Part of the series "Research, reuse, and publication of object-related data according to the FAIR principles".
 license: CC BY 4.0
+logo: images/Attribution/logo.png
 
 
 
@@ -3655,24 +3656,15 @@ In the 19th century, the Bavarian government carried out a survey of selected ve
 
 Many of the forestry offices complied with the request, and the hand-completed forms have been preserved in the Bavarian State Archives. The information has been transferred to a dataset and is now available to researchers.
 
-</div>
-</div>
-
-
-
 ![A scan of a document containing a table and handwritten notes.](images/thumb-ill.1_Vertebrate_Bavaria.png "ill.1 Meles meles (Linnaeus, 1758) observed in Germany (licensed under CC BY 4.0).")
 
-
-
----
-
-[PLATZHALTER: Source: to find out / make the quiz]
+</div>
+</div>
 
 
 <section class="persona--susan">
 
-
-<!--- question 1: Unbenannt: Single Choice Set | license: U | authors: [keine Angaben in den Quiz-Metadaten] | yearFrom: [keine Angabe] | contentType: Single Choice Set --->
+<!--- question 1: Unbenannt: Single Choice Set | license: CC BY 4.0 | authors: Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879 | yearFrom: 2026| contentType: Single Choice Set --->
 
 **As well as dragonflies, Susan is a big fan of brown bears and also grew up in southern Germany.** 
 
