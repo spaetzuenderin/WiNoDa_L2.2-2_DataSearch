@@ -3660,9 +3660,9 @@ Many of the forestry offices complied with the request, and the hand-completed f
 
 
 
-![A scan of a document containing a table and handwritten notes.](images/file-6afef93733dd2.png "A scan of a document containing a table and handwritten notes.")
+![A scan of a document containing a table and handwritten notes.](images/thumb-ill.1_Vertebrate_Bavaria.png "ill.1 Meles meles (Linnaeus, 1758) observed in Germany (licensed under CC BY 4.0).")
 
-ill.1 Meles meles (Linnaeus, 1758) observed in Germany (licensed under CC BY 4.0).
+
 
 ---
 
@@ -3678,7 +3678,7 @@ ill.1 Meles meles (Linnaeus, 1758) observed in Germany (licensed under CC BY 4.0
 
 **She would therefore like to know where brown bears were found in Bavaria in the mid-19th century.**
 
-**Which forestry office (location according to GADM) reported the brown bear (Ursus arctos)?**```)
+**Which forestry office (location according to GADM) reported the brown bear (Ursus arctos)?**
 
 <!-- data-randomize -->
 
