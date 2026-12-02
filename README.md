@@ -103,7 +103,9 @@ script:   https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.js
 # Searching for object-related research data
 
 ## About this course
+
 <article>
+
 ![AI-generated image of our protagonists as brick toy minifigures in a museum workspace. Shelves with archive boxes, several laptops and a poster with boolean search operators on the wall](images/L2.2-2_Title-image_framed.png)
 
 Welcome and thank you for taking this course on **Searching for object-related research data**.
@@ -143,13 +145,17 @@ We also aimed to make the course engaging by including interactive material and 
 **Navigate directly to each portfolio chapter** by clicking on the chapter navigation on the left, or go back and forth between chapters using the arrows in the navigation bars above and below (highlighted in green).
 
 **LiaScript is fully responsive** and can be seen on phones, tablets and any laptop or PC monitor. For the best experience we recommend a (tablet) display of 820×1180 px or more.
+
 </article>
+
 ##### Hinweisliste
 
 - **Platzhalter:** „Estimated time: xx hour“ (als [PLATZHALTER: Estimated time: xx hour] markiert). 
 
 
 ## Learning Objectives
+
+<article>
 
 ![Title slide for this course, containing the WiNoDa-Logo, the course title "RRP - Searching for object-related research data, and an AI-generated image of our protagonists as brick toy minifigures in a museum workspace. Shelves with archive boxes, several laptops and a poster with boolean search operators on the wall](images/L2.2-2_Title-slide.png)
 
@@ -239,6 +245,7 @@ Thus, the generic LOM-RDM remains a stable reference framework for the creation 
 - WiNoDa_04_004_0873c | Learners are able to carry out a search for collection data in a relevant repository independently.
 </details>
 
+</article>
 
 ##### Hinweisliste
 
@@ -250,7 +257,9 @@ Thus, the generic LOM-RDM remains a stable reference framework for the creation 
 
 
 ## Topic and setting
+
 <article>
+
 ### RRP - Searching for object-related research data.
 
 ### Our protagonists
@@ -267,6 +276,7 @@ Let's introduce our protagonists. Their questions and answers will guide you thr
 ![A brick toy minifigure of the WiNoDa persona Dave with spiky brown hair and a blue hoody. Dave is introduced as a Data Scientist with expertise in data analysis, but moved only recently to the Museum and has little knowledge of collection-related data.](images/Dave_protagonist.PNG) **Dave**, a Data Scientist at the museum, has a lot of expertise in digital workflows, but the field of natural history collections is still new to him.
 
 Once a week, our protagonists meet at the museum café...
+
 </article>
 
 
@@ -286,26 +296,36 @@ Once a week, our protagonists meet at the museum café...
 
 ### 1.1 Repositories and aggregators
 
+<article>
+
 @AnitaH(```What are repositories and aggregators?```)
 
 @Winnie_(```<p>Repositories and aggregators are key components of the research data landscape.</p><p>In many disciplines and institutions, increasing amounts of data are created or reused both by institutions and individual researchers or research teams. To ensure that these data can be found, accessed, shared, and reused, they are often deposited in <strong>repositories</strong> and made more easily discoverable through <strong>aggregators</strong>.</p><p>By providing structured metadata, persistent identifiers, and mechanisms for discovery and access, repositories and aggregators contribute to the implementation of the FAIR principles.</p>```)
 
+</article>
 
 #### 1.1.1 Repositories
 
+<article>
 @AnitaH(```What is a repository?```)
 
 @Winnie_(```<p>A **repository** is a system that stores and manages digital research outputs, such as datasets, images, 3D models, specimen records, excavation documentation, or publications.</p><p>Repositories are usually operated by universities, research institutions, museums, government agencies, or disciplinary communities. They are responsible for the long-term management and accessibility of the data they hold.</p><p>In addition to storing data, repositories often provide metadata, persistent identifiers, and information about licences and conditions of use.</p>```)
 
+</article>
 
 #### 1.1.2 Aggregators
+
+<article>
 
 @AnitaH(```What is an aggregator?```)
 
 @Winnie_(```<p>An **aggregator** collects metadata from multiple repositories and data providers and makes these records searchable through a single interface.</p><p>Aggregators help users discover relevant data across many collections and institutions.</p><p>They therefore play an important role in improving the visibility and accessibility of research data.</p>```)
 
+</article>
 
 #### 1.1.3 Repository and aggregator operators
+
+<article>
 
 @AnitaH(```Who operates repositories and aggregators and manages access to data?```)
 
@@ -325,7 +345,12 @@ Both are essential for making research data visible and reusable.
 Different organisations operate repositories and aggregators and may define different access conditions for their data.
 </section>
 
+</article>
+
 #### 1.1.4 Quiz: Repositories and aggregators
+
+<article>
+
 <!---
 
 style
@@ -427,15 +452,21 @@ data-text-failed="Incorrect. The organisation operating the repository or aggreg
 [( )] No one, because all repositories and aggregators must provide unrestricted access to all data.
 
 </section>
+</article>
 
 ### 1.2 Benefits of repositories and aggregators
+
+<article>
 
 @AnitaH(```What are the benefits of repositories and aggregators?```)
 
 @Winnie_(```Repositories and aggregators support research data management in different but complementary ways.```)
 
+</article>
 
 #### 1.2.1 RDM benefitting from repositories
+
+<article>
 
 @AnitaH(```How do repositories contribute to research data management?```)
 
@@ -460,9 +491,11 @@ Many repositories require this contextual information as part of their quality a
 <p>
 By ensuring that data remain accessible and understandable over time, repositories help researchers comply with institutional, funder, and community requirements.</p>
 ```)
-
+</article>
 
 #### 1.2.2 RDM benefitting from aggregators
+
+<article>
 
 @AnitaH(```How do aggregators contribute to research data management?```)
 
@@ -474,8 +507,11 @@ For researchers, aggregators reduce the effort required to search across many in
 <p>
 For data providers, they broaden the reach of their collections without requiring duplicate data storage.</p>```)
 
+</article>
 
 #### 1.2.3 FAIR data benefitting from repositories and aggregators
+
+<article>
 
 @AnitaH(```How do repositories and aggregators support the FAIR principles?```)
 
@@ -511,8 +547,11 @@ Together, they help ensure that research data can be located, understood, access
 Thus, they form an essential part of the infrastructure that enables effective research data management and data reuse.
 </section>
 
+</article>
 
 #### 1.2.4 Quiz: Repositories and aggregator benefits
+
+<article>
 
 <!---
 style
@@ -631,18 +670,20 @@ license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0
 
 </section>
 
-
+</article>
 
 ### 1.3 Types of repositories and aggregators
+
+<article>
 
 @AnitaH(```Are there different types of repositories or aggregators?```)
 
 @Winnie_(```<p>Yes.</p><p><strong>Repositories and aggregators differ in their scope, purpose, and the communities they serve.</strong></p><p>This diversity reflects the different needs of research communities. <br>A biodiversity researcher may require specialised standards and search functions that differ from those needed in archaeology or museum documentation. <br>At the same time, researchers often need to discover data beyond their own discipline.</p>```)
 
-
+</article>
 
 #### 1.3.1 Repository types
-
+<article>
 @AnitaH(```What types of repositories are there?```)
 
 @Winnie_(```<p>Repositories can be classified according to the organisation that maintains them, the community they serve, or the purpose for which they were created.</p>
@@ -681,6 +722,7 @@ license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0
 >Many institutional repositories also focus on a particular discipline, and many disciplinary repositories are maintained by specific institutions.
 >At the same time, different repository types can coexist within the same research workflow.
 >For example, a museum may manage collection data in an institutional repository while also contributing data to a disciplinary repository used by a broader research community.
+</article>
 
 ##### klären
 
@@ -688,7 +730,7 @@ wohin mit     <li>~~GFBio submissions [https://submissions.gfbio.org/](https://s
 
 
 #### 1.3.2 Aggregator types
-
+<article>
 @AnitaH(```What types of aggregators are there?```)
 
 @Winnie_(```<p>Some aggregators focus on a particular discipline, while others combine information from many research domains. They may also operate at national, regional, or international levels.</p>
@@ -732,9 +774,10 @@ Repositories and aggregators can be classified according to their scope, purpose
 Understanding these different types helps researchers identify suitable places to deposit data and effective tools for finding existing data.
 </section>
 
+</article>
 
 #### 1.3.3 Quiz: Repository types
-
+<article>
 <!---
 style
 .lia-figure {
@@ -899,8 +942,10 @@ data-text-failed="Not quite. The museum uses both its own institutional reposito
 
 </section>
 
+</article>
 
 ### 1.4 Portals and Platforms
+<article>
 <!---
 style
 .lia-figure {
@@ -959,10 +1004,10 @@ In a Nutshell:
 - **Portal** usually refers to the user interface through which a service is accessed.
 - **Platform** is a broad, generic term that may refer to many different kinds of data infrastructure.
 </section>
-
+</article>
 
 #### 1.4.1 Example search: Archaeology
-
+<article>
 @ExampleA(```
 ### Disciplinary search - Archaeology
 
@@ -977,10 +1022,10 @@ When she finds references to relevant datasets, she follows links to the reposit
 Starting locally and then broadening the search helps her find both familiar and previously unknown sources of data.
 
 ```)
-
+</article>
 
 #### 1.4.2 Example search: Biodiversity
-
+<article>
 @ExampleB(```
 ### Example search - Biodiversity
 
@@ -993,10 +1038,10 @@ Once she identifies particularly relevant datasets, she visits the original repo
 Starting with a disciplinary aggregator allows Susan to search broadly across many institutions before focusing on the most relevant datasets and their original sources.
 
 ```)
-
+</article>
 
 #### 1.4.3 Example search: Collection Management
-
+<article>
 @ExampleC(```
 ### Example search – Collection Management
 
@@ -1009,9 +1054,12 @@ He then explores specific institutional repositories and aggregators to compare 
 Starting with a repository registry helps Kai gain an overview of the available infrastructure before exploring individual repositories and aggregators in more detail.
 ```)
 
-
+</article>
 
 #### 1.4.4 Quiz: Data sources
+
+<article>
+
 <!---
 style
 .lia-figure {
@@ -1110,7 +1158,7 @@ data-text-failed="Not quite. Research data can be found in many places beyond re
 
 </section>
 
-
+</article>
 
 ## 2 – Where to find data
 
