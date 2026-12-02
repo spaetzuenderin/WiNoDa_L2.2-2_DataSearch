@@ -3678,7 +3678,9 @@ Many of the forestry offices complied with the request, and the hand-completed f
 
 **She would therefore like to know where brown bears were found in Bavaria in the mid-19th century.**
 
-**Which forestry office (location according to GADM) reported the brown bear (Ursus arctos)?**
+**She asks you to search for the data set and answer the following question:**
+
+## **Which forestry office (location according to GADM) reported the brown bear (Ursus arctos)?**
 
 <!-- data-randomize -->
 
@@ -3693,14 +3695,6 @@ Many of the forestry offices complied with the request, and the hand-completed f
 
 </section>
 </article>
-
-## Bilderverzeichnis
-
-| Dateiname | Alt-Text | Caption | Lizenz |
-|---|---|---|---|
-| `images/file-6afef93733dd2.png` | A scan of a document containing a table and handwritten notes. | A scan of a document containing a table and handwritten notes. | U |
-
-
 
 
 ## Attribution page
