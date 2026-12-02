@@ -2300,7 +2300,7 @@ At the **infrastructure level** (e.g. repository registries such as re3data), us
 </article>
 
 ## 4 – How to find object-related research data
-
+<article>
 ![Kai, Winnie, Anita, Dave and Susan sitting around a table with drinks and food](images/4_Coffee-Round_Susan.png)
 @AnitaH(```How do I create a solid search strategy for research data?```)
 
@@ -2323,7 +2323,10 @@ A good **search strategy** helps you:
 - identify additional sources and related datasets.
 </section>
 
+</article>
+
 ### 4.1 Keywords, phrases, synonyms, and controlled vocabularies
+<article>
 {{0}}
 <section>
 @AnitaH(```What is a keyword search?```)
@@ -2397,9 +2400,10 @@ In a Nutshell:
 </section>
 </section>
 
+</article>
 
 ### 4.2 Booleans and other search operators
-
+<article>
 @AnitaH(```How can I broaden or narrow my search?```)
 
 @Susan_(```<p>Search results are rarely perfect on the first attempt. Sometimes a search retrieves too few results. At other times, it retrieves far too many.</p>
@@ -2432,8 +2436,10 @@ In a Nutshell:
 - **NOT** excludes results.
 - **Truncation and wildcards** help capture variations of a search term.
 </section>
+</article>
 
 #### Good to know
+<article>
 <!---
 style
 .lia-figure {
@@ -2462,9 +2468,11 @@ width="100%"-->
 >If you would like to learn more about proximity operators, many tutorials and guides are available online.
 </div>
 </div>
-
+</article>
 
 ### 4.3 Metadata searches and filters
+
+<article>
 
 @AnitaH(```What is a metadata search?```)
 
@@ -2539,9 +2547,10 @@ In a Nutshell:
 - Common filters include time, place, resource type, and subject.
 - Filters work best when metadata are well structured.
 </section>
+</article>
 
 ### 4.4 Iterative refinement
-
+<article>
 @AnitaH(```Why is searching an iterative process?```)
 
 @Susan_(```
@@ -2577,9 +2586,10 @@ In a Nutshell:
 - Refining a search is a normal part of research data discovery.
 </section>
 
-
+</article>
 
 ### 4.5 Summary - Search strategies
+<article>
 <!---
 style
 .lia-figure {
@@ -2624,9 +2634,10 @@ A typical research data search might involve the following steps:
 
  ![Five arrows with matching icons in lighter blue forming a circle, inscribed: Identify, search, expand, combine and refine](images/L2.2-2_Search-strategy.png "Iterative search strategy. Asta v. Schröder (ORCID: [https://orcid.org/0009-0007-5852-771X](https://orcid.org/0009-0007-5852-771X)) as part of WiNoDa Knowledge Lab, 2026. CC-BY 4.0 [https://creativecommons.org/licenses/by-sa/4.0](https://creativecommons.org/licenses/by-sa/4.0)")
 
+</article>
 
 #### 4.5.1 Example 1: Archaeology
-
+<article>
 @ExampleA(```<h3>Example 1 - Archaeology</h3>
 <p>
 Anita is preparing a comparative study of Early Bronze Age crop remains. 
@@ -2739,10 +2750,10 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 </section>
 </div>
 
-
+</article>
 
 #### 4.5.2 Example 2: Biodiversity
-
+<article>
 @ExampleB(```<h3>Example 2: Biodiversity</h3>
 <p>
 Susan is studying the distribution of pollinating beetles across Europe to investigate changes in their ranges over time.
@@ -2862,31 +2873,23 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 
 </div>
 
+</article>
+
+
 #### 4.5.3 Example 3: Collection Management
 
-  
+<article>
 
 @ExampleC(```<h3>Example 3 - Collection Management</h3>
-
 <p>
-
 Kai is working to make his museum's insect collection more accessible and reusable.
-
 </p>
-
 <p>
-
 The collection has already been digitised, and he now wants to connect it with other collections using Linked Open Data. To do this, he looks for examples of how other museums publish their collection data, which standards they use, and how they make their collections interoperable.
-
 </p>
-
 <p>
-
 Rather than relying on a single search query, he gradually refines his search strategy.</p>
-
 ```)
-
-  
 
 <div class="persona--kai">
 
@@ -2894,30 +2897,19 @@ Rather than relying on a single search query, he gradually refines his search st
 
 <section>
 
-  
-
 ![list icon (bullet points)](images/icon_list_winnie.jpg)<!-- width="10%"-->
-
-  
 
 ## Step 1: Identify key concepts
 
-  
-
 Kai starts by identifying the main concepts for his project:
-
 - insect collection
-
 - Linked Open Data
-
 - specimen identifiers
 
 These become his initial search terms.
 
 </section>
 
-  
-  
 
 {{2}}
 
@@ -2925,7 +2917,7 @@ These become his initial search terms.
 
 ![search icon (magnifying glass)](images/icon_search_winnie.jpg)<!-- width="10%"-->
 
-  
+
 
 ## Step 2: Search using keywords and phrases
 
@@ -2941,8 +2933,6 @@ This helps him find projects, documentation, and collection records that describ
 
 </section>
 
-  
-  
 
 {{3}}
 
@@ -2950,7 +2940,7 @@ This helps him find projects, documentation, and collection records that describ
 
 ![almost-equal icon (wavey equal sign)](images/icon_similar_winnie.jpg)<!-- width="10%"-->
 
-  
+
 
 ## Step 3: Expand the search using synonyms and controlled vocabularies
 
@@ -2966,8 +2956,6 @@ As he explores further, he discovers additional terms such as **Darwin Core**, *
 
 </section>
 
-  
-  
 
 {{4}}
 
@@ -2975,7 +2963,6 @@ As he explores further, he discovers additional terms such as **Darwin Core**, *
 
 ![icon of venn diagramm ("AND")](images/icon_venn_winnie.jpg)<!-- width="10%"-->
 
-  
 
 ## Step 4: Combine concepts using Boolean operators
 
@@ -2997,8 +2984,6 @@ If unwanted results appear, he can exclude them:
 
 </section>
 
-  
-  
 
 {{5}}
 
@@ -3006,7 +2991,7 @@ If unwanted results appear, he can exclude them:
 
 ![filter icon (a funnel)](images/icon_filter_winnie.jpg)<!-- width="10%"-->
 
-  
+
 
 ## Step 5: Use metadata searches and filters
 
@@ -3024,8 +3009,7 @@ Instead of adding more search terms, he uses the available metadata to identify 
 
 </section>
 
-  
-  
+
 
 {{6}}
 
@@ -3033,7 +3017,6 @@ Instead of adding more search terms, he uses the available metadata to identify 
 
 ![repetition icon (five arrows in a circle)](images/icon_repeat_winnie.png)<!-- width="10%"-->
 
-  
 
 ## Step 6: Refine and repeat
 
@@ -3046,8 +3029,11 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 </section>
 
 </div>
+</article>
+
 
 ### 4.6 Quiz
+<article>
 <!---
 
 style
@@ -3160,10 +3146,10 @@ To reduce the number of results further, you can apply [->[(filters)]].
 
 </section>
 
-
+</article>
 
 ## 5 – Persistent identifiers (PIDs)
-
+<article>
 ![Susan, Kai, Winnie, Anita and Dave sitting around a table with mugs and pastries.](images/3_Coffee-table.png)
 @DaveH(```Have you ever considered using persistent identifiers to find research data?```)
 
@@ -3180,8 +3166,11 @@ In the previous chapter, we explored search strategies based on keywords, phrase
 </p>
 ```)
 
-### 5.1 Importance of PIDs
+</article>
 
+
+### 5.1 Importance of PIDs
+<article>
 @AnitaH(```Why are persistent identifiers important?```)
 
 @Winnie_(```
@@ -3211,9 +3200,10 @@ In a Nutshell:
 
 </section>
 
+</article>
 
 #### Good to know
-
+<article>
 <!---
 style
 .lia-figure {
@@ -3247,9 +3237,11 @@ width="100%"-->
 </div>
 </div>
 
-
+</article>
 
 ### 5.2 Benefits of PIDs
+
+<article>
 
 @AnitaH(```How can identifiers help me follow connections between resources?```)
 
@@ -3265,7 +3257,7 @@ PIDs also **support linked-data approaches** by creating machine-readable connec
 </p>
 ```)
 
-<article class="persona--winnie">
+<section class="persona--winnie">
 
 Therefore, many archaeological repositories, aggregators, and research infrastructures use persistent identifiers to connect:
 <div style="text-align: center;">
@@ -3308,12 +3300,14 @@ which link to:
 **related publications**
 </section>
 
+</section>
+
 </article>
 
 
 
 ### 5.3 Searching with PIDs
-
+<article>
 @AnitaH(```How can I use identifiers in a data search?```)
 
 @Winnie_(```
@@ -3345,9 +3339,10 @@ The following examples illustrate two common ways of using persistent identifier
 </p>
 ```)
 
-
+</article>
 
 #### 5.3.1 Example 1: DOI
+<article>
 
 @ExampleA(```
 <h3>Searching with DOI</h3>
@@ -3374,8 +3369,11 @@ This leads directly to the referenced dataset.
 - direct connection between publication and dataset
 ```)
 
+</article>
 
 #### 5.3.2 Example 2: ORCID
+<article>
+
 @ExampleB(```
 <h3>Example 2: Searching with ORCID</h3>
 <p>
@@ -3403,8 +3401,10 @@ She **searches the researcher's ORCID profile** and finds:
 
 ```)
 
+</article>
 
 #### 5.3.3 Example 3: ROR
+<article>
 @ExampleC(```
 <h3>Example 3: Searching with ROR</h3>
 <p>
@@ -3429,11 +3429,12 @@ From the ROR record and linked resources, he finds:
 - reliable identification of an organisation
 - discovery of persons and research outputs associated with a specific institution
 - easier exploration of institutional collaborations and data providers
-
 ```)
 
+</article>
 
 ### 5.4 Summary - Searching with PIDs
+<article>
 <!---
 style
 .lia-figure {
@@ -3469,8 +3470,10 @@ These connections allow researchers to discover related resources that might not
 </div>
 </div>
 
+</article>
 
 ### 5.5 Quiz
+<article>
 <!---
 
 style
@@ -3595,7 +3598,7 @@ data-text-failed="Not quite... Persistent identifiers only connect resources tha
 
 </section>
 
-
+</article>
 
 ## TO-DO / WIP 6 – Practical exercises
 
@@ -3624,6 +3627,7 @@ This is the **performance / transfer module**:
 
 
 ### 6.1 Quiz - Scenario-based Exercise
+<article>
 <!---
 style
 .lia-figure {
@@ -3665,10 +3669,8 @@ ill.1 Meles meles (Linnaeus, 1758) observed in Germany (licensed under CC BY 4.0
 [PLATZHALTER: Source: to find out / make the quiz]
 
 
-<article class="persona--susan">
-{{0}}
+<section class="persona--susan">
 
-<section>
 
 <!--- question 1: Unbenannt: Single Choice Set | license: U | authors: [keine Angaben in den Quiz-Metadaten] | yearFrom: [keine Angabe] | contentType: Single Choice Set --->
 
@@ -3687,6 +3689,7 @@ ill.1 Meles meles (Linnaeus, 1758) observed in Germany (licensed under CC BY 4.0
 [( )] Würzburg
 
 [( )] Zwiesel
+
 
 </section>
 </article>
