@@ -2639,10 +2639,13 @@ A typical research data search might involve the following steps:
 
  ![Five arrows with matching icons in lighter blue forming a circle, inscribed: Identify, search, expand, combine and refine](images/L2.2-2_Search-strategy.png "Iterative search strategy. Asta v. Schröder (ORCID: [https://orcid.org/0009-0007-5852-771X](https://orcid.org/0009-0007-5852-771X)) as part of WiNoDa Knowledge Lab, 2026. CC-BY 4.0 [https://creativecommons.org/licenses/by-sa/4.0](https://creativecommons.org/licenses/by-sa/4.0)")
 
-</article>
+</article
+>
 
-#### 4.5.1 Example 1: Archaeology
-<article>
+#### 4.5.1 Example 1: Archaeolo
+gy
+<articl
+e>
 @ExampleA(```<h3>Example 1 - Archaeology</h3>
 <p>
 Anita is preparing a comparative study of Early Bronze Age crop remains. 
@@ -2678,9 +2681,9 @@ These become her initial search terms.
 
 ## Step 2: Search using keywords and phrases
 
-She begins with a simple keyword sear `barley`**.
+She begins with a simple keyword sechar `barle**.
 
-To increase precision, she also searches for an exact phra se`"Early Bronze Age.**
+To increase precision, she also searches for an exact phse `"Early Bronze Age"`g**
 
 This helps her find records that specifically refer to the period she is interested in.
 </section>
@@ -2696,11 +2699,9 @@ While reviewing results, Anita notices that some datasets use scientific or alte
 
 She therefore **broadens her search** using additional terms:
 
-`barley OR "Hordeum vulgare*"
+`barley OR "Hordeum vulgae*"
 
-and
-
-`archaeobotany OR palaeoethnobotan**.
+and`archaeobotany OR palaeoethnobotany`**.
 
 This helps her discover datasets that use different naming conventions.
 </section>
@@ -2712,15 +2713,14 @@ This helps her discover datasets that use different naming conventions.
 
 ## Step 4: Combine concepts using Boolean operators
 
-To focus on records relevant to her research question, Anita **combines concepts:**
+To focus on records relevant to her research question, Anita **combines concepts:**`(barley OR "Hordeum vulgare") AND "Early Bronze Agee"`e".
 
-`(barley OR "Hordeum vulgare") AND "Early Bronze Agee".
+She may further refine the search by adding another concept:`(barley OR "Hordeum vulgare") AND "Early Bronze Age" AND archaeobotany"`y".
 
-She may further refine the search by adding another concept:
+If unwanted results appear, she can **exclude** the
 
-`(barley OR "Hordeum vulgare") AND "Early Bronze Age" AND archaeobotany".
-
-If unwanted results appear, she can **exclude** them:`"Bronze Age" NOT "Iron Agee".
+ `"Bronze Age" NOT "Iron Agee"`e
+ ".
 </section>
 
 
