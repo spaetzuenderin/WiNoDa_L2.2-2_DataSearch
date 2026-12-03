@@ -2678,9 +2678,9 @@ These become her initial search terms.
 
 ## Step 2: Search using keywords and phrases
 
-She begins with a simple keyword search`*"barl`**.
+She begins with a simple keyword sear `barley`**.
 
-To increase precision, she also searches for an exact phrase`"Early Bronze Age"`e**
+To increase precision, she also searches for an exact phra se`"Early Bronze Age.**
 
 This helps her find records that specifically refer to the period she is interested in.
 </section>
@@ -2696,11 +2696,11 @@ While reviewing results, Anita notices that some datasets use scientific or alte
 
 She therefore **broadens her search** using additional terms:
 
-`barley OR "Hordeum vulgare"`*"
+`barley OR "Hordeum vulgare*"
 
 and
 
-`archaeobotany OR palaeoethnobotany`**.
+`archaeobotany OR palaeoethnobotan**.
 
 This helps her discover datasets that use different naming conventions.
 </section>
@@ -2714,13 +2714,13 @@ This helps her discover datasets that use different naming conventions.
 
 To focus on records relevant to her research question, Anita **combines concepts:**
 
-`(barley OR "Hordeum vulgare") AND "Early Bronze Age"`e".
+`(barley OR "Hordeum vulgare") AND "Early Bronze Agee".
 
 She may further refine the search by adding another concept:
 
-`(barley OR "Hordeum vulgare") AND "Early Bronze Age" AND archaeobotany`y".
+`(barley OR "Hordeum vulgare") AND "Early Bronze Age" AND archaeobotany".
 
-If unwanted results appear, she can **exclude** them:`"Bronze Age" NOT "Iron Age"`e".
+If unwanted results appear, she can **exclude** them:`"Bronze Age" NOT "Iron Agee".
 </section>
 
 
