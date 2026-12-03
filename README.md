@@ -13,7 +13,7 @@ icon: images/Attribution/logo.png
 
 link:     https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.css
 
-link:     https://cdn.jsdelivr.net/gh/spaetzuenderin/WiNoDa_L2.4@438c55d/WiNoDa_LiaScript-Style.css
+link:     https://cdn.jsdelivr.net/gh/spaetzuenderin/WiNoDa_L2.2-2_DataSearch/WiNoDa_LiaScript-Style.css
 
 script:   https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.js
 
