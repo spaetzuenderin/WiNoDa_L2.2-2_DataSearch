@@ -103,17 +103,18 @@ script:   https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.js
 
 # Searching for object-related research data
 
+![Title slide for this course, containing the WiNoDa-Logo, the course title "RRP - Searching for object-related research data, and an AI-generated image of our protagonists as brick toy minifigures in a museum workspace. Shelves with archive boxes, several laptops and a poster with boolean search operators on the wall](images/L2.2-2_Title-slide.png)
+
 ## About this course
 
 <article>
 
-![AI-generated image of our protagonists as brick toy minifigures in
 
- a![Title slide for this course, containing the WiNoDa-Logo, the course title "RRP - Searching for object-reltthe wall](images/L2.2-2_Title-image_framed.png)
+![AI-generated image of our protagonists as brick toy minifigures in a museum workspace. Shelves with archive boxes, several laptops and a poster with boolean search operators on the wall](images/L2.2-2_Title-image_framed.png)g)
 
 Welcome and thank you for taking this course on **Searching for object-related research data**.
 
-This course 
+This cours 
 is **part of our series "Research, reuse, and publication of object-related data according to the FAIR principles".**
 
 You will learn how to
