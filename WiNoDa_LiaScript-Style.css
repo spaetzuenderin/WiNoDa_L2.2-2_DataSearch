@@ -1,0 +1,69 @@
+
+.persona > span {
+  display: flex !important;
+  gap: 1em;
+  margin-bottom: 1.5em;
+  align-items: flex-start;
+}
+
+.persona__image {
+  flex: none;
+}
+
+
+.persona__heading {
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.persona--anita { color: #D06D00; }
+.persona--dave  { color: #2581C4; }
+.persona--kai   { color: #124061; }
+.persona--susan { color: #29774C; }
+.persona--winnie { color: #7f9108; }
+
+
+.example {
+  display: flex;
+  gap: 1.5em;
+  align-items: flex-start;
+  margin-bottom: 1.5em;
+}
+
+.example__image {
+  flex: 0 0 120px;
+  width: 150px;
+}
+
+.example__image img {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+.exampleA__text {
+  flex: 1 1 0;
+  min-width: 0;
+  color: #D06D00;
+}
+
+.exampleB__text {
+  flex: 1 1 0;
+  min-width: 0;
+  color: #29774C;
+}
+
+.exampleC__text {
+  flex: 1 1 0;
+  min-width: 0;
+  color: #124061;
+}
+
+
+.nutshell {
+	font-size: 1.5em;
+	font-weight: bold;
+	color: #AFCA0B;
+}
+
+
