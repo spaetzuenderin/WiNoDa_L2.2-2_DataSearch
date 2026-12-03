@@ -114,8 +114,7 @@ script:   https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.js
 
 Welcome and thank you for taking this course on **Searching for object-related research data**.
 
-This cours 
-is **part of our series "Research, reuse, and publication of object-related data according to the FAIR principles".**
+This cours is **part of our series "Research, reuse, and publication of object-related data according to the FAIR principles".**
 
 You will learn how to
 
