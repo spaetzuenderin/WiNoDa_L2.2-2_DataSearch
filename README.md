@@ -109,12 +109,11 @@ script:   https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.js
 
 <article>
 
-
-![AI-generated image of our protagonists as brick toy minifigures in a museum workspace. Shelves with archive boxes, several laptops and a poster with boolean search operators on the wall](images/L2.2-2_Title-image_framed.png)g)
+![AI-generated image of our protagonists as brick toy minifigures in a museum workspace. Shelves with archive boxes, several laptops and a poster with boolean search operators on the wall](images/L2.2-2_Title-image_framed.png)
 
 Welcome and thank you for taking this course on **Searching for object-related research data**.
 
-This cours is **part of our series "Research, reuse, and publication of object-related data according to the FAIR principlese *
+This course is **part of our series "Research, reuse, and publication of object-related data according to the FAIR principles**.
 
 You will learn how to
 
@@ -207,27 +206,28 @@ Thus, the generic LOM-RDM remains a stable reference framework for the creation 
 <details>
 <summary>Learning Objectives for this course</summary>
 
-**Chapter 1: Orientation**
+**Chapter 1: Orientation in the research data landscape**
 
 - WiNoDa_04_004_0863a | Learners are able to explain the relevance of repositories and aggregators in the research data landscape.
 - WiNoDa_04_004_0864a | Learners are able to explain the relevance of repositories and aggregators in research data management (RDM).
 - WiNoDa_04_004_0862a | Learners are able to explain differences between different types of repositories and aggregators.
 - 04_005_0887 | Learners are able to name various sources of information for searching research data.
 
-**Chapter 2: Finding data**
+**Chapter 2: Where to find object-related research data**
 
 - WiNoDa_04_004_0861a | Learners are able to name different types of repositories and aggregators for archaeological data.
 - WiNoDa_04_004_0865a | Learners are able to name the benefit of different repositories and aggregators for archaeological data.
 - WiNoDa_04_004_0861b | Learners are able to name different types of repositories and aggregators for biodiversity data.
 - WiNoDa_04_004_0865b | Learners are able to name the benefit of different repositories and aggregators for biodiversity data.
-- 01_008_0149 | Learners are able to name platforms for searching open data.
-
-**Chapter 3 - Evaluating platforms**
-
 - WiNoDa_04_004_0866a | Learners are able to evaluate the benefit of different repositories and aggregators for archaeological data.
 - WiNoDa_04_004_0866b | Learners are able to evaluate the benefit of different repositories and aggregators for biodiversity data.
 
-**Chapter 4: Search strategies**
+**Chapter 3 - Where to find Open Data**
+
+- 01_008_0149 | Learners are able to name platforms for searching open data.
+
+
+**Chapter 4: How to find object-related research data**
 
 - WiNoDa_04_005_0890a | Learners are able to explain different strategies to search.
 - 04_005_0890 | Learners are able to evaluate different strategies to search.
@@ -256,8 +256,7 @@ Thus, the generic LOM-RDM remains a stable reference framework for the creation 
 - **Platzhalter:**
   - [PLATZHALTER: XXXX hier unsere LZM zitieren.]
 
-- **Korrekturen:**
-- geänderte Kapitelüberschriften in Lernzielliste angleichen
+
 
 
 ## Topic and setting
@@ -1164,7 +1163,7 @@ data-text-failed="Not quite. Research data can be found in many places beyond re
 
 </article>
 
-## 2 – Where to find data
+## 2 – Where to find object-related research data
 <article>
 ![Susan, Kai, Winnie, Anita and Dave sitting around a table with mugs and pastries.](images/1_Coffee-Round_Anita.png)
 @AnitaH(```Where do I start my search for research data?```)
