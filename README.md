@@ -108,12 +108,13 @@ script:   https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.js
 <article>
 
 ![AI-generated image of our protagonists as brick toy minifigures in
- a![Title slide for this course, containing the WiNoDa-Logo, the course title "RRP - Searching for object-related research data, and an AI-generated image of our protagonists as brick toy minifigures in a museum workspace. Shelves with archive boxes, several laptops and a poster with boolean search operators on the wall](images/L2.2-2_Title-slide.png)
- museum workspace. Shelves with archive boxes, several laptops and a poster with boolean search operators on the wall](images/L2.2-2_Title-image_framed.png)
+
+ a![Title slide for this course, containing the WiNoDa-Logo, the course title "RRP - Searching for object-reltthe wall](images/L2.2-2_Title-image_framed.png)
 
 Welcome and thank you for taking this course on **Searching for object-related research data**.
 
-This course is **part of our series "Research, reuse, and publication of object-related data according to the FAIR principles".**
+This course 
+is **part of our series "Research, reuse, and publication of object-related data according to the FAIR principles".**
 
 You will learn how to
 
@@ -1935,7 +1936,9 @@ As she wants to combine evidence from different archaeological sites, periods, a
 Anita uses [->[(the ARIADNE Portal)|OpenAIRE|ADS|the NFDI4Objects Knowledge Graph]] to search across many **European archaeological repositories and datasets**. 
 
 <!-- data-randomize -->
-To find **archaeological literature and bibliographic references**, she turns to [->[(Zenon)|OpenAIRE|ADS|NFDI4Objects Knowledge Graph]].
+To find **archaeological literature and bibliographic references**, she turns to [->[(Zenon)|OpenAIRE|ADS|N (WIP)
+hier muss noch ein Einleitungstext hin
+FDI4Objects Knowledge Graph]].
 
 <!-- data-randomize -->
 [->[(DataCite Commons)|OpenAIRE|ADS|NFDI4Objects Knowledge Graph]] helps her to discover datasets, publications, and software **across disciplines**. 
