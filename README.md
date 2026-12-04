@@ -1,7 +1,6 @@
 <!--
 author:   Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879) and Karolin Heinle (MfN) (https://orcid.org/0009-0000-3409-4947)
 email:    asta.vonschroeder@dainst.de, alschwartz@gfbio.org, 
-version:  0.0.1
 version: 1.0
 language: en
 narrator: English Female
@@ -2639,13 +2638,11 @@ A typical research data search might involve the following steps:
 
  ![Five arrows with matching icons in lighter blue forming a circle, inscribed: Identify, search, expand, combine and refine](images/L2.2-2_Search-strategy.png "Iterative search strategy. Asta v. Schröder (ORCID: [https://orcid.org/0009-0007-5852-771X](https://orcid.org/0009-0007-5852-771X)) as part of WiNoDa Knowledge Lab, 2026. CC-BY 4.0 [https://creativecommons.org/licenses/by-sa/4.0](https://creativecommons.org/licenses/by-sa/4.0)")
 
-</artice
->
+</article>
 
-#### 4.5.1 Example 1: Archaeoo
-gy
-<artil
-e>
+#### 4.5.1 Example 1: Archaeology
+<article>
+
 @ExampleA(```<h3>Example 1 - Archaeology</h3>
 <p>
 Anita is preparing a comparative study of Early Bronze Age crop remains. 
@@ -2681,9 +2678,9 @@ These become her initial search terms.
 
 ## Step 2: Search using keywords and phrases
 
-She begins with a simple keyworsearchar `bary`**.
+She begins with a simple keyworsearchar `barley`.
 
-To increase precision, she also searches for an exact raphse `"Early Bronze Age.**
+To increase precision, she also searches for an exact phrase `"Early Bronze Age"`.
 
 This helps her find records that specifically refer to the period she is interested in.
 </section>
@@ -2699,9 +2696,9 @@ While reviewing results, Anita notices that some datasets use scientific or alte
 
 She therefore **broadens her search** using additional terms:
 
-`barley OR "Hordeum vulre"`*"
+`barley OR "Hordeum vulgare"`
 
-a nd`archaeobotany OR palaeoethnobotan**.
+and `archaeobotany OR palaeoethnobotany`.
 
 This helps her discover datasets that use different naming conventions.
 </section>
@@ -2713,19 +2710,18 @@ This helps her discover datasets that use different naming conventions.
 
 ## Step 4: Combine concepts using Boolean operators
 
-To focus on records relevant to her research question, Anita **combines concepts:
+To focus on records relevant to her research question, Anita **combines concepts**:
 
-**`(barley OR "Hordeum vulgare") AND "Early Bronze Aeee".
+`(barley OR "Hordeum vulgare") AND "Early Bronze Age"`.
 
-She may further refine the search by adding another concep
+She may further refine the search by adding another concept:
 
-t:`(barley OR "Hordeum vulgare") AND "Early Bronze Age" AND archaeobotanyy".
+`(barley OR "Hordeum vulgare") AND "Early Bronze Age" AND archaeobotany`.
 
-If unwanted results appear, she can **exclude** the
+If unwanted results appear, she can **exclude** them
 
- `"Bronze Age" NOT "Iron Aee
+`"Bronze Age" NOT "Iron Age"`.
 
-".
 </section>
 
 
