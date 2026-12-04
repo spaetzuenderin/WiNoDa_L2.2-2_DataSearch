@@ -2549,9 +2549,9 @@ In a Nutshell:
 <li>`NOT` narrows a search to results containing keyword A **but not** keyword B, <br>e.g. "bronze age" NOT "iron age" retrieves Bronze Age records while excluding those mentioning the Iron Age.</li>
 </ul>
 <ul>
-<li>**Truncations** broaden a search result to include various word endings for a search term. Symbols vary, but asterisks are common, <br>e.g. `archaeobotan*` retrieves terms such as archaeobotany, archaeobotanical, and archaeobotanist.</li>
+<li>**Truncations** broaden a search result to include various word endings for a search term. Symbols vary, but **asterisks** are common, <br>e.g. `archaeobotan*` retrieves terms such as archaeobotany, archaeobotanical, and archaeobotanist.</li>
 
-<li>**Wildcards** broaden a search by including various spellings for a search term. Symbols vary, but question marks are common, <br>e.g. `colo?r` retrieves both the British spelling "colour" and the American spelling "color".</li>
+<li>**Wildcards** broaden a search by including various spellings for a search term. Symbols vary, but **question marks** are common, <br>e.g. `colo?r` retrieves both the British spelling "colour" and the American spelling "color".</li>
 </ul>```)
 
 <!-- style="color: #AFCA0B; font-family: Arial; font-size: 1.5em;" -->
