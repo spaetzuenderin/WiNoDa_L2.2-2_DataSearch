@@ -1813,6 +1813,7 @@ It serves as a global reference database for animal taxonomy, has indexed severa
 
 @Winnie_(```The following cross-disciplinary research infrastructures provide access to research outputs, datasets, publications and services from different disciplines.```)
 
+
 <details>
 <summary>DataCite Commons - Discovery, analytics, and reporting tool for research output</summary>
 
@@ -1825,6 +1826,7 @@ DataCite Commons helps researchers discover connections between different types 
 
 </details>
 
+
 <details>
 <summary>EOSC (European Open Science Cloud) Portal/EU Node - Central platform for European Open Science output</summary>
 
@@ -1834,6 +1836,19 @@ DataCite Commons helps researchers discover connections between different types 
 
 **Why is it useful?**
 The European Open Science Cloud (EOSC) provides access to a broad ecosystem of research services and resources. It is useful for discovering infrastructures and datasets beyond the boundaries of a single discipline.
+
+</details>
+
+
+<details>
+<summary>OpenAIRE (Open Access Infrastructure for Research in Europe)</summary>
+
+**URL:** https://explore.openaire.eu
+
+**What you can find:** Publications, datasets, software, projects, and other research outputs from many disciplines.
+
+**Why is it useful?**
+OpenAIRE supports cross-disciplinary discovery of research outputs and has a strong focus on Open Science. It is particularly useful for identifying openly available resources linked to specific projects or research topics.
 
 </details>
 
@@ -1849,21 +1864,12 @@ Open Archaeology Data provides access to peer-reviewed archaeological data paper
 
 </details>
 
-<details>
-<summary>OpenAIRE (Open Access Infrastructure for Research in Europe)</summary>
-
-**URL:** https://explore.openaire.eu
-
-**What you can find:** Publications, datasets, software, projects, and other research outputs from many disciplines.
-
-**Why is it useful?**
-OpenAIRE supports cross-disciplinary discovery of research outputs and has a strong focus on Open Science. It is particularly useful for identifying openly available resources linked to specific projects or research topics.
-
-</details>
 
 </article>
 
+
 #### 2.1.7 Knowledge graphs and linked-data services
+
 <article>
 @AnitaH(```Which knowledge graphs and linked-data services are useful for my data research?```)
 
