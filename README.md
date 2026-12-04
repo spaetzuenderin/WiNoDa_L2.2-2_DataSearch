@@ -1875,6 +1875,23 @@ Open Archaeology Data provides access to peer-reviewed archaeological data paper
 
 @Winnie_(``` Platzhalter text```)
 
+
+<details>
+<summary>GeoNames</summary>
+
+**URL:** [https://www.geonames.org/](https://www.geonames.org/)
+
+**What can you find?**
+
+Geographical names and locations for cities, countries, administrative units, natural features, populated places, and other geographic entities, together with coordinates and identifiers.
+
+**Why is it useful?**
+
+It provides persistent geographic identifiers and supports the standardization, geocoding, and linking of place-based data. GeoNames is a clear example of a Linked Data service.
+
+</details>
+
+
 <details>
 <summary>GNA (Geoportale Nazionale per l'Archeologia) - Italian map of archaeological sites and resources</summary>
 
@@ -1886,6 +1903,7 @@ Open Archaeology Data provides access to peer-reviewed archaeological data paper
 GNA connects heritage information through linked data approaches. It can help researchers discover relationships between places, objects, institutions, and heritage records.
 
 </details>
+
 
 <details>
 <summary>NFDI4Objects Knowledge Graph - SPARQL endpoint for cultural heritage data</summary>
@@ -1899,6 +1917,7 @@ The NFDI4Objects Knowledge Graph helps users explore connections between differe
 
 </details>
 
+
 <details>
 <summary>Open Context - Linked Open Archaeology Data</summary>
 
@@ -1911,6 +1930,7 @@ In addition to serving as a repository, Open Context uses linked open data techn
 
 </details>
 
+
 <details>
 <summary>Wikidata - Central hub for Linked Open Data</summary>
 
@@ -1920,6 +1940,21 @@ In addition to serving as a repository, Open Context uses linked open data techn
 
 **Why is it useful?**
 Wikidata can help researchers discover connections between archaeological resources and related information from other domains. It is often used as a hub for linking data across institutions and disciplines.
+
+</details>
+
+<details>
+<summary>World Historical Gazetteer (WHG)</summary>
+
+**URL:** [https://whgazetteer.org/](https://whgazetteer.org/)
+
+**What can you find?**
+
+Historical and modern place names, geographic entities, variant names, spatial coordinates, time periods, and links between places and historical sources.
+
+**Why is it useful?**
+
+It is especially useful for resolving historical place names and connecting changing geographic entities across time and sources. WHG is also a strong example of a Linked Data service and a knowledge-graph-like gazetteer.
 
 </details>
 
