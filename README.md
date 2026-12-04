@@ -3010,37 +3010,51 @@ By combining keywords, phrases, controlled vocabularies, Boolean operators, meta
 
 @ExampleC(```<h3>Example 3 - Collection Management</h3>
 <p>
-Kai is working to make his museum's insect collection more accessible and reusable.
+Kai is studying the **morphological variation of red foxes** in Germany.<br>
+He is looking for individual collection objects, especially **fox skulls**, in natural history collections.
 </p>
 <p>
-The collection has already been digitised, and he now wants to connect it with other collections using Linked Open Data. To do this, he looks for examples of how other museums publish their collection data, which standards they use, and how they make their collections interoperable.
+He wants to find specimens of the species *Vulpes vulpes* and collect information about their object type, preparation, material, collection locality, collection date, sex, age, institution, and catalogue number.
 </p>
 <p>
-Rather than relying on a single search query, he gradually refines his search strategy.</p>
+Because collection records may use different terms and may vary in their level of detail, he gradually refines his search, first in his museum’s collection management system, then also and in the search portals of other European natural history museums.</p>
 ```)
 
 <div class="persona--kai">
 
 {{1}}
-
 <section>
 
 ![list icon (bullet points)](images/icon_list_winnie.jpg)<!-- width="10%"-->
 
 ## Step 1: Identify key concepts
 
-Kai starts by identifying the main concepts for his project:
-- insect collection
-- LOD
-- specimen identifiers
+Kai recognises that a search for *Vulpes vulpes* alone may return many different objects, such as skins, skeletons, tissue samples, teeth, or fluid-preserved specimens. 
 
-These become his initial search terms.
+He therefore needs to combine the taxon with information about the object.
+
+So he first separates two aspects of the research question:
+
+1.Taxonomic concept
+-	red fox
+-	Vulpes vulpes
+-	fox
+-	Vulpes
+-	Canidae
+
+2.Object concept
+-	skull
+-	cranium
+-	mandible
+-	maxilla
+-	osteological specimen
+-	bone specimen
+
 
 </section>
 
 
 {{2}}
-
 <section>
 
 ![search icon (magnifying glass)](images/icon_search_winnie.jpg)<!-- width="10%"-->
@@ -3049,21 +3063,17 @@ These become his initial search terms.
 
 ## Step 2: Search using keywords and phrases
 
-He begins with a simple keyword search:  
+He begins by searching for the taxonomic concept using the scientific name:
 
-`LOD`.
+`"Vulpes vulpes"`
 
-To increase precision, he also searches for an exact phrase:  
+The system returns all records associated with the species. These may include different types of preserved specimens and material samples.
 
-`"natural history collection"`.
-
-This helps him find projects, documentation, and collection records that describe how museums publish and connect their data.
 
 </section>
 
 
 {{3}}
-
 <section>
 
 ![almost-equal icon (wavey equal sign)](images/icon_similar_winnie.jpg)<!-- width="10%"-->
@@ -3072,21 +3082,51 @@ This helps him find projects, documentation, and collection records that describ
 
 ## Step 3: Expand the search using synonyms and controlled vocabularies
 
-While reviewing results, Kai notices that institutions use different terminology to describe their collections and data. He therefore broadens his search using additional terms:
+If the results are incomplete, he also searches for related taxonomic terms:
 
-- `LOD OR "Linked Open Data"`
+- Vulpes
+-	Vulpes vulpes
+- Canidae
+- red fox
+- fox
+-	Fuchs
+-	Rotfuchs
 
-- `"natural history collection" OR "biological collection"`
+He uses the accepted scientific name where possible, but also considers synonyms, older classifications, and common names that may occur in historical collection records.
 
-- `specimen OR occurrence`
+The remaining records may still include skins, teeth, complete skeletons, tissue samples, and other preparations. 
+Kai therefore includes the object concept and  searches the **object and preparation metadata** for terms such as:
 
-As he explores further, he discovers additional terms such as **Darwin Core**, **GBIF**, **DiSSCo**, and **Wikidata**. He incorporates these into later searches to find examples of museums using common metadata standards, persistent identifiers, and Linked Open Data.
+-	skull
+-	cranium
+-	cranial specimen
+-	mandible
+-	maxilla
+-	jaw
+-	osteological specimen
+-	bone
+-	Schädel
+-	Unterkiefer
+-	Oberkiefer
+
+Where the system provides **controlled vocabulary terms**, he selects the appropriate object type instead of relying only on free-text searches.
+For example, he may distinguish between:
+-	skull
+-	lower jaw
+-	complete skeleton
+-	partial skeleton
+-	bone
+-	tooth
+-	tissue sample
+-	skin
+-	mounted specimen
+He may also include related objects in a broader search and separate them later into categories.
+
 
 </section>
 
 
 {{4}}
-
 <section>
 
 ![icon of venn diagramm ("AND")](images/icon_venn_winnie.jpg)<!-- width="10%"-->
@@ -3094,27 +3134,37 @@ As he explores further, he discovers additional terms such as **Darwin Core**, *
 
 ## Step 4: Combine concepts using Boolean operators
 
-To focus on resources relevant to his project, Kai combines concepts:
+Kai's collection management system supports advanced search, so Kai combines the concepts:
 
-`("natural history collection" OR "biological collection") AND "Linked Open Data"`.
+`"Vulpes vulpes" AND Germany AND skull`
 
-He may further refine the search by adding another concept:
+To include alternative terms, he uses grouped expressions:
 
-`("natural history collection" OR "biological collection") AND "Linked Open Data" AND insects`.
+`("Vulpes vulpes" OR “red fox” OR Fuchs) AND (skull OR cranium OR Schädel)`
 
-As he discovers relevant infrastructures and standards, he also incorporates them into his searches:
+If he wants to include other cranial elements, he broadens the object concept:
 
-`("natural history collection" OR "biological collection") AND (GBIF OR DiSSCo OR Wikidata)`.
+`"Vulpes vulpes" AND (skull OR cranium OR mandible OR maxilla)`
 
-If unwanted results appear, he can exclude them:
+If he wants to exclude non-relevant material, he uses exclusions:
 
-`"Linked Open Data" NOT archaeology`.
+`"Vulpes vulpes" AND skull NOT fossil`
+
+or:
+
+`"Vulpes vulpes" AND osteological specimen NOT tissue`
+
+The exact syntax depends on the collection management system or portal. 
+If Boolean searching is not available, he performs separate searches for each synonym and compares the results.
+
+
+
+
 
 </section>
 
 
 {{5}}
-
 <section>
 
 ![filter icon (a funnel)](images/icon_filter_winnie.jpg)<!-- width="10%"-->
@@ -3123,34 +3173,154 @@ If unwanted results appear, he can exclude them:
 
 ## Step 5: Use metadata searches and filters
 
-The search still returns many results. Kai therefore applies metadata filters such as:
+Kai uses additional metadata filters to focus on the objects relevant to his study:
 
-- **Resource type**: Dataset or Documentation
+- **Object type**: skull or osteological specimen
+-	**Material**: bone
+-	**Preparation**: dry preparation
+-	**Record status**: individual specimen
+-	**Collection**: zoological or osteological collection
+-	**Institution**: selected natural history museum
+-	**Collection date**: defined period
+-	**Digitisation status**: object has an image or scan
+-	**Availability**: accessible for research
+If he is interested in morphology, he may also filter for records that include measurements, sex, age, or life stage.
 
-- **Collection type**: Natural history
 
-- **Access**: Openly available
-
-- **Licence**: Reuse permitted
-
-Instead of adding more search terms, he uses the available metadata to identify relevant examples and documentation.
 
 </section>
 
 
 
 {{6}}
-
 <section>
 
 ![repetition icon (five arrows in a circle)](images/icon_repeat_winnie.png)<!-- width="10%"-->
 
-
 ## Step 6: Refine and repeat
 
-As Kai explores collections and documentation, he discovers additional standards, repositories, and tools, including **Darwin Core**, **GBIF**, **DiSSCo**, **Wikidata**, and **OpenRefine**. He uses these new terms to refine his searches, compare how different museums publish their collections, and learn approaches for improving interoperability and reuse.
+The initial search may still contain different record types. 
 
-By combining keywords, phrases, controlled vocabularies, Boolean operators, metadata searches, and filters, Kai gradually identifies examples, standards, and resources that help make his collection easier to discover, connect, and reuse.
+Kai therefore **limits the results to records representing physical collection material**, for example:
+
+-	preserved specimen
+-	material sample
+-	zoological specimen
+-	osteological specimen
+-	collection object
+
+He excludes records that refer only to:
+-	literature references
+-	ecological surveys
+-	images without a corresponding specimen
+-	collection events without an individual object
+
+This ensures that the results represent identifiable objects held in a collection.
+
+Because he is interested in specimens collected in Germany, he applies a **geographic filter** to the place of collection, rather than only filtering by the location of the institution.
+
+Depending on the system, he may use:
+-	country: Germany
+-	region or federal state
+-	municipality
+-	collection locality
+-	geographic coordinates
+-	geographic bounding box
+
+He checks whether “Germany” refers to the collection locality, the current holding institution, or another geographic field. 
+These are different concepts and should not be confused.
+
+
+</section>
+
+{{7}}
+<section>
+## Step 7: Inspect individual object records
+
+Kai opens the remaining records and checks whether each record really represents an individual fox skull.
+
+He examines fields such as:
+
+-	scientific name and taxonomic authority
+-	object type
+-	preparation type
+-	material
+-	catalogue number
+-	institution code
+-	collection code
+-	collection locality
+-	collection date
+-	collector
+-	identifier
+-	sex
+-	age or life stage
+-	measurements
+-	condition
+-	associated media
+-	links to related specimens
+
+He pays particular attention to the **distinction between an individual object and a general taxon record**. 
+A record for *Vulpes vulpes* does not necessarily represent a skull unless the object or preparation information confirms this.
+
+
+</section>
+
+{{8}}
+<section>
+## Step 8: Check for duplicates and related records
+
+The same object may appear in more than one view or may be linked to associated records. For example, a skull may have:
+
+-	a main specimen record
+-	an image record
+-	a measurement record
+-	a tissue sample record
+-	a previous catalogue record
+-	a loan or digitisation record
+
+Kai uses the catalogue number and persistent identifier to determine whether several records refer to the same physical object.
+
+He also checks whether a skull and an associated mandible are catalogued as:
+
+-	one object
+-	two separate objects
+-	parts of a single preparation
+-	objects linked through a common specimen or collection event
+
+</section>
+
+{{9}}
+<section>
+
+![repetition icon (five arrows in a circle)](images/icon_repeat_winnie.png)<!-- width="10%"-->
+
+## Step 9: Refine and repeat - again
+
+During the search, Kai discovers that different institutions use different terms. 
+
+Some records describe the object as cranium, others as skull, head skeleton, osteological preparation, or cranial material.
+
+He adds these terms to his search strategy and repeats the search. 
+
+Finally, he creates a verified set of records containing:
+-	confirmed fox skulls
+-	other cranial specimens
+-	related osteological material
+-	records requiring further verification
+-	records excluded because they represent a different object type
+
+</section>
+
+{{10}}
+<section>
+
+## Result
+
+By combining taxonomic names, object terminology, controlled vocabularies, Boolean operators, geographic information, collection metadata, and individual record inspection, Kai narrows a broad search for *Vulpes vulpes* to a reliable set of specific skull specimens.
+
+The collection management system functions as the main source for the object-level information. 
+
+The final identification of a specimen depends not only on the taxon, but also on the preparation, material, catalogue number, and other metadata describing the physical object.
 
 </section>
 
