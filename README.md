@@ -1313,11 +1313,15 @@ tDAR provides access to a broad range of archaeological research outputs. It is 
 </details>
 </article>
 
+##### klären
+wirklich keine Repositorien aus anderen Fächern als Archäologie???
+
+
 #### 2.1.2 Aggregators
 <article>
-@AnitaH(```Which archaeological aggregator portals are useful for my data research?```)
+@AnitaH(```Which aggregator portals are useful for my data research?```)
 
-@Winnie_(```The following archaeological aggregator portals and cross-disciplinary research infrastructures provide access to archaeological, cultural heritage, biodiversity and scientific collection data.```)
+@Winnie_(```The following aggregator portals and cross-disciplinary research infrastructures provide access to archaeological, cultural heritage, biodiversity and scientific collection data.```)
 
 
 <details>
@@ -1510,22 +1514,18 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 </details>
 
 </article>
+
+##### klären
+wirklich keine anderen Bilddatenbanken? nichtmal Wikimedia Commons / iNaturalist???
+
+
+
 #### 2.1.4 Where can I search for collection objects?
 <article>
 @AnitaH(```Where can I search for collection objects?```)
 
 @Winnie_(```Here is a list of resources where you can find data from natural history museums.```)
 
-<details>
-<summary>GBIF – Global Biodiversity Information Facility</summary>
-
-**URL:** https://www.gbif.org/occurrence/search
-
-**What you can find:** Occurrence records from natural history collections and biodiversity observations worldwide, including preserved specimens of plants, animals, fungi and other organisms. Many records include collection codes, catalogue numbers, collection dates, geographic coordinates and links to specimen images.
-
-**Why is it useful?** One of the largest global entry points for biodiversity data. It allows users to search across institutions and countries and to discover specimen records from many different collections. Filters help distinguish preserved specimens from observations.
-
-</details>
 
 <details>
 <summary>DiSSCo – Distributed System of Scientific Collections</summary>
@@ -1542,25 +1542,22 @@ Provides a cross-disciplinary European entry point to digitised natural history 
 
 </details>
 
+
 <details>
-<summary>Museum Portals</summary>
+<summary>GBIF – Global Biodiversity Information Facility</summary>
 
-### URLs:
+**URL:** https://www.gbif.org/occurrence/search
 
-- **Smithsonian Museum:** https://collections.nmnh.si.edu/search/
-- **Natural History Museum London:** https://data.nhm.ac.uk/
-- **Oxford University Museum of Natural History:** https://oumnh.ox.ac.uk/collections-online
-- **Museum für Naturkunde Berlin:** https://portal.museumfuernaturkunde.berlin/
+**What you can find:** 
 
-**What you can find:**
+Occurrence records from natural history collections and biodiversity observations worldwide, including preserved specimens of plants, animals, fungi and other organisms. Many records include collection codes, catalogue numbers, collection dates, geographic coordinates and links to specimen images.
 
-Detailed object records, photographs and digital reproductions, taxonomic and historical information, collection details, provenance, and metadata about individual specimens and artefacts.
+**Why is it useful?** 
 
-**Why is it useful?**
-
-Museum portals provide access to detailed, institution-specific collection information that may not be available through global aggregators such as GBIF. They often offer richer object descriptions, high-resolution images and additional contextual information, making them valuable for in-depth research. As they focus on a single institution, their structure and content may also be more consistent and easier to navigate.
+One of the largest global entry points for biodiversity data. It allows users to search across institutions and countries and to discover specimen records from many different collections. Filters help distinguish preserved specimens from observations.
 
 </details>
+
 
 <details>
 <summary>Herbarium Portals</summary>
@@ -1584,6 +1581,7 @@ Digitised herbarium specimens, high-resolution images of plant sheets, scientifi
 Herbarium portals provide access to detailed specimen-level information, often including high-resolution images and label data. They are particularly useful for researching plant diversity, historical species distributions, taxonomy and botanical collecting practices. Many portals also allow users to explore collections from individual herbaria or search across multiple institutions.
 
 </details>
+
 
 <details>
 <summary>Geological, mineralogical and palaeontological collections</summary>
@@ -1651,10 +1649,31 @@ PalaeoSaurus provides access to detailed fossil specimen data, including taxonom
 </details>
 
 
+<details>
+<summary>Museum Portals</summary>
+
+### URLs:
+
+- **Smithsonian Museum:** https://collections.nmnh.si.edu/search/
+- **Natural History Museum London:** https://data.nhm.ac.uk/
+- **Oxford University Museum of Natural History:** https://oumnh.ox.ac.uk/collections-online
+- **Museum für Naturkunde Berlin:** https://portal.museumfuernaturkunde.berlin/
+
+**What you can find:**
+
+Detailed object records, photographs and digital reproductions, taxonomic and historical information, collection details, provenance, and metadata about individual specimens and artefacts.
+
+**Why is it useful?**
+
+Museum portals provide access to detailed, institution-specific collection information that may not be available through global aggregators such as GBIF. They often offer richer object descriptions, high-resolution images and additional contextual information, making them valuable for in-depth research. As they focus on a single institution, their structure and content may also be more consistent and easier to navigate.
+
+</details>
+
 </article>
 
 ##### klären
 - Winnie's Einleitungstext überarbeiten
+- es fehlt eine Art Disclaimer bei den Museen für die Auswahl. Ich bin sicher es gibt noch viel mehr, die hier nicht aufgezählt werden können...
 
 
 
