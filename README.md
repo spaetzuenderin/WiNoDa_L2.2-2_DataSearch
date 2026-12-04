@@ -212,45 +212,45 @@ Thus, the generic LOM-RDM remains a stable reference framework for the creation 
 
 **Chapter 1: Orientation in the research data landscape**
 
-- WiNoDa_04_004_0863a | Learners are able to explain the relevance of repositories and aggregators in the research data landscape.
-- WiNoDa_04_004_0864a | Learners are able to explain the relevance of repositories and aggregators in research data management (RDM).
-- WiNoDa_04_004_0862a | Learners are able to explain differences between different types of repositories and aggregators.
-- 04_005_0887 | Learners are able to name various sources of information for searching research data.
+- WiNoDa\_04\_004\_0863a | Learners are able to explain the relevance of repositories and aggregators in the research data landscape.
+- WiNoDa\_04\_004\_0864a | Learners are able to explain the relevance of repositories and aggregators in research data management (RDM).
+- WiNoDa\_04\_004\_0862a | Learners are able to explain differences between different types of repositories and aggregators.
+- 04\_005\_0887 | Learners are able to name various sources of information for searching research data.
 
 **Chapter 2: Where to find object-related research data**
 
-- WiNoDa_04_004_0861a | Learners are able to name different types of repositories and aggregators for archaeological data.
-- WiNoDa_04_004_0865a | Learners are able to name the benefit of different repositories and aggregators for archaeological data.
-- WiNoDa_04_004_0861b | Learners are able to name different types of repositories and aggregators for biodiversity data.
-- WiNoDa_04_004_0865b | Learners are able to name the benefit of different repositories and aggregators for biodiversity data.
-- WiNoDa_04_004_0866a | Learners are able to evaluate the benefit of different repositories and aggregators for archaeological data.
-- WiNoDa_04_004_0866b | Learners are able to evaluate the benefit of different repositories and aggregators for biodiversity data.
+- WiNoDa\_04\_004\_0861a | Learners are able to name different types of repositories and aggregators for archaeological data.
+- WiNoDa\_04\_004\_0865a | Learners are able to name the benefit of different repositories and aggregators for archaeological data.
+- WiNoDa\_04\_004\_0861b | Learners are able to name different types of repositories and aggregators for biodiversity data.
+- WiNoDa\_04\_004\_0865b | Learners are able to name the benefit of different repositories and aggregators for biodiversity data.
+- WiNoDa\_04\_004\_0866a | Learners are able to evaluate the benefit of different repositories and aggregators for archaeological data.
+- WiNoDa\_04\_004\_0866b | Learners are able to evaluate the benefit of different repositories and aggregators for biodiversity data.
 
 **Chapter 3 - Where to find Open Data**
 
-- 01_008_0149 | Learners are able to name platforms for searching open data.
+- 01\_008\_0149 | Learners are able to name platforms for searching open data.
 
 
 **Chapter 4: How to find object-related research data**
 
-- WiNoDa_04_005_0890a | Learners are able to explain different strategies to search.
-- 04_005_0890 | Learners are able to evaluate different strategies to search.
+- WiNoDa\_04\_005\_0890a | Learners are able to explain different strategies to search.
+- 04\_005\_0890 | Learners are able to evaluate different strategies to search.
 
 **Chapter 5: Persistent identifiers (PIDs)**
 
-- 03_004_0682 | Learners are able to explain the relevance of persistent identifiers.
-- WiNoDa_03_004_0683a | Learners are able to apply persistent identifiers for searching archaeological data.
-- WiNoDa_03_004_0683b | Learners are able to apply persistent identifiers for searching biodiversity data.
-- WiNoDa_03_004_0683c | Learners are able to apply persistent identifiers for searching collection data.
+- 03\_004\_0682 | Learners are able to explain the relevance of persistent identifiers.
+- WiNoDa\_03\_004\_0683a | Learners are able to apply persistent identifiers for searching archaeological data.
+- WiNoDa\_03\_004\_0683b | Learners are able to apply persistent identifiers for searching biodiversity data.
+- WiNoDa\_03\_004\_0683c | Learners are able to apply persistent identifiers for searching collection data.
 
 **Chapter 6 - Practical exercises**
 
-- WiNoDa_04_005_0889a | Learners are able to carry out a search for archaeological research data independently.
-- WiNoDa_04_004_0873a | Learners are able to carry out a search for archaeological data in a relevant repository independently.
-- WiNoDa_04_005_0889b | Learners are able to carry out a search for biodiversity research data independently.
-- WiNoDa_04_005_0889c | Learners are able to carry out a search for collection research data independently.
-- WiNoDa_04_004_0873b | Learners are able to carry out a search for biodiversity data in a relevant repository independently.
-- WiNoDa_04_004_0873c | Learners are able to carry out a search for collection data in a relevant repository independently.
+- WiNoDa\_04\_005\_0889a | Learners are able to carry out a search for archaeological research data independently.
+- WiNoDa\_04\_004\_0873a | Learners are able to carry out a search for archaeological data in a relevant repository independently.
+- WiNoDa\_04\_005\_0889b | Learners are able to carry out a search for biodiversity research data independently.
+- WiNoDa\_04\_005\_0889c | Learners are able to carry out a search for collection research data independently.
+- WiNoDa\_04\_004\_0873b | Learners are able to carry out a search for biodiversity data in a relevant repository independently.
+- WiNoDa\_04\_004\_0873c | Learners are able to carry out a search for collection data in a relevant repository independently.
 </details>
 
 </article>
