@@ -2907,7 +2907,7 @@ Rather than relying on a single search query, he gradually refines his search st
 
 Kai starts by identifying the main concepts for his project:
 - insect collection
-- Linked Open Data
+- LOD
 - specimen identifiers
 
 These become his initial search terms.
@@ -2927,7 +2927,7 @@ These become his initial search terms.
 
 He begins with a simple keyword search:  
 
-`Linked Open Data`.
+`LOD`.
 
 To increase precision, he also searches for an exact phrase:  
 
@@ -2950,7 +2950,7 @@ This helps him find projects, documentation, and collection records that describ
 
 While reviewing results, Kai notices that institutions use different terminology to describe their collections and data. He therefore broadens his search using additional terms:
 
-- `"Linked Open Data" OR LOD`
+- `LOD OR "Linked Open Data"`
 
 - `"natural history collection" OR "biological collection"`
 
