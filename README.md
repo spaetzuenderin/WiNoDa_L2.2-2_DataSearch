@@ -1648,49 +1648,12 @@ PalaeoSaurus provides access to detailed fossil specimen data, including taxonom
 
 
 #### 2.1.5 Literature and publication databases
+
 <article>
+
 @AnitaH(```Which literature and publication databases are useful for my data research?```)
 
 @Winnie_(``` [Platzhalter text]```)
-
-<details>
-<summary>GBD (Gnomon Bibliographische Datenbank) - Greco-Roman/classical antiquity</summary>
-
-**URL:** https://www.gbd.digital/gbd/
-
-**What you can find:** 
-Bibliographic references in Classical Studies, archaeology, ancient history, and related disciplines.
-
-**Why is it useful?**
-Gnomon is a standard reference tool for literature research in Classical Archaeology and related fields. It helps researchers identify relevant publications and track scholarly discussions on a topic.
-
-</details>
-
-<details>
-<summary>Propylaeum Search - German Specialised Information Service (FID): Metasearch for Ancient Studies</summary>
-
-**URL:** https://www.propylaeum.de/
-
-**What you can find:** 
-Publications, digital resources, bibliographic references, and research materials in archaeology and ancient studies.
-
-**Why is it useful?**
-Propylaeum Search provides a central entry point to archaeological literature and information resources. It helps researchers discover both traditional publications and digital resources relevant to their work.
-
-</details>
-
-<details>
-<summary>Zenon - Central catalogue of DAI (German Archaeological Institute)</summary>
-
-**URL:** https://zenon.dainst.org
-
-**What you can find:** 
-Bibliographic references, books, journals, and other literature in archaeology and related disciplines.
-
-**Why is it useful?**
-Zenon is the central catalogue of the German Archaeological Institute. It is particularly valuable for identifying specialist literature and publications that may not be easily found through general library catalogues.
-
-</details>
 
 <details>
 <summary>Biodiversity Heritage Library (BHL)</summary>
@@ -1705,31 +1668,20 @@ For taxonomists, it is important for finding the original description of a speci
 
 </details>
 
+
 <details>
-<summary>Plazi Treatment Bank: Taxonomic Literature and Treatment Data</summary>
+<summary>GBD (Gnomon Bibliographische Datenbank) - Greco-Roman/classical antiquity</summary>
 
-**URL:** https://tb.plazi.org/GgServer/search
+**URL:** https://www.gbd.digital/gbd/
 
-**What you can find:**
-Access taxonomic treatments, species descriptions, identification keys, nomenclatural acts, and other taxonomic information extracted from scientific literature.
+**What you can find:** 
+Bibliographic references in Classical Studies, archaeology, ancient history, and related disciplines.
 
 **Why is it useful?**
-Provides a starting point for literature research and helps locate relevant taxonomic publications and species-level information.
+Gnomon is a standard reference tool for literature research in Classical Archaeology and related fields. It helps researchers identify relevant publications and track scholarly discussions on a topic.
 
 </details>
 
-<details>
-<summary>Zoological Record</summary>
-
-**URL:** https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/zoological-record/ (not open)
-
-**What you can find:**
-The world’s largest index of zoological literature, founded in 1864 by the Zoological Society of London. The database is published electronically via Clarivate.
-
-**Why is it useful:**
-It serves as a global reference database for animal taxonomy, has indexed several thousand journal titles in over a hundred countries, and contains historical records dating back to the 19th century. Those that are no longer subject to copyright are also accessible via the BHL.
-
-</details>
 
 <details>
 <summary>GeoRef (by the American Geosciences Institute)</summary>
@@ -1743,6 +1695,7 @@ Bibliographic data for geosciences, including paleontology, stratigraphy, sedime
 GeoRef supports searches for literature about specific rock formations, stratigraphic layers or, more generally, the environmental conditions in which fossils were found.
 
 </details>
+
 
 <details>
 <summary>Literature on the Conservation of Natural History Collections</summary>
@@ -1762,7 +1715,65 @@ The database provides access to specialised literature on the history, preservat
 
 </details>
 
+
+<details>
+<summary>Plazi Treatment Bank: Taxonomic Literature and Treatment Data</summary>
+
+**URL:** https://tb.plazi.org/GgServer/search
+
+**What you can find:**
+Access taxonomic treatments, species descriptions, identification keys, nomenclatural acts, and other taxonomic information extracted from scientific literature.
+
+**Why is it useful?**
+Provides a starting point for literature research and helps locate relevant taxonomic publications and species-level information.
+
+</details>
+
+
+<details>
+<summary>Propylaeum Search - German Specialised Information Service (FID): Metasearch for Ancient Studies</summary>
+
+**URL:** https://www.propylaeum.de/
+
+**What you can find:** 
+Publications, digital resources, bibliographic references, and research materials in archaeology and ancient studies.
+
+**Why is it useful?**
+Propylaeum Search provides a central entry point to archaeological literature and information resources. It helps researchers discover both traditional publications and digital resources relevant to their work.
+
+</details>
+
+
+<details>
+<summary>Zenon - Central catalogue of DAI (German Archaeological Institute)</summary>
+
+**URL:** https://zenon.dainst.org
+
+**What you can find:** 
+Bibliographic references, books, journals, and other literature in archaeology and related disciplines.
+
+**Why is it useful?**
+Zenon is the central catalogue of the German Archaeological Institute. It is particularly valuable for identifying specialist literature and publications that may not be easily found through general library catalogues.
+
+</details>
+
+
+<details>
+<summary>Zoological Record</summary>
+
+**URL:** https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/zoological-record/ (not open)
+
+**What you can find:**
+The world’s largest index of zoological literature, founded in 1864 by the Zoological Society of London. The database is published electronically via Clarivate.
+
+**Why is it useful:**
+It serves as a global reference database for animal taxonomy, has indexed several thousand journal titles in over a hundred countries, and contains historical records dating back to the 19th century. Those that are no longer subject to copyright are also accessible via the BHL.
+
+</details>
+
 </article>
+
+
 
 
 
