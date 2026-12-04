@@ -2817,7 +2817,7 @@ She therefore **broadens her search** using additional terms:
 
 and
 
-`"species distribution" OR "occurrence"`**.
+`"species distribution" OR "occurrence"`.
 
 If she is interested in a particular species, she also searches using its scientific name alongside its common name.
 
@@ -2834,15 +2834,15 @@ This helps her discover datasets that use different taxonomic naming conventions
 
 To focus on records relevant to her research question, Susan **combines concepts**:
 
-`("Coleoptera" OR "pollinating beetles") AND "occurrence"`
+`("Coleoptera" OR "pollinating beetles") AND "occurrence"`.
 
 She may further refine the search by adding another concept:
 
-`("Coleoptera" OR "pollinating beetles") AND "occurrence" AND "Europe"`
+`("Coleoptera" OR "pollinating beetles") AND "occurrence" AND "Europe"`.
 
 If unwanted results appear, she can exclude them:
 
-`"Coleoptera" NOT "fossil"`
+`"Coleoptera" NOT "fossil"`.
 </section>
 
 {{5}}
@@ -2927,11 +2927,11 @@ These become his initial search terms.
 
 He begins with a simple keyword search:  
 
-**Linked Open Data**
+`Linked Open Data`.
 
 To increase precision, he also searches for an exact phrase:  
 
-**"natural history collection"**
+`"natural history collection"`.
 
 This helps him find projects, documentation, and collection records that describe how museums publish and connect their data.
 
@@ -2950,11 +2950,11 @@ This helps him find projects, documentation, and collection records that describ
 
 While reviewing results, Kai notices that institutions use different terminology to describe their collections and data. He therefore broadens his search using additional terms:
 
-- "Linked Open Data" OR LOD
+- `"Linked Open Data" OR LOD`
 
-- "natural history collection" OR "biological collection"
+- `"natural history collection" OR "biological collection"`
 
-- specimen OR occurrence
+- `specimen OR occurrence`
 
 As he explores further, he discovers additional terms such as **Darwin Core**, **GBIF**, **DiSSCo**, and **Wikidata**. He incorporates these into later searches to find examples of museums using common metadata standards, persistent identifiers, and Linked Open Data.
 
@@ -2972,19 +2972,19 @@ As he explores further, he discovers additional terms such as **Darwin Core**, *
 
 To focus on resources relevant to his project, Kai combines concepts:
 
-("natural history collection" OR "biological collection") AND "Linked Open Data"
+`("natural history collection" OR "biological collection") AND "Linked Open Data"`.
 
 He may further refine the search by adding another concept:
 
-("natural history collection" OR "biological collection") AND "Linked Open Data" AND insects
+`("natural history collection" OR "biological collection") AND "Linked Open Data" AND insects`.
 
 As he discovers relevant infrastructures and standards, he also incorporates them into his searches:
 
-("natural history collection" OR "biological collection") AND (GBIF OR DiSSCo OR Wikidata)
+`("natural history collection" OR "biological collection") AND (GBIF OR DiSSCo OR Wikidata)`.
 
 If unwanted results appear, he can exclude them:
 
-"Linked Open Data" NOT archaeology
+`"Linked Open Data" NOT archaeology`.
 
 </section>
 
@@ -3001,13 +3001,13 @@ If unwanted results appear, he can exclude them:
 
 The search still returns many results. Kai therefore applies metadata filters such as:
 
-- Resource type: Dataset or Documentation
+- **Resource type**: Dataset or Documentation
 
-- Collection type: Natural history
+- **Collection type**: Natural history
 
-- Access: Openly available
+- **Access**: Openly available
 
-- Licence: Reuse permitted
+- **Licence**: Reuse permitted
 
 Instead of adding more search terms, he uses the available metadata to identify relevant examples and documentation.
 
@@ -3025,8 +3025,6 @@ Instead of adding more search terms, he uses the available metadata to identify 
 ## Step 6: Refine and repeat
 
 As Kai explores collections and documentation, he discovers additional standards, repositories, and tools, including **Darwin Core**, **GBIF**, **DiSSCo**, **Wikidata**, and **OpenRefine**. He uses these new terms to refine his searches, compare how different museums publish their collections, and learn approaches for improving interoperability and reuse.
-
-  
 
 By combining keywords, phrases, controlled vocabularies, Boolean operators, metadata searches, and filters, Kai gradually identifies examples, standards, and resources that help make his collection easier to discover, connect, and reuse.
 
