@@ -3014,7 +3014,7 @@ Kai is studying the **morphological variation of red foxes** in Germany.<br>
 He is looking for individual collection objects, especially **fox skulls**, in natural history collections.
 </p>
 <p>
-He wants to find specimens of the species *Vulpes vulpes* and collect information about their object type, preparation, material, collection locality, collection date, sex, age, institution, and catalogue number.
+He wants to find specimens of the species ***Vulpes vulpes*** and collect information about their object type, preparation, material, collection locality, collection date, sex, age, institution, and catalogue number.
 </p>
 <p>
 Because collection records may use different terms and may vary in their level of detail, he gradually refines his search, first in his museum’s collection management system, then also and in the search portals of other European natural history museums.</p>
@@ -3029,20 +3029,22 @@ Because collection records may use different terms and may vary in their level o
 
 ## Step 1: Identify key concepts
 
-Kai recognises that a search for *Vulpes vulpes* alone may return many different objects, such as skins, skeletons, tissue samples, teeth, or fluid-preserved specimens. 
+Kai recognises that a search for ***Vulpes vulpes*** alone may return many different objects, such as skins, skeletons, tissue samples, teeth, or fluid-preserved specimens. 
 
-He therefore needs to combine the taxon with information about the object.
+He therefore needs to combine the search for the taxon with information about the object.
 
-So he first separates two aspects of the research question:
 
-1.Taxonomic concept
+Therefore, he separates **two aspects of the research question**:
+
+**1.Taxonomic concept**
 -	red fox
 -	Vulpes vulpes
 -	fox
 -	Vulpes
 -	Canidae
 
-2.Object concept
+
+**2.Object concept**
 -	skull
 -	cranium
 -	mandible
@@ -3082,44 +3084,45 @@ The system returns all records associated with the species. These may include di
 
 ## Step 3: Expand the search using synonyms and controlled vocabularies
 
-If the results are incomplete, he also searches for related taxonomic terms:
+He then includes related taxonomic terms:
 
-- Vulpes
--	Vulpes vulpes
-- Canidae
-- red fox
-- fox
--	Fuchs
--	Rotfuchs
+- `Vulpes`
+- `Canidae`
+- `"red fox"`
+- `fox`
+-	`Fuchs`
+-	`Rotfuchs`
 
 He uses the accepted scientific name where possible, but also considers synonyms, older classifications, and common names that may occur in historical collection records.
 
 The remaining records may still include skins, teeth, complete skeletons, tissue samples, and other preparations. 
 Kai therefore includes the object concept and  searches the **object and preparation metadata** for terms such as:
 
--	skull
--	cranium
--	cranial specimen
--	mandible
--	maxilla
--	jaw
--	osteological specimen
--	bone
--	Schädel
--	Unterkiefer
--	Oberkiefer
+-	`skull`
+-	`cranium`
+-	`"cranial specimen"`
+-	`mandible`
+-	`maxilla`
+-	`jaw`
+-	`"osteological specimen"`
+-	`bone`
+-	`Schädel`
+-	`Unterkiefer`
+-	`Oberkiefer`
 
 Where the system provides **controlled vocabulary terms**, he selects the appropriate object type instead of relying only on free-text searches.
+
 For example, he may distinguish between:
--	skull
--	lower jaw
--	complete skeleton
--	partial skeleton
--	bone
--	tooth
--	tissue sample
--	skin
--	mounted specimen
+-	`skull`
+-	`"lower jaw"`
+-	`"complete skeleton"`
+-	`"partial skeleton"`
+-	`bone`
+-	`tooth`
+-	`"tissue sample"`
+-	`skin`
+-	`"mounted specimen"`
+
 He may also include related objects in a broader search and separate them later into categories.
 
 
@@ -3155,11 +3158,8 @@ or:
 `"Vulpes vulpes" AND osteological specimen NOT tissue`
 
 The exact syntax depends on the collection management system or portal. 
+
 If Boolean searching is not available, he performs separate searches for each synonym and compares the results.
-
-
-
-
 
 </section>
 
@@ -3168,8 +3168,6 @@ If Boolean searching is not available, he performs separate searches for each sy
 <section>
 
 ![filter icon (a funnel)](images/icon_filter_winnie.jpg)<!-- width="10%"-->
-
-
 
 ## Step 5: Use metadata searches and filters
 
@@ -3209,7 +3207,9 @@ Kai therefore **limits the results to records representing physical collection m
 -	osteological specimen
 -	collection object
 
+
 He excludes records that refer only to:
+
 -	literature references
 -	ecological surveys
 -	images without a corresponding specimen
@@ -3220,6 +3220,7 @@ This ensures that the results represent identifiable objects held in a collectio
 Because he is interested in specimens collected in Germany, he applies a **geographic filter** to the place of collection, rather than only filtering by the location of the institution.
 
 Depending on the system, he may use:
+
 -	country: Germany
 -	region or federal state
 -	municipality
@@ -3227,7 +3228,9 @@ Depending on the system, he may use:
 -	geographic coordinates
 -	geographic bounding box
 
+
 He checks whether “Germany” refers to the collection locality, the current holding institution, or another geographic field. 
+
 These are different concepts and should not be confused.
 
 
@@ -3260,7 +3263,8 @@ He examines fields such as:
 -	links to related specimens
 
 He pays particular attention to the **distinction between an individual object and a general taxon record**. 
-A record for *Vulpes vulpes* does not necessarily represent a skull unless the object or preparation information confirms this.
+
+A record for ***Vulpes vulpes*** does not necessarily represent a skull unless the object or preparation information confirms this.
 
 
 </section>
@@ -3269,7 +3273,9 @@ A record for *Vulpes vulpes* does not necessarily represent a skull unless the o
 <section>
 ## Step 8: Check for duplicates and related records
 
-The same object may appear in more than one view or may be linked to associated records. For example, a skull may have:
+The same object may appear in more than one view or may be linked to associated records. 
+
+For example, a skull may have:
 
 -	a main specimen record
 -	an image record
@@ -3278,7 +3284,9 @@ The same object may appear in more than one view or may be linked to associated 
 -	a previous catalogue record
 -	a loan or digitisation record
 
-Kai uses the catalogue number and persistent identifier to determine whether several records refer to the same physical object.
+
+Kai uses the **catalogue number and persistent identifier** to determine whether several records refer to the same physical object.
+
 
 He also checks whether a skull and an associated mandible are catalogued as:
 
@@ -3302,7 +3310,8 @@ Some records describe the object as cranium, others as skull, head skeleton, ost
 
 He adds these terms to his search strategy and repeats the search. 
 
-Finally, he creates a verified set of records containing:
+**Finally, he creates a verified set of records** containing:
+
 -	confirmed fox skulls
 -	other cranial specimens
 -	related osteological material
@@ -3316,7 +3325,7 @@ Finally, he creates a verified set of records containing:
 
 ## Result
 
-By combining taxonomic names, object terminology, controlled vocabularies, Boolean operators, geographic information, collection metadata, and individual record inspection, Kai narrows a broad search for *Vulpes vulpes* to a reliable set of specific skull specimens.
+By combining taxonomic names, object terminology, controlled vocabularies, Boolean operators, geographic information, collection metadata, and individual record inspection, Kai **narrows a broad search for *Vulpes vulpes* to a reliable set of specific skull specimens**.
 
 The collection management system functions as the main source for the object-level information. 
 
