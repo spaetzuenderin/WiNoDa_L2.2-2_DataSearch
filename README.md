@@ -1576,6 +1576,7 @@ Herbarium portals provide access to detailed specimen-level information, often i
 
 <details>
 <summary>Geological, mineralogical and palaeontological collections</summary>
+
 <details>
 <summary>GeoCASe - Geoscience Collections Access Service</summary>
 
