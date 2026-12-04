@@ -1319,6 +1319,7 @@ tDAR provides access to a broad range of archaeological research outputs. It is 
 
 @Winnie_(```The following archaeological aggregator portals and cross-disciplinary research infrastructures provide access to archaeological, cultural heritage, biodiversity and scientific collection data.```)
 
+
 <details>
 <summary>AGNES - Dutch archaeological resources</summary>
 
@@ -1332,6 +1333,7 @@ AGNES allows users to search across several archaeological resources through a s
 
 </details>
 
+
 <details>
 <summary>ARIADNE Portal - European archaeological resources</summary>
 
@@ -1344,6 +1346,7 @@ AGNES allows users to search across several archaeological resources through a s
 ARIADNE is one of the most important discovery services for archaeology. It enables cross-institutional and international searches and provides access to resources that are distributed across many repositories.
 
 </details>
+
 
 <details>
 <summary>Digger - German search engine for archaeological content</summary>
@@ -1360,44 +1363,6 @@ Digger serves as a convenient entry point to a variety of archaeological informa
 
 </details>
 
-<details>
-<summary>Europeana - European cultural heritage resources</summary>
-
-**URL:** https://www.europeana.eu
-
-**What you can find:** Digitised cultural heritage objects, images, texts, audio-visual materials, and metadata from thousands of European institutions.
-
-**Why is it useful?**
-
-Europeana provides a single access point to a vast range of cultural heritage resources. It is particularly useful when archaeological research overlaps with museum collections, archives, libraries, or broader heritage contexts.
-
-</details>
-
-<details>
-<summary>NAHAN (North African Heritage Archives Network) - French portal for cultural-heritage ressources</summary>
-
-**URL:** https://nahan.huma-num.fr/
-
-**What you can find:** Archaeological and heritage-related resources from multiple infrastructures.
-
-**Why is it useful?**
-
-NAHAN connects resources from different providers and infrastructures. It helps users discover data beyond individual repositories and national boundaries.
-
-</details>
-
-<details>
-<summary>GBIF (Global Biodiversity Information Facility)</summary>
-
-**URL:** https://www.gbif.org/
-
-**What you can find:** Global occurrence data and taxa of organisms from various sources (museums, university collections, citizen science projects).
-
-**Why is it useful?**
-
-GBIF is the world’s largest infrastructure for biodiversity data, allowing users to search millions of datasets through a single interface.
-
-</details>
 
 <details>
 <summary>DiSSCo (Distributed System of Scientific Collections)</summary>
@@ -1412,18 +1377,34 @@ The DiSSCo infrastructure brings together data from European natural history col
 
 </details>
 
+
 <details>
-<summary>PBDB (Paleobiology Database)</summary>
+<summary>Europeana - European cultural heritage resources</summary>
 
-**URL:** https://paleobiodb.org/
+**URL:** https://www.europeana.eu
 
-**What you can find:** Fossil occurrence data, including taxonomic attributions, stratigraphic ages, and paleogeographic coordinates.
+**What you can find:** Digitised cultural heritage objects, images, texts, audio-visual materials, and metadata from thousands of European institutions.
 
 **Why is it useful?**
 
-The Paleobiology Database (PBDB) is the global standard for paleontological research, offering specialised fields for geological time and reconstructed ancient coordinates that general biodiversity portals do not provide.
+Europeana provides a single access point to a vast range of cultural heritage resources. It is particularly useful when archaeological research overlaps with museum collections, archives, libraries, or broader heritage contexts.
 
 </details>
+
+
+<details>
+<summary>GBIF (Global Biodiversity Information Facility)</summary>
+
+**URL:** https://www.gbif.org/
+
+**What you can find:** Global occurrence data and taxa of organisms from various sources (museums, university collections, citizen science projects).
+
+**Why is it useful?**
+
+GBIF is the world’s largest infrastructure for biodiversity data, allowing users to search millions of datasets through a single interface.
+
+</details>
+
 
 <details>
 <summary>GFBio Data Search (German Federation for Biological Data)</summary>
@@ -1438,6 +1419,7 @@ GFBio Data Search acts as a central search portal for the German biodiversity co
 
 </details>
 
+
 <details>
 <summary>LAND (Lebendiger Atlas der Natur Deutschlands)</summary>
 
@@ -1450,6 +1432,35 @@ GFBio Data Search acts as a central search portal for the German biodiversity co
 The data is compiled from open sources such as monitoring programmes, citizen science projects, museums, etc. The datasets are continuously improved in collaboration with the community.
 
 </details>
+
+
+<details>
+<summary>NAHAN (North African Heritage Archives Network) - French portal for cultural-heritage ressources</summary>
+
+**URL:** https://nahan.huma-num.fr/
+
+**What you can find:** Archaeological and heritage-related resources from multiple infrastructures.
+
+**Why is it useful?**
+
+NAHAN connects resources from different providers and infrastructures. It helps users discover data beyond individual repositories and national boundaries.
+
+</details>
+
+
+<details>
+<summary>PBDB (Paleobiology Database)</summary>
+
+**URL:** https://paleobiodb.org/
+
+**What you can find:** Fossil occurrence data, including taxonomic attributions, stratigraphic ages, and paleogeographic coordinates.
+
+**Why is it useful?**
+
+The Paleobiology Database (PBDB) is the global standard for paleontological research, offering specialised fields for geological time and reconstructed ancient coordinates that general biodiversity portals do not provide.
+
+</details>
+
 </article>
 
 
