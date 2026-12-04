@@ -111,8 +111,9 @@ script:   https://cdn.jsdelivr.net/chartist.js/latest/chartist.min.js
 ![AI-generated image of our protagonists as brick toy minifigures in a museum workspace. Shelves with archive boxes, several laptops and a poster with boolean search operators on the wall](images/L2.2-2_Title-image_framed.png)
 
 Welcome and thank you for taking this course on **Searching for object-related research data**.
+<!--- [Platzhalter Citation] --->
 
-This course is **part of our series "Research, reuse, and publication of object-related data according to the FAIR principles**.
+This course is **part of our series "Research, reuse, and publication of object-related data according to the FAIR principles"**.
 
 You will learn how to
 
@@ -134,12 +135,15 @@ We also aimed to make the course engaging by including interactive material and 
 >The course series **"Research, reuse, and publication of object-related data according to the FAIR principles"** consists of four parts. You can work through them in any order, but we advise you to begin with "Reusability and its relevance" followed by "Reusing object related research data". The other parts are:
 >
 >**Reusability and its relevance**
+<!--- [Platzhalter Citation] --->
 >Learn how to explain the concept of research data reuse, distinguish it from reproduction and replication, and understand why documentation is essential for data reuse.
 >
 >**Reusing object-related research data**
+<!--- [Platzhalter Citation] --->
 >Learn about practical requirements for reusing object-related data, such as legal permissions, ethical considerations, persistent identifiers and other Open Science practices.
 >
 >**Publishing object-related research data**
+<!--- [Platzhalter Citation] --->
 >Learn about data publication workflows for various domain-specific repositories, submission guidelines and curation support, as well as various tools to assist with publication.
 
 ## Navigating the course
@@ -153,6 +157,7 @@ We also aimed to make the course engaging by including interactive material and 
 ##### Hinweisliste
 
 - **Platzhalter:** „Estimated time: xx hour“ (als [PLATZHALTER: Estimated time: xx hour] markiert). 
+- unter NOTE Platzhalter für Data Publication
 
 
 ## Learning Objectives
@@ -183,16 +188,16 @@ New learning objectives have been assigned new IDs following a naming scheme bas
 
 For example, if an existing learning objective's wording was adapted:
 
-- 04_004_0861 | Learners are able to name different types of repositories.
+- 04\_004\_0861 | Learners are able to name different types of repositories.
 
 became
 
-- **WiNoDa**_04_004_0861**a** | Learners are able to name different types of repositories **and aggregators for archaeological data.**
-- **WiNoDa**_04_004_0861**b** | Learners are able to name different types of repositories **and aggregators for biodiversity data.**
+- **WiNoDa**\_04\_004\_0861**a** | Learners are able to name different types of repositories **and aggregators for archaeological data.**
+- **WiNoDa**\_04\_004\_0861**b** | Learners are able to name different types of repositories **and aggregators for biodiversity data.**
 
 For completely new learning objectives within an existing topic, the sequential number was counted up, e.g.
 
-- **WiNoDa**_03_003_0677 | **Learners are able to explain the metadata schema ABCD.**
+- **WiNoDa**\_03\_003\_0677 | **Learners are able to explain the metadata schema ABCD.**
 
 Thus, the generic LOM-RDM remains a stable reference framework for the creation of disciplinary adaptations.
 
