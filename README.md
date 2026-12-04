@@ -274,7 +274,7 @@ Let's introduce our protagonists. Their questions and answers will guide you thr
 
 ![A brick toy minifigure of the WiNoDa persona Anita with reddish hair in a ponytail and an orange jacket. Anita is introduced as a 2nd year PhD student in archaeobotany with deep theoretical knowledge, but limited practical experience.](images/Anita_protagonist.PNG) **Anita** is a graduate student in archaeobotany. She would like to re-use published data - e.g. from museum collections - for her thesis work. Alas, she does not quite know how to go about it.
 
-![A brick toy minifigure of the WiNoDa persona Susan with wavy white hair and a green cardigan. Susan is introduced as a Senior Scientist. She is renowned for her expertise in Biology, especially Dragonflies, but has gaps in digital methods and technologies](images/Susan_protagonist.PNG) **Susan** is a distinguished entomologist and Senior Scientist. Aside from data that she collects herself, she also re-uses collection data and other published datasets for her research. She shares valuable advice on data research with Anita.
+![A brick toy minifigure of the WiNoDa persona Susan with wavy white hair and a green cardigan. Susan is introduced as a Senior Scientist. She is renowned for her expertise in Biology, especially Dragonflies, but has gaps in digital methods and technologies](images/Susan_protagonist.PNG) **Susan** is a distinguished entomologist and Senior Scientist. Aside from data that she collects herself, she also re-uses collection data and other published datasets for her research. 
 
 ![A brick toy minifigure of the WiNoDa Helpdesk persona Winnie with curly black hair and a pink sweater. Winnie is introduced as a Data Steward with a background in marine biology and expertise in Research Data Management](images/Winnie_protagonist.PNG) **Winnie** works at the helpdesk of a data competency centre. There is little she doesn't know about finding reusable research data and she is always happy to help with any questions.
 
@@ -383,7 +383,7 @@ width="100%"-->
 <div class="persona--winnie">
 
 Let's repeat what we have learned.<br>
-Klick the arrows on the green button to proceed.
+Click the arrows on the green button to proceed.
 
 </div>
 </div>
