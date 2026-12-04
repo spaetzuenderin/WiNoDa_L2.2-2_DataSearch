@@ -1534,7 +1534,7 @@ Provides a cross-disciplinary European entry point to digitised natural history 
 <details>
 <summary>Museum Portals</summary>
 
-### URL:
+### URLs:
 
 - **Smithsonian Museum:** https://collections.nmnh.si.edu/search/
 - **Natural History Museum London:** https://data.nhm.ac.uk/
@@ -1556,7 +1556,7 @@ Museum portals provide access to detailed, institution-specific collection infor
 
 Herbarium data is often available through multiple platforms, as the same specimen may be accessible via an institutional portal, a national aggregator or an international database. However, it is worth searching across several platforms to discover the full range of available collection data.
 
-### URL:
+### URLs:
 
 - **JACQ:** https://jacq.org/database — Multi-institutional aggregator
 - **JSTOR Global Plants:** https://plants.jstor.org/ — International aggregator
@@ -1574,10 +1574,68 @@ Herbarium portals provide access to detailed specimen-level information, often i
 
 </details>
 
-<details>
-<summary>Geological, mineralogical and palaeontological collections</summary>
+## Geological, mineralogical and palaeontological collections
 
-[TEXT UNVOLLSTÄNDIG IN QUELLE: Der Accordion-Eintrag enthält keine weiteren Inhalte.]
+<details>
+<summary>GeoCASe - Geoscience Collections Access Service</summary>
+
+**URL**: [https://cetaf.org/explore/geocase](https://cetaf.org/explore/geocase)
+
+**What can you find?**
+
+Digitised specimen records of minerals, rocks, meteorites and fossils from museums and research institutions, mainly in Europe. Records may include specimen descriptions, taxonomic information, collection details, images and geographical data.
+
+**Why is it useful?**
+
+GeoCASe brings together geoscientific collection data from multiple institutions in one searchable platform. It is designed as the geoscience equivalent of GBIF and allows users to discover and compare specimens across different collections. 
+
+</details>
+
+<details>
+<summary>GewiS – Geowissenschaftliche Sammlungen Online</summary>
+
+**URL**: [https://gewis.bgr.de/](https://gewis.bgr.de/)
+
+**What can you find?**
+
+Records of geological specimens from the collections of the German Federal Institute for Geosciences and Natural Resources (BGR), including rocks, minerals and fossils. The database also covers drill core samples, stratigraphic specimens and scientific reference material.
+
+**Why is it useful?**
+
+GewiS provides a central search interface for extensive German geoscientific collections, with around 2.5 million samples represented in its collection holdings. It is particularly useful for researching geological samples, their localities and their scientific context. 
+
+</details>
+
+<details>
+<summary>BRITROCKS – British Geological Survey</summary>
+
+**URL**: [https://www.bgs.ac.uk/technologies/databases/bgs-rock-collections/](https://www.bgs.ac.uk/technologies/databases/bgs-rock-collections/)
+
+**What can you find?**
+
+Records of rock and mineral specimens from the British Geological Survey's collections, including petrological samples, thin sections, mineral specimens and geological samples from the UK and overseas. Some records are linked to microscopic images of thin sections.
+
+**Why is it useful?**
+
+BRITROCKS provides detailed information on specimen names, geological localities, collectors and collection numbers. It is particularly valuable for researching rock types, mineralogy and petrology, and for locating historical and scientific reference specimens. 
+
+</details>
+
+<details>
+<summary>PalaeoSaurus – British Geological Survey</summary>
+
+**URL:** [https://webapps.bgs.ac.uk/palaeosaurus](https://webapps.bgs.ac.uk/palaeosaurus)
+
+**What can you find?**
+
+Palaeontological specimen records, including fossils and microfossils from the British Geological Survey collections. Search fields include taxonomic group, genus, species, geological age, locality, collector, publication and specimen type. Some records include digital images.
+
+**Why is it useful?**
+
+PalaeoSaurus provides access to detailed fossil specimen data, including taxonomic identifications, stratigraphic information and collection history. It is particularly useful for researching fossil diversity, geological time periods, type specimens and the geographical distribution of fossil finds.
+
+</details>
+
 
 </details>
 
