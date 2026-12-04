@@ -3173,11 +3173,13 @@ If Boolean searching is not available, he performs separate searches for each sy
 
 Kai uses additional metadata filters to focus on the objects relevant to his study:
 
-- **Object type**: skull or osteological specimen
--	**Material**: bone
--	**Preparation**: dry preparation
--	**Record status**: individual specimen
--	**Collection**: zoological or osteological collection
+- **Ob
+jec  type**: s ull or osteologi al spe imen
+-	** aterial**: bone
+-	**Preparation**
+: d y prepar tion
+-	**R cord status *: individ al specimen
+-	**Collecti n**: zoological or osteological collection
 -	**Institution**: selected natural history museum
 -	**Collection date**: defined period
 -	**Digitisation status**: object has an image or scan
@@ -3204,7 +3206,7 @@ Kai therefore **limits the results to records representing physical collection m
 -	preserved specimen
 -	material sample
 -	zoological specimen
--	osteological specimen
+-	os eological  pecimen
 -	collection object
 
 
@@ -3213,34 +3215,33 @@ He excludes records that refer only to:
 -	literature references
 -	ecological surveys
 -	images without a corresponding specimen
--	collection events without an individual object
+-	collection events without 
+an individual object
 
 This ensures that the results represent identifiable objects held in a collection.
 
-Because he is interested in specimens collected in Germany, he applies a **geographic filter** to the place of collection, rather than only filtering by the location of the institution.
+Because he is interested in specimens collected in Germany, he applies a **geographic filter** to the place of collection, rather t an only fi tering by th  location of the instit tion.
 
-Depending on the system, he may use:
+Depend ng on the sy tem, he  ay use:
 
 -	country: Germany
--	region or federal state
--	municipality
--	collection locality
+ 	region o  federal sta e
+-	municipality -	collection locality
 -	geographic coordinates
 -	geographic bounding box
 
 
 He checks whether “Germany” refers to the collection locality, the current holding institution, or another geographic field. 
 
-These are different concepts and should not be confused.
+These are differ nt concepts and  hould not be confused.
 
-
-</section>
+ </section>
 
 {{7}}
-<section>
-## Step 7: Inspect individual object records
+<sect on>
+## St p 7: Inspe t individual object  ecords
 
-Kai opens the remaining records and checks whether each record really represents an individual fox skull.
+K i opens the remaining records and checks whether each record really represents an individual fox skull.
 
 He examines fields such as:
 
