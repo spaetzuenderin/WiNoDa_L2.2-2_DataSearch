@@ -1698,7 +1698,7 @@ Zenon is the central catalogue of the German Archaeological Institute. It is par
 **URL:** https://www.biodiversitylibrary.org
 
 **What you can find:** 
-Literature on biodiversity, ranging from monographs and expedition reports to species descriptions and historical field notes.
+Historic literature on biodiversity, ranging from monographs and expedition reports to species descriptions and historical field notes. Historic scientific drawings and paintings.
 
 **Why is it useful?**
 For taxonomists, it is important for finding the original description of a species and verifying names, etc.
@@ -1744,43 +1744,26 @@ GeoRef supports searches for literature about specific rock formations, stratigr
 
 </details>
 
-<!---
-style
-.lia-figure {
-  float: none !important;
-  max-width: 100% !important;
-  width: 100% !important;
-  margin: 0 !important;
-}
---->
-<div style="display: flex; align-items: flex-start; gap: 1em;">
+<details>
+<summary>Literature on the Conservation of Natural History Collections</summary>
 
-<div style="flex: 0 0 30%; min-width: 0;">
+**URL**: [https://www.marinespecies.org/kinorhyncha/conservation_literature.php?p=sources](https://www.marinespecies.org/kinorhyncha/conservation_literature.php?p=sources()
 
-![Winnie sitting behind a blue desk with a lime-green telephone, holding the receiver. Above her is a large "i" in a circle](images/Info-Winnie.PNG)<!--
-width="100%"-->
+**What can you find?**
 
-</div>
+A specialised bibliography of scientific publications on the preservation and conservation of natural history collections. Topics include microscope slide mounting media and coverslip seals, ageing and deterioration of preservation materials, wet collections, digitisation, glass deterioration and the history and chemical composition of natural polymers used in specimen preservation. The references also include historical literature dating back to the 16th century.
 
-<div style="flex: 1; min-width: 0;">
+**Why is it useful?**
 
->[!TIP] **Literature on the Conservation of Natural History Collections**
->
->In 2025, **Birger Neuhaus**, the retiring taxonomist for Kinorhyncha at the Berlin Museum of Natural History, contacted **WoRMS**. 
->
->During her time as a researcher, she had compiled a collection of literature on the preservation of specimens, covering topics ranging from conservation to digitisation. Some of the references dated back as far as the 16th century.
->
->WoRMS subsequently created an access point via the World Kinorhyncha Database:
->>[https://www.marinespecies.org/kinorhyncha/conservation_literature.php?p=sources](https://www.marinespecies.org/kinorhyncha/conservation_literature.php?p=sources)
+The database provides access to specialised literature on the history, preservation and long-term conservation of natural history specimens. It is particularly useful for understanding historical preservation techniques and materials, identifying potential conservation issues and finding scientific references for collection care and digitisation projects. 
 
-</div>
-</div>
+>[!NOTE]
+>Although hosted within the Kinorhyncha section of WoRMS (World Register of Marine Species), this resource is not limited to marine organisms or Kinorhyncha. It covers the conservation of natural history collections more broadly.
+
+</details>
 
 </article>
 
-##### klären
-- wer oder was ist WoRMS - sehr abrupt eingeführt
-- „During her time“: mögliche Unstimmigkeit zwischen dem genannten Namen Birger Neuhaus und dem verwendeten Pronomen „her“.
 
 
 #### 2.1.6 Cross-disciplinary research infrastructures
