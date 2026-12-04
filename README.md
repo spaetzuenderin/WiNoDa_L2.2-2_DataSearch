@@ -2795,9 +2795,9 @@ These become her initial search terms.
 
 ## Step 2: Search using keywords and phrases
 
-She begins with a simple keyword search`"pollinating beetles"`**.
+She begins with a simple keyword search`"pollinating beetles"`.
 
-To increase precision, she also searches for an exact phrase`"species distribution"`**.
+To increase precision, she also searches for an exact phrase`"species distribution"`.
 
 This helps her find records that specifically focus on species occurrence and distribution.
 </section>
@@ -2813,7 +2813,7 @@ While reviewing results, Susan notices that most datasets use scientific names o
 
 She therefore **broadens her search** using additional terms:
 
-`"pollinating beetles" OR "Coleoptera"`**
+`"pollinating beetles" OR "Coleoptera"`
 
 and
 
@@ -2834,15 +2834,15 @@ This helps her discover datasets that use different taxonomic naming conventions
 
 To focus on records relevant to her research question, Susan **combines concepts**:
 
-`("Coleoptera" OR "pollinating beetles") AND "occurrence"`e**
+`("Coleoptera" OR "pollinating beetles") AND "occurrence"`
 
 She may further refine the search by adding another concept:
 
-`("Coleoptera" OR "pollinating beetles") AND "occurrence" AND "Europe"`e**
+`("Coleoptera" OR "pollinating beetles") AND "occurrence" AND "Europe"`
 
 If unwanted results appear, she can exclude them:
 
-`"Coleoptera" NOT "fossil"`l**
+`"Coleoptera" NOT "fossil"`
 </section>
 
 {{5}}
