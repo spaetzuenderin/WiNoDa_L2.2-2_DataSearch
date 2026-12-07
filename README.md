@@ -3669,34 +3669,34 @@ publications <-> datasets <-> objects <-> images <-> excavations <-> researchers
 ## For example,
 you could start with:
 
-{{1}}
+    {{1}}
 <section>
 a **publication DOI**
 which links to:
 </section>
 
-{{2}}
+    {{2}}
 <section>
 a **dataset DOI**
 
 which may link to:
 </section>
 
-{{3}}
+    {{3}}
 <section>
 an **excavation archive** or a **repository record** or a **collection record** or a **project record**...
 
 which links to:
 </section>
 
-{{4}}
+    {{4}}
 <section>
 **object records** in Arachne
 
 which link to:
 </section>
 
-{{5}}
+    {{5}}
 <section>
 **related publications**
 </section>
