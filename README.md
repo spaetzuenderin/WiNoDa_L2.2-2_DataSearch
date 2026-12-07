@@ -2490,7 +2490,7 @@ A good **search strategy** helps you:
 {{0}}
 <section>
 @AnitaH(```What is a keyword search?```)
-<
+
 @Susan_(```<p>
 You are probably already familiar with this strategy from literature searching.
 </p>
@@ -2499,6 +2499,7 @@ Keyword searching is one of the most common and effective ways to begin explorin
 </p>
 <p>
 Keyword searches are useful when:
+</p>
 
 - exploring an unfamiliar topic,
 - conducting a broad search,
