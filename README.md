@@ -3980,8 +3980,7 @@ data-text-failed="Not quite... A DOI, ISBN and URL identify a specific output, b
 {{3-4}}
 <section>
 
-<!-- question 3: WiNoDa_03_004_0683a_Multiple-Choice_3 -->
-<!-- license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0007-5852-771X) as part of WiNoDa Knowledge Lab | yearFrom: 2026 | contentType: Multiple Choice -->
+<!--- question 3: WiNoDa_03_004_0683a_Multiple-Choice_3 | license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0007-5852-771X) as part of WiNoDa Knowledge Lab | yearFrom: 2026 | contentType: Multiple Choice --->
 
 **You have found a dataset DOI.**
 
