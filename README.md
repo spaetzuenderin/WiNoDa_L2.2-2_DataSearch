@@ -1308,15 +1308,17 @@ Open Context emphasises FAIR and linked open data principles. It is particularly
 <details>
 <summary>Pangea - Data Publisher for Earth & Environmental Science</summary>
 
-**URL:**[https://www.pangaea.de/](https://www.pangaea.de/)
+**URL:** [https://www.pangaea.de/](https://www.pangaea.de/)
 
 **What you can find:**
 
-Georeferenced datasets from Earth, environmental, biodiversity, and life sciences, including observational and experimental data.
+You can find georeferenced datasets from Earth, environmental, biodiversity, and life sciences, including observational and experimental data with comprehensive metadata descripitions. 
 
 **Why is it useful?**
 
-PANGAEA provides open access to curated research data, with datasets that can be cited using persistent DOIs. It is particularly useful for finding spatially and temporally referenced data from fields such as marine, polar, and environmental research.
+PANGAEA provides open access to curated research data, with datasets that can be cited using persistent DOIs. It is particularly useful for finding spatially and temporally referenced data from fields such as marine, polar, and environmental research. 
+
+PANGEA ensures the long-term preservation, quality control, and citability of scientific data according to the FAIR principles.
 
 
 </details>
