@@ -2500,11 +2500,11 @@ Keyword searching is one of the most common and effective ways to begin explorin
 <p>
 Keyword searches are useful when:
 </p>
-
-- exploring an unfamiliar topic,
-- conducting a broad search,
-- identifying potentially relevant datasets.
-
+<ul>
+<li> exploring an unfamiliar topic, </li>
+<li> conducting a broad search, </li>
+<li> identifying potentially relevant datasets. </li>
+</ul>
 ```)
 
 </section>
@@ -2513,11 +2513,18 @@ Keyword searches are useful when:
 <section>
 @AnitaH(```What is a phrase search?```)
 
-@Susan_(```Phrase searching is similar to keyword searching, but looks for an **exact sequence of words** rather than individual search terms.
-
+@Susan_(```
+<p>
+Phrase searching is similar to keyword searching, but looks for an **exact sequence of words** rather than individual search terms.
+</p>
+<p>
 This is usually achieved by enclosing the phrase in double quotation marks (e.g. "exact search phrase"), although the syntax may vary.
+</p>
+<p>
+Phrase searches often improve precision and reduce irrelevant results.
+</p>
+```)
 
-Phrase searches often improve precision and reduce irrelevant results.```)
 
 </section>
 
@@ -2525,30 +2532,44 @@ Phrase searches often improve precision and reduce irrelevant results.```)
 <section>
 @AnitaH(```How can I use synonyms and controlled vocabularies in my searches?```)
 
-@Susan_(```Keyword searches work best when researchers consider **alternative terms and naming conventions** that may have been used to describe the **same concept**.
-
+@Susan_(```
+<p>
+Keyword searches work best when researchers consider **alternative terms and naming conventions** that may have been used to describe the **same concept**.
+</p>
+<p>
 Without consistent terminology, relevant datasets can be difficult to find. That's why we recommend using synonymous expressions for search keywords, phrases, and concepts.
-
+</p>
+<p>
 For example, a dataset may refer to:
-
-- barley (keyword)
-- cultivated barley (phrase)
-- common barley (alternative term)
-- *Hordeum vulgare* (scientific name from a controlled vocabulary)
-
+</p>
+<ul>
+<li> barley (keyword) </li>
+<li> cultivated barley (phrase) </li>
+<li> common barley (alternative term) </li>
+<li> *Hordeum vulgare* (scientific name from a controlled vocabulary) </li>
+</ul>
+<p>
 **All four expressions could be used synonymously.**
-
-But "*Hordeum vulgare*" is also a taxonomic term from a **controlled vocabulary**. A controlled vocabulary is a predefined list of standardised terms used to describe similar concepts consistently across datasets. Thereby, controlled vocabularies can also help researchers identify alternative terminology and improve search consistency.
-
+</p>
+<p>
+But "*Hordeum vulgare*" is also a taxonomic term from a **controlled vocabulary**. 
+<br>
+A controlled vocabulary is a predefined list of standardised terms used to describe similar concepts consistently across datasets. Thereby, controlled vocabularies can also help researchers identify alternative terminology and improve search consistency.
+</p>
+<p>
 **Many repositories and aggregators use controlled vocabularies to standardise**
-
-- subjects,
-- species names,
-- geographic locations,
-- archaeological periods,
-- object types.
-
-**Controlled vocabularies make searches more reliable and support interoperability between datasets**. They are often used within metadata fields and can therefore improve both metadata searching and filtering.```)
+</p>
+<ul>
+<li> subjects, </li>
+<li> species names, </li>
+<li> geographic locations, </li>
+<li> archaeological periods, </li>
+<li> object types. </li>
+</ul>
+<p>
+**Controlled vocabularies make searches more reliable and support interoperability between datasets**. They are often used within metadata fields and can therefore improve both metadata searching and filtering.
+</p>
+```)
 </section>
 
 {{3}}
