@@ -3602,43 +3602,7 @@ In a Nutshell:
 
 </article>
 
-#### Good to know
-<article>
-<!---
-style
-.lia-figure {
-  float: none !important;
-  max-width: 100% !important;
-  width: 100% !important;
-  margin: 0 !important;
-}
---->
 
-<div style="display: flex; align-items: flex-start; gap: 1em;">
-
-<div style="flex: 0 0 30%; min-width: 0;">
-
-![Winnie sitting behind a blue desk with a lime-green telephone, holding the receiver. Above her is a large "i" in a circle](images/Info-Winnie.PNG)<!--
-width="100%"-->
-
-</div>
-
-<div>
-
->[!NOTE] **Good to know**
->Do you want to learn more about PIDs?
->- See the previous course in this series on 
->> **Reusing Object-related Research Data.** © 2026 by Sophie Kobialka (ORCID: https://orcid.org/0000-0002-6255-0652) as part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0. <br>To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0.
->(especially Chapter 3)
->
->or
->- check the website of **PID4NFDI** for more information: 
->>[https://pid.services.base4nfdi.de/](https://pid.services.base4nfdi.de/)
-
-</div>
-</div>
-
-</article>
 
 ### 5.2 Benefits of PIDs
 
@@ -3702,7 +3666,7 @@ which link to:
 </section>
 
     {{5}}
-    
+
 <section>
 **related publications**.
 </section>
@@ -3725,6 +3689,7 @@ Services such as:
 <li> DataCite Commons </li>
 <li> OpenAIRE </li>
 <li> ARIADNE Portal </li>
+<li> GBIF </li>
 </ul>
 <p>
 use persistent identifiers to display **connections between datasets, publications, researchers, projects, and organisations**.
@@ -3733,10 +3698,11 @@ use persistent identifiers to display **connections between datasets, publicatio
 Instead of searching with keywords alone, researchers can search directly for identifiers such as:
 </p>
 <ul>
-<li> **DOI** </li>
-<li> **ORCID** </li>
+<li> **DOI - for publications, datasets, and other digital objects** </li>
+<li> **ORCID - for researchers** </li>
+<li> **ROR - for organisations** </li>
 <li> **project identifiers** </li>
-<li> **organisation identifiers** </li>
+
 </ul>
 <p> 
 to **discover related resources** that keyword searches may miss.
@@ -3747,6 +3713,45 @@ The following examples illustrate two common ways of using persistent identifier
 ```)
 
 </article>
+
+#### Good to know
+<article>
+<!---
+style
+.lia-figure {
+  float: none !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+--->
+
+<div style="display: flex; align-items: flex-start; gap: 1em;">
+
+<div style="flex: 0 0 30%; min-width: 0;">
+
+![Winnie sitting behind a blue desk with a lime-green telephone, holding the receiver. Above her is a large "i" in a circle](images/Info-Winnie.PNG)<!--
+width="100%"-->
+
+</div>
+
+<div>
+
+>[!NOTE] **Good to know**
+>Do you want to learn more about PIDs?
+>- See the previous course in this series on 
+>> **Reusing Object-related Research Data.** © 2026 by Sophie Kobialka (ORCID: https://orcid.org/0000-0002-6255-0652) as part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0. <br>To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0.
+>(especially Chapter 3)
+>
+>or
+>- check the website of **PID4NFDI** for more information: 
+>>[https://pid.services.base4nfdi.de/](https://pid.services.base4nfdi.de/)
+
+</div>
+</div>
+
+</article>
+
 
 #### 5.3.1 Example 1: DOI
 <article>
