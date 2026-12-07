@@ -4037,7 +4037,7 @@ This is the **performance / transfer module**:
 
 
 
-### 6.1 Quiz - Scenario-based Exercise
+### 6.2 Quiz - Scenario-based Exercise
 <article>
 <!---
 style
@@ -4109,7 +4109,7 @@ This course was created as part of
 
 ![CC BY icon](images/Attribution/by.png)<!-- width="30%"-->
 
-**Searching for object-related research data.** © 2026 by Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879) and Karolin Heinle (MfN), all part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0.
+**Searching for object-related research data.** © 2026 by Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879) and Karolin Heinle (MfN) (https://orcid.org/0009-0000-3409-4947), all of whom are part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0.
 
 To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0.
 
