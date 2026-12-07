@@ -4035,9 +4035,53 @@ This is the **performance / transfer module**:
 - domain-specific application
 - integration of all previous modules
 
+### 6.1 Quiz - Scenario-based Exercise for Archaeobotany
+<article>
+<!---
+style
+.lia-figure {
+  float: none !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+--->
+
+<div style="display: flex; align-items: flex-start; gap: 1em;">
+<div style="flex: 0 0 30%; min-width: 0;">
+
+![Anita standing under a large question mark](images/Quiz-Anita.PNG)<!--
+
+width="100%"-->
+
+</div>
+
+<div class="persona--anita">
+
+<h3>Plant remains from Ancient Egypt</h3>
+
+...
 
 
-### 6.2 Quiz - Scenario-based Exercise
+
+</div>
+</div>
+
+
+<section class="persona--anita">
+
+<!--- question 1 | license: CC BY 4.0 | authors: Asta v. Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) | yearFrom: 2026| contentType: Fill in the blanks --->
+
+...
+
+## Frage
+
+
+</section>
+</article>
+
+
+### 6.2 Quiz - Scenario-based Exercise for Biodiversity
 <article>
 <!---
 style
@@ -4074,7 +4118,7 @@ Many of the forestry offices complied with the request, and the hand-completed f
 
 <section class="persona--susan">
 
-<!--- question 1: Unbenannt: Single Choice Set | license: CC BY 4.0 | authors: Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879 | yearFrom: 2026| contentType: Single Choice Set --->
+<!--- question: WiNoDa04005_0889b and WiNoDa04004_0873b  | license: CC BY 4.0 | authors: Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879 | yearFrom: 2026| contentType: Single Choice Set --->
 
 **As well as dragonflies, Susan is a big fan of brown bears and also grew up in southern Germany.** 
 
@@ -4099,6 +4143,7 @@ Many of the forestry offices complied with the request, and the hand-completed f
 </article>
 
 
+
 ## Attribution page
 <article>
 This course was created as part of
@@ -4107,7 +4152,7 @@ This course was created as part of
 
 ---
 
-![CC BY icon](images/Attribution/by.png)<!-- width="30%"-->
+![CC BY icon](images/Attribution/by.png)<!-- width="10%"-->
 
 **Searching for object-related research data.** © 2026 by Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879) and Karolin Heinle (MfN) (https://orcid.org/0009-0000-3409-4947), all of whom are part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0.
 
@@ -4119,7 +4164,8 @@ To view a copy of this license, visit https://creativecommons.org/licenses/by/4.
 
 **Layout and Design:** Dr. Asta von Schröder 
 
-**Creation in LiaScript** Dr. Asta von Schröder 
+**Creation in LiaScript:** Dr. Asta von Schröder 
+
 
 **We would like to thank for their peer review and valuable feedback:**
 
