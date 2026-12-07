@@ -2495,7 +2495,7 @@ A good **search strategy** helps you:
 You are probably already familiar with this strategy from literature searching.
 </p>
 <p>
-Keyword searching is one of the most common and effective ways to begin exploring a topic. A keyword search looks for **words appearing in searchable fields** such as **titles, descriptions, abstracts, keywords,** or sometimes **full text**, depending on the platform.
+Keyword searching is one of the most common and effective ways to begin exploring a topic. A keyword search looks for **words appearing in searchable fields** such as **titles, descriptions, abstracts, keywords,** or sometimes **full text**, depending on the platform. 
 </p>
 <p>
 Keyword searches are useful when:
@@ -2588,6 +2588,39 @@ In a Nutshell:
 </section>
 
 </article>
+
+
+#### Good to know
+<article>
+<!---
+style
+.lia-figure {
+  float: none !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+--->
+
+<div style="display: flex; align-items: flex-start; gap: 1em;">
+
+<div style="flex: 0 0 30%; min-width: 0;">
+
+![Winnie sitting behind a blue desk with a lime-green telephone, holding the receiver. Above her is a large "i" in a circle](images/Info-Winnie.PNG)<!--
+width="100%"-->
+
+</div>
+
+<div>
+>[!NOTE] **Good to know**
+>For more information on controlled vocabularies, look at Chapter 5 in the WiNoDa online course
+>> RDM - Professional Data Curation and Metadata Standards. © 2026 by Anna Lisa Schwartz (https://orcid.org/0000-0003-0391-3879) as part of WiNoDa Knowledge Lab. Licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0.
+
+</div>
+</div>
+</article>
+
+
 
 ### 4.2 Booleans and other search operators
 <article>
