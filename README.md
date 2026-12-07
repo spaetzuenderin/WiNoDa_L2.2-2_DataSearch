@@ -1316,9 +1316,7 @@ You can find georeferenced datasets from Earth, environmental, biodiversity, and
 
 **Why is it useful?**
 
-PANGAEA provides open access to curated research data, with datasets that can be cited using persistent DOIs. It is particularly useful for finding spatially and temporally referenced data from fields such as marine, polar, and environmental research. 
-
-PANGEA ensures the long-term preservation, quality control, and citability of scientific data according to the FAIR principles.
+PANGAEA provides FAIR and open access to curated research data, with datasets that can be cited using persistent DOIs. It is particularly useful for finding spatially and temporally referenced data from fields such as marine, polar, and environmental research. 
 
 
 </details>
@@ -1328,7 +1326,9 @@ PANGEA ensures the long-term preservation, quality control, and citability of sc
 
 **URL:** [https://www.tdar.org/](https://www.tdar.org/)
 
-**What you can find:** Archaeological datasets, documents, images, reports, and project archives.
+**What you can find:** 
+
+Archaeological datasets, documents, images, reports, and project archives.
 
 **Why is it useful?**
 
@@ -1367,7 +1367,9 @@ AGNES allows users to search across several archaeological resources through a s
 
 **URL:** https://portal.ariadne-infrastructure.eu
 
-**What you can find:** Archaeological datasets, collections, and documentation from many institutions and countries.
+**What you can find:** 
+
+Archaeological datasets, collections, and documentation from many institutions and countries.
 
 **Why is it useful?**
 
@@ -1381,7 +1383,9 @@ ARIADNE is one of the most important discovery services for archaeology. It enab
 
 **URL:** https://www.archaeologie-online.de/recherche/digger/
 
-**What you can find:** Archaeological databases and information resources.
+**What you can find:** 
+
+Archaeological databases and information resources.
 
 **Why is it useful?**
 
@@ -1397,7 +1401,9 @@ Digger serves as a convenient entry point to a variety of archaeological informa
 
 **URL:** https://www.dissco.eu/
 
-**What you can find:** Information on physical scientific collection objects (specimens) held in European natural history museums and institutions.
+**What you can find:** 
+
+Information on physical scientific collection objects (specimens) held in European natural history museums and institutions.
 
 **Why is it useful?**
 
@@ -1411,7 +1417,9 @@ The DiSSCo infrastructure brings together data from European natural history col
 
 **URL:** https://www.europeana.eu
 
-**What you can find:** Digitised cultural heritage objects, images, texts, audio-visual materials, and metadata from thousands of European institutions.
+**What you can find:** 
+
+Digitised cultural heritage objects, images, texts, audio-visual materials, and metadata from thousands of European institutions.
 
 **Why is it useful?**
 
@@ -1827,7 +1835,9 @@ It serves as a global reference database for animal taxonomy, has indexed severa
 
 </article>
 
-
+###### klären/angleichen
+- wir müssen die Formatierungen in allen Akkordions angleichen
+- Titel der BHL etc erklärend ergänzen
 
 
 
@@ -2079,12 +2089,10 @@ As she wants to combine evidence from different archaeological sites, periods, a
 **Drag the words into the correct boxes.**
 
 <!-- data-randomize -->
-Anita uses [->[(the ARIADNE Portal)|OpenAIRE|ADS|the NFDI4Objects Knowledge Graph]] to search across many **European archaeological repositories and datasets**. 
+Anita uses [->[(the ARIADNE Portal)|OpenAIRE|Archaeology Data Service (ADS)|the NFDI4Objects Knowledge Graph]] to search across many **European archaeological repositories and datasets**. 
 
 <!-- data-randomize -->
-To find **archaeological literature and bibliographic references**, she turns to [->[(Zenon)|OpenAIRE|ADS|N (WIP)
-hier muss noch ein Einleitungstext hin
-FDI4Objects Knowledge Graph]].
+To find **archaeological literature and bibliographic references**, she turns to [->[(Zenon)|OpenAIRE|ADS|NFDI4Objects Knowledge Graph]].
 
 <!-- data-randomize -->
 [->[(DataCite Commons)|OpenAIRE|ADS|NFDI4Objects Knowledge Graph]] helps her to discover datasets, publications, and software **across disciplines**. 
@@ -2482,16 +2490,21 @@ A good **search strategy** helps you:
 {{0}}
 <section>
 @AnitaH(```What is a keyword search?```)
-
-@Susan_(```You are probably already familiar with this strategy from literature searching.
-
+<
+@Susan_(```<p>
+You are probably already familiar with this strategy from literature searching.
+</p>
+<p>
 Keyword searching is one of the most common and effective ways to begin exploring a topic. A keyword search looks for **words appearing in searchable fields** such as **titles, descriptions, abstracts, keywords,** or sometimes **full text**, depending on the platform.
-
+</p>
+<p>
 Keyword searches are useful when:
 
 - exploring an unfamiliar topic,
 - conducting a broad search,
-- identifying potentially relevant datasets.```)
+- identifying potentially relevant datasets.
+
+```)
 
 </section>
 
