@@ -726,14 +726,12 @@ license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0
 
 >[!NOTE]
 >These categories are not mutually exclusive. 
+>
 >Many institutional repositories also focus on a particular discipline, and many disciplinary repositories are maintained by specific institutions.
 >At the same time, different repository types can coexist within the same research workflow.
+>
 >For example, a museum may manage collection data in an institutional repository while also contributing data to a disciplinary repository used by a broader research community.
 </article>
-
-##### klären
-
-wohin mit     <li>~~GFBio submissions [https://submissions.gfbio.org/](https://submissions.gfbio.org/) (German Federation for Biological Data)~~</li>
 
 
 #### 1.3.2 Aggregator types
@@ -891,7 +889,7 @@ data-text-failed="Not quite. The museum uses both its own institutional reposito
 
 <!--- question 4: WiNoDa_04_004_0862a_Drag-the-Words | license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0007-5852-771X) as part of WiNoDa Knowledge Lab | yearFrom: 2026 | contentType: Drag the Words --->
 
-### Match the follwing examples to the most appropriate category by dropping the words into the correct boxes.
+### Match the following examples to the most appropriate category by dropping the words into the correct boxes.
 
 </section>
 
@@ -1253,9 +1251,11 @@ Zielgruppenbeschreibung nochmal prüfen
 <details>
 <summary>ADS (Archaeology Data Service) - UK archaeological data</summary>
 
-**URL:** https://archaeologydataservice.ac.uk/
+**URL:** [https://archaeologydataservice.ac.uk/](https://archaeologydataservice.ac.uk/)
 
-**What you can find:** Archaeological datasets, excavation archives, reports, and grey literature.
+**What you can find:** 
+
+Archaeological datasets, excavation archives, reports, and grey literature.
 
 **Why is it useful?**
 
@@ -1266,7 +1266,7 @@ ADS is one of the most established archaeological repositories. It provides long
 <details>
 <summary>DANS (Data Station Archaeology) - Dutch archaeological research data</summary>
 
-**URL:** https://dans.knaw.nl/en/data-stations/archaeology
+**URL:** [https://dans.knaw.nl/en/data-stations/archaeology](https://dans.knaw.nl/en/data-stations/archaeology)
 
 **What you can find:**
 
@@ -1281,7 +1281,7 @@ DANS supports long-term preservation and sharing of research data. It offers acc
 <details>
 <summary>iDAI.objects/Arachne - German archaeological object and image data</summary>
 
-**URL:** https://arachne.dainst.org/
+**URL:** [https://arachne.dainst.org/](https://arachne.dainst.org/)
 
 **What you can find:** Archaeological object records, images, monuments, excavation documentation, and related metadata.
 
@@ -1294,7 +1294,7 @@ Arachne provides access to a large collection of archaeological objects and visu
 <details>
 <summary>Open Context - Linked Open archaeological data</summary>
 
-**URL:** https://opencontext.org/
+**URL:** [https://opencontext.org/](https://opencontext.org/)
 
 **What you can find:** Archaeological datasets linked to places, objects, publications, and other resources.
 
@@ -1304,10 +1304,23 @@ Open Context emphasises FAIR and linked open data principles. It is particularly
 
 </details>
 
+
+<details>
+<summary>Pangea</summary>
+
+**URL:**[https://www.pangaea.de/(https://www.pangaea.de/)]
+
+**What you can find:**
+
+**Why is it useful:**
+
+
+</details>
+
 <details>
 <summary>tDAR (the Digital Archaeological Record) - North American archaeological data</summary>
 
-**URL:** https://www.tdar.org/
+**URL:** [https://www.tdar.org/](https://www.tdar.org/)
 
 **What you can find:** Archaeological datasets, documents, images, reports, and project archives.
 
