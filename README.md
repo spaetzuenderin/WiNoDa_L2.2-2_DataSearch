@@ -3629,7 +3629,8 @@ width="100%"-->
 >Do you want to learn more about PIDs?
 >- See the previous course in this series on 
 >> **Reusing Object-related Research Data.** © 2026 by Sophie Kobialka (ORCID: https://orcid.org/0000-0002-6255-0652) as part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0. <br>To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0.
->, especially Chapter 3
+>(especially Chapter 3)
+>
 >or
 >- check the website of **PID4NFDI** for more information: 
 >>[https://pid.services.base4nfdi.de/](https://pid.services.base4nfdi.de/)
