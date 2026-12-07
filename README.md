@@ -3698,9 +3698,9 @@ use persistent identifiers to display **connections between datasets, publicatio
 Instead of searching with keywords alone, researchers can search directly for identifiers such as:
 </p>
 <ul>
-<li> **DOI - for publications, datasets, and other digital objects** </li>
-<li> **ORCID - for researchers** </li>
-<li> **ROR - for organisations** </li>
+<li> **DOI** - for publications, datasets, and other digital objects </li>
+<li> **ORCID** - for researchers </li>
+<li> **ROR** - for organisations </li>
 <li> **project identifiers** </li>
 
 </ul>
