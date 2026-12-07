@@ -3663,47 +3663,48 @@ PIDs also **support linked-data approaches** by creating machine-readable connec
 Therefore, many archaeological repositories, aggregators, and research infrastructures use persistent identifiers to connect:
 <div style="text-align: center;">
 publications <-> datasets <-> objects <-> images <-> excavations <-> researchers 
-
+</div>
 
 
 ## For example,
 you could start with:
 
     {{1}}
-<section>
 
+<section>
 a **publication DOI**
+
 which links to:
 </section>
 
     {{2}}
-<section>
 
+<section>
 a **dataset DOI**
 
 which may link to:
 </section>
 
     {{3}}
-<section>
 
+<section>
 an **excavation archive** or a **repository record** or a **collection record** or a **project record**...
 
 which links to:
 </section>
 
     {{4}}
-<section>
 
+<section>
 **object records** in Arachne
 
 which link to:
 </section>
 
     {{5}}
+    
 <section>
-
-**related publications**
+**related publications**.
 </section>
 
 </section>
