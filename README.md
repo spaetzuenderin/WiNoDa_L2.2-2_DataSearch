@@ -1308,7 +1308,7 @@ Open Context emphasises FAIR and linked open data principles. It is particularly
 <details>
 <summary>Pangea - Data Publisher for Earth & Environmental Science</summary>
 
-**URL:**[https://www.pangaea.de/(https://www.pangaea.de/)]
+**URL:**[https://www.pangaea.de/](https://www.pangaea.de/)
 
 **What you can find:**
 
