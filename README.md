@@ -2614,7 +2614,7 @@ width="100%"-->
 <div>
 >[!NOTE] **Good to know**
 >For more information on controlled vocabularies, look at Chapter 5 in the WiNoDa online course
->> RDM - Professional Data Curation and Metadata Standards. © 2026 by Anna Lisa Schwartz (https://orcid.org/0000-0003-0391-3879) as part of WiNoDa Knowledge Lab. Licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0.
+>> **RDM - Professional Data Curation and Metadata Standards.** © 2026 by Anna Lisa Schwartz (https://orcid.org/0000-0003-0391-3879) as part of WiNoDa Knowledge Lab. Licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0.
 
 </div>
 </div>
@@ -2681,11 +2681,11 @@ width="100%"-->
 
 <div>
 >[!NOTE] **Good to know**
->Under the umbrella term **"proximity operators"** are several advanced operators that search for terms occurring within a specified distance of one another, e.g. ADJ3, NEAR, WITHIN, etc.
+>Under the umbrella term **"proximity operators"** are several advanced operators that search for terms occurring within a specified distance of one another, e.g. NEAR, WITHIN, ADJ3, etc.
 >
 >While powerful, many repositories do not support proximity operators, and their syntax varies between systems. As a result, they are less widely used and will not be discussed further here.
 >
->If you would like to learn more about proximity operators, many tutorials and guides are available online.
+>**If you would like to learn more about proximity operators, many tutorials and guides are available online.**
 </div>
 </div>
 </article>
