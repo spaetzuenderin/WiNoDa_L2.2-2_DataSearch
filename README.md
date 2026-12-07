@@ -3658,7 +3658,7 @@ PIDs also **support linked-data approaches** by creating machine-readable connec
 </p>
 ```)
 
-<div class="persona--winnie">
+<section class="persona--winnie">
 
 Therefore, many archaeological repositories, aggregators, and research infrastructures use persistent identifiers to connect:
 <div style="text-align: center;">
@@ -3671,12 +3671,14 @@ you could start with:
 
     {{1}}
 <section>
+
 a **publication DOI**
 which links to:
 </section>
 
     {{2}}
 <section>
+
 a **dataset DOI**
 
 which may link to:
@@ -3684,6 +3686,7 @@ which may link to:
 
     {{3}}
 <section>
+
 an **excavation archive** or a **repository record** or a **collection record** or a **project record**...
 
 which links to:
@@ -3691,6 +3694,7 @@ which links to:
 
     {{4}}
 <section>
+
 **object records** in Arachne
 
 which link to:
@@ -3698,10 +3702,11 @@ which link to:
 
     {{5}}
 <section>
+
 **related publications**
 </section>
 
-</div>
+</section>
 
 </article>
 
