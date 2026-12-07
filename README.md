@@ -3658,12 +3658,12 @@ PIDs also **support linked-data approaches** by creating machine-readable connec
 </p>
 ```)
 
-<section class="persona--winnie">
+<div class="persona--winnie">
 
 Therefore, many archaeological repositories, aggregators, and research infrastructures use persistent identifiers to connect:
 <div style="text-align: center;">
 publications <-> datasets <-> objects <-> images <-> excavations <-> researchers 
-</div>
+
 
 
 ## For example,
@@ -3701,7 +3701,7 @@ which link to:
 **related publications**
 </section>
 
-</section>
+</div>
 
 </article>
 
