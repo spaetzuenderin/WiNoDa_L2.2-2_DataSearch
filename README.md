@@ -3885,7 +3885,7 @@ These connections allow researchers to discover related resources that might not
 </article>
 
 ### 5.5 Quiz
-<article>
+<article class="persona--anita">
 <!---
 
 style
@@ -4066,7 +4066,7 @@ In the 19th century, the Bavarian government carried out a survey of selected ve
 
 Many of the forestry offices complied with the request, and the hand-completed forms have been preserved in the Bavarian State Archives. The information has been transferred to a dataset and is now available to researchers.
 
-![A scan of a document containing a table and handwritten notes.](images/thumb-ill.1_Vertebrate_Bavaria.png "ill.1 Meles meles (Linnaeus, 1758) observed in Germany (licensed under CC BY 4.0).")
+![A scan of a document containing a table and handwritten notes.](images/thumb-ill.1_Vertebrate_Bavaria.png "Meles meles (Linnaeus, 1758) observed in Germany (licensed under CC BY 4.0).")
 
 </div>
 </div>
