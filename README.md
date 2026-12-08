@@ -4078,9 +4078,25 @@ Unfortunately she has lost her notes...
 
 <!--- WiNoDa04005_0889a and WiNoDa04004_0873a | license: CC BY 4.0 | authors: Asta v. Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) | yearFrom: 2026| contentType: Fill in the blanks --->
 
-...
 
 ## Can you help her find the dataset?
+
+Paste the DOI into the field below.
+
+<!--
+data-hint-button="1"
+data-text-solved="Bravo! You found the correct database!<br> The Giza Botanical Database brings together macrobotanical remains from excavations at Old Kingdom settlements on the Giza Plateau in Egypt. It includes results from 2,376 archaeological features and 4,653 samples studied between 1988 and 2023. The remains are primarily charred, and the database can support research into ancient plant use, including questions about diet, economy, and exchange."
+-->
+
+[[10.6078/M7JH3J99]]
+[[?]] just the id, not the url
+[[?]] Anita remembers the research organisation presenting at the conference - it was called AERA (Ancient Egypt Research Associates)
+[[?]] Anita now remembers the name of the head botanist: Clare Malleson
+**********
+
+Claire Malleson, Rebekah Miracle. (2025) "Giza Botanical Database". Released: 2025-08-18. Open Context. <https://opencontext.org/projects/10aa84ad-c5de-4e79-89ce-d83b75ed72b5> DOI: https://doi.org/10.6078/M7JH3J99
+
+**********
 
 
 </section>
@@ -4110,7 +4126,7 @@ width="100%"-->
 
 <div class="persona--susan">
 
-<h3>Historical occurrence data from Bavaria</h3>
+### Historical occurrence data from Bavaria
 
 In the 19th century, the Bavarian government carried out a survey of selected vertebrates. To do this, a pre-printed questionnaire was sent to all forestry offices in existence at the time, asking them to record the relevant species on it.
 
