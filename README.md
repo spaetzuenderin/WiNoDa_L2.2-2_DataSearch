@@ -4090,7 +4090,7 @@ data-text-solved="Bravo! You found the correct database!<br> The Giza Botanical 
 -->
 
 [[10.6078/M7JH3J99]]
-[[?]] just the id, not the url
+[[?]] just the DOI's id, not the complete URL
 [[?]] Anita remembers the research organisation presenting at the conference - it was called AERA (Ancient Egypt Research Associates)
 [[?]] Anita now remembers the name of the head botanist: Clare Malleson
 **********
