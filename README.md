@@ -4085,6 +4085,7 @@ Paste the DOI into the field below.
 
 <!--
 data-hint-button="2"
+data-solution-button="3"
 data-text-solved="Bravo! You found the correct database!<br> The Giza Botanical Database brings together macrobotanical remains from excavations at Old Kingdom settlements on the Giza Plateau in Egypt. It includes results from 2,376 archaeological features and 4,653 samples studied between 1988 and 2023. The remains are primarily charred, and the database can support research into ancient plant use, including questions about diet, economy, and exchange."
 -->
 
