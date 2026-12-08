@@ -4058,9 +4058,15 @@ width="100%"-->
 
 <div class="persona--anita">
 
-<h3>Plant remains from Ancient Egypt</h3>
+### Plant remains from Ancient Egypt
 
-...
+Anita is studying plant use in ancient Egyptian settlements of the Nile Delta, ca 2500 BC. 
+
+She wants to compare the data she has collected so far with datasets from different regions in Egypt that could help her investigate which plants were present in more arid desert regions and how plant remains varied between these archaeological contexts. 
+
+She vaguely remembers having talked to someone at a conference once who told her of a dataset with charred macrobotanical remains that could be relevant to her research and that was published recently and open access. 
+
+Unfortunately she has lost her notes... 
 
 
 
@@ -4074,7 +4080,7 @@ width="100%"-->
 
 ...
 
-## Frage
+## Can you help her find the dataset?
 
 
 </section>
