@@ -1237,10 +1237,6 @@ In the following pages we will talk about the most common sources and their bene
 >**Again – it depends on your individual search needs to determine which tool will serve you best.**
 </article>
 
-##### klären
-Zielgruppenbeschreibung nochmal prüfen
-
-
 
 #### 2.1.1 Repositories
 <article>
@@ -1337,8 +1333,14 @@ tDAR provides access to a broad range of archaeological research outputs. It is 
 </details>
 </article>
 
-##### klären
+##### ergänzen: Karolin
 wirklich keine Repositorien aus anderen Fächern als Archäologie???
+- Zenodo?
+- Git?
+- NHM London
+
+bei Winnie ergänzen, dass auf Museumsportalen Objektdaten - also Metadaten zu Objekten - und biodiversity: größtenteils institutionell, erschlossen über die Aggregatoren. 
+
 
 
 #### 2.1.2 Aggregators
