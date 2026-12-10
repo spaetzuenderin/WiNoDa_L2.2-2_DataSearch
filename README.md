@@ -1377,7 +1377,7 @@ Digger serves as a convenient entry point to a variety of archaeological informa
 
 
 <details>
-<summary>DiSSCo (Distributed System of Scientific Collections)</summary>
+<summary>DiSSCo (Distributed System of Scientific Collections) - European research infrastructure connecting collections from natural history museums, botanical gardens, and universities </summary>
 
 **URL:** https://www.dissco.eu/
 
@@ -1405,7 +1405,7 @@ Europeana provides a single access point to a vast range of cultural heritage re
 
 
 <details>
-<summary>GBIF (Global Biodiversity Information Facility)</summary>
+<summary>GBIF (Global Biodiversity Information Facility) - Open data infrastructure about life on Earth</summary>
 
 **URL:** https://www.gbif.org/
 
@@ -1418,7 +1418,7 @@ GBIF is the world’s largest infrastructure for biodiversity data, allowing use
 
 
 <details>
-<summary>GFBio Data Search (German Federation for Biological Data)</summary>
+<summary>GFBio Data Search - Search portal for biodiversity data by the German Federation for Biological Data</summary>
 
 **URL:** https://search.gfbio.org/
 
@@ -1431,9 +1431,9 @@ GFBio Data Search acts as a central search portal for the German biodiversity co
 
 
 <details>
-<summary>LAND (Lebendiger Atlas der Natur Deutschlands)</summary>
+<summary>LAND (Lebendiger Atlas der Natur Deutschlands) - Biodiversity portal for Germany</summary>
 
-**URL:** https://lebendiger-atlas.de/
+**URL:** https://land.gbif.de/
 
 **What you can find:** LAND is a national biodiversity portal that provides data on species occurrence in Germany for researchers, nature conservation authorities and the general public alike.
 
@@ -1457,7 +1457,7 @@ NAHAN connects resources from different providers and infrastructures. It helps 
 
 
 <details>
-<summary>PBDB (Paleobiology Database)</summary>
+<summary>PBDB (Paleobiology Database) - Fossil occurrences from scientific publications</summary>
 
 **URL:** https://paleobiodb.org/
 
