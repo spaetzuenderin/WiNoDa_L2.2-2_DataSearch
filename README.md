@@ -1224,7 +1224,7 @@ Common starting points for finding research data include:
 <p>
 **The choice of tools depends on your search needs.**
 </p><p>
-In the following pages we will talk about the most common sources and their benefits for data research in the field of archaeology, biodiversity, and natural history collections.</p>```)
+In the following pages we will talk about the most common sources and their benefits for data research in the field of History of Earth and Humankind.</p>```)
 
 >[!NOTE]
 >The categories in the following overviews are not mutually exclusive. 
