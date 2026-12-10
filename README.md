@@ -1538,11 +1538,9 @@ sketchfab
 **URL:** https://disscover.dissco.eu/
 
 **What you can find:**
-
 Digital specimens from European natural science collections, covering different disciplines such as botany, zoology, geology and palaeontology. Records may include specimen metadata, images and associated digital information.
 
 **Why is it useful?**
-
 Provides a cross-disciplinary European entry point to digitised natural history collections. It introduces the concept of the Digital Specimen, with persistent identifiers and the potential to connect specimen data with research information and annotations.
 
 </details>
@@ -1554,11 +1552,9 @@ Provides a cross-disciplinary European entry point to digitised natural history 
 **URL:** https://www.gbif.org/occurrence/search
 
 **What you can find:** 
-
 Occurrence records from natural history collections and biodiversity observations worldwide, including preserved specimens of plants, animals, fungi and other organisms. Many records include collection codes, catalogue numbers, collection dates, geographic coordinates and links to specimen images.
 
 **Why is it useful?** 
-
 One of the largest global entry points for biodiversity data. It allows users to search across institutions and countries and to discover specimen records from many different collections. Filters help distinguish preserved specimens from observations.
 
 </details>
@@ -1578,11 +1574,9 @@ Herbarium data is often available through multiple platforms, as the same specim
 - **Kew:** https://www.kew.org/science/engage/accessing-our-science/access-our-collections/herbarium — Institutional (Royal Botanic Gardens Kew)
 
 **What you can find:**
-
 Digitised herbarium specimens, high-resolution images of plant sheets, scientific names, collector information, collection dates and locations, as well as taxonomic and geographic metadata.
 
 **Why is it useful?**
-
 Herbarium portals provide access to detailed specimen-level information, often including high-resolution images and label data. They are particularly useful for researching plant diversity, historical species distributions, taxonomy and botanical collecting practices. Many portals also allow users to explore collections from individual herbaria or search across multiple institutions.
 
 </details>
@@ -1597,11 +1591,9 @@ Herbarium portals provide access to detailed specimen-level information, often i
 **URL**: [https://cetaf.org/explore/geocase](https://cetaf.org/explore/geocase)
 
 **What can you find?**
-
 Digitised specimen records of minerals, rocks, meteorites and fossils from museums and research institutions, mainly in Europe. Records may include specimen descriptions, taxonomic information, collection details, images and geographical data.
 
 **Why is it useful?**
-
 GeoCASe brings together geoscientific collection data from multiple institutions in one searchable platform. It is designed as the geoscience equivalent of GBIF and allows users to discover and compare specimens across different collections. 
 
 </details>
@@ -1612,11 +1604,9 @@ GeoCASe brings together geoscientific collection data from multiple institutions
 **URL**: [https://gewis.bgr.de/](https://gewis.bgr.de/)
 
 **What can you find?**
-
 Records of geological specimens from the collections of the German Federal Institute for Geosciences and Natural Resources (BGR), including rocks, minerals and fossils. The database also covers drill core samples, stratigraphic specimens and scientific reference material.
 
 **Why is it useful?**
-
 GewiS provides a central search interface for extensive German geoscientific collections, with around 2.5 million samples represented in its collection holdings. It is particularly useful for researching geological samples, their localities and their scientific context. 
 
 </details>
@@ -1627,11 +1617,9 @@ GewiS provides a central search interface for extensive German geoscientific col
 **URL**: [https://www.bgs.ac.uk/technologies/databases/bgs-rock-collections/](https://www.bgs.ac.uk/technologies/databases/bgs-rock-collections/)
 
 **What can you find?**
-
 Records of rock and mineral specimens from the British Geological Survey's collections, including petrological samples, thin sections, mineral specimens and geological samples from the UK and overseas. Some records are linked to microscopic images of thin sections.
 
 **Why is it useful?**
-
 BRITROCKS provides detailed information on specimen names, geological localities, collectors and collection numbers. It is particularly valuable for researching rock types, mineralogy and petrology, and for locating historical and scientific reference specimens. 
 
 </details>
@@ -1642,11 +1630,9 @@ BRITROCKS provides detailed information on specimen names, geological localities
 **URL:** [https://webapps.bgs.ac.uk/palaeosaurus](https://webapps.bgs.ac.uk/palaeosaurus)
 
 **What can you find?**
-
 Palaeontological specimen records, including fossils and microfossils from the British Geological Survey collections. Search fields include taxonomic group, genus, species, geological age, locality, collector, publication and specimen type. Some records include digital images.
 
 **Why is it useful?**
-
 PalaeoSaurus provides access to detailed fossil specimen data, including taxonomic identifications, stratigraphic information and collection history. It is particularly useful for researching fossil diversity, geological time periods, type specimens and the geographical distribution of fossil finds.
 
 </details>
@@ -1665,11 +1651,9 @@ PalaeoSaurus provides access to detailed fossil specimen data, including taxonom
 - **Museum für Naturkunde Berlin:** https://portal.museumfuernaturkunde.berlin/
 
 **What you can find:**
-
 Detailed object records, photographs and digital reproductions, taxonomic and historical information, collection details, provenance, and metadata about individual specimens and artefacts.
 
 **Why is it useful?**
-
 Museum portals provide access to detailed, institution-specific collection information that may not be available through global aggregators such as GBIF. They often offer richer object descriptions, high-resolution images and additional contextual information, making them valuable for in-depth research. As they focus on a single institution, their structure and content may also be more consistent and easier to navigate.
 
 </details>
