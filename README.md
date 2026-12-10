@@ -1341,7 +1341,6 @@ bei Winnie ergänzen, dass auf Museumsportalen Objektdaten - also Metadaten zu O
 **What you can find:** Archaeological resources from multiple providers.
 
 **Why is it useful?**
-
 AGNES allows users to search across several archaeological resources through a single interface. It can help identify datasets and repositories that might otherwise remain difficult to discover.
 
 </details>
@@ -1353,11 +1352,9 @@ AGNES allows users to search across several archaeological resources through a s
 **URL:** https://portal.ariadne-infrastructure.eu
 
 **What you can find:** 
-
 Archaeological datasets, collections, and documentation from many institutions and countries.
 
 **Why is it useful?**
-
 ARIADNE is one of the most important discovery services for archaeology. It enables cross-institutional and international searches and provides access to resources that are distributed across many repositories.
 
 </details>
@@ -1369,11 +1366,9 @@ ARIADNE is one of the most important discovery services for archaeology. It enab
 **URL:** https://www.archaeologie-online.de/recherche/digger/
 
 **What you can find:** 
-
 Archaeological databases and information resources.
 
 **Why is it useful?**
-
 Digger serves as a convenient entry point to a variety of archaeological information sources. It can be useful when exploring available databases and discovery services.
 
 (German only)
@@ -1387,11 +1382,9 @@ Digger serves as a convenient entry point to a variety of archaeological informa
 **URL:** https://www.dissco.eu/
 
 **What you can find:** 
-
 Information on physical scientific collection objects (specimens) held in European natural history museums and institutions.
 
 **Why is it useful?**
-
 The DiSSCo infrastructure brings together data from European natural history collections and focuses on specimen-specific data. This makes it easier to locate specific specimens, and such data is often accompanied by images.
 
 </details>
@@ -1403,11 +1396,9 @@ The DiSSCo infrastructure brings together data from European natural history col
 **URL:** https://www.europeana.eu
 
 **What you can find:** 
-
 Digitised cultural heritage objects, images, texts, audio-visual materials, and metadata from thousands of European institutions.
 
 **Why is it useful?**
-
 Europeana provides a single access point to a vast range of cultural heritage resources. It is particularly useful when archaeological research overlaps with museum collections, archives, libraries, or broader heritage contexts.
 
 </details>
@@ -1421,7 +1412,6 @@ Europeana provides a single access point to a vast range of cultural heritage re
 **What you can find:** Global occurrence data and taxa of organisms from various sources (museums, university collections, citizen science projects).
 
 **Why is it useful?**
-
 GBIF is the world’s largest infrastructure for biodiversity data, allowing users to search millions of datasets through a single interface.
 
 </details>
@@ -1435,7 +1425,6 @@ GBIF is the world’s largest infrastructure for biodiversity data, allowing use
 **What you can find:** Data from the GFBio Data centers offering a wide range including plant, nucleotide and environmental data.
 
 **Why is it useful?**
-
 GFBio Data Search acts as a central search portal for the German biodiversity community, allowing users to search across distributed repositories through a single interface, while providing guidance on data standards and recommending suitable archives for data publication.
 
 </details>
@@ -1449,7 +1438,6 @@ GFBio Data Search acts as a central search portal for the German biodiversity co
 **What you can find:** LAND is a national biodiversity portal that provides data on species occurrence in Germany for researchers, nature conservation authorities and the general public alike.
 
 **Why is it useful?**
-
 The data is compiled from open sources such as monitoring programmes, citizen science projects, museums, etc. The datasets are continuously improved in collaboration with the community.
 
 </details>
@@ -1463,7 +1451,6 @@ The data is compiled from open sources such as monitoring programmes, citizen sc
 **What you can find:** Archaeological and heritage-related resources from multiple infrastructures.
 
 **Why is it useful?**
-
 NAHAN connects resources from different providers and infrastructures. It helps users discover data beyond individual repositories and national boundaries.
 
 </details>
@@ -1477,7 +1464,6 @@ NAHAN connects resources from different providers and infrastructures. It helps 
 **What you can find:** Fossil occurrence data, including taxonomic attributions, stratigraphic ages, and paleogeographic coordinates.
 
 **Why is it useful?**
-
 The Paleobiology Database (PBDB) is the global standard for paleontological research, offering specialised fields for geological time and reconstructed ancient coordinates that general biodiversity portals do not provide.
 
 </details>
