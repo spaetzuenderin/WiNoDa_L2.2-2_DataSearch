@@ -1976,30 +1976,10 @@ width="100%"-->
 
 </article>
 
-### 2.2 AI and LLM-based chatbots
-<article>
-@AnitaH(```Can AI-supported search tools be useful for my data research?```)
-
-@Winnie_(```<p> You probably mean chat bots based on **Large Language Models (LLMs)**?</p>
-<p>
-AI-based search tools are usually LLMs with a chatbot interface, e.g. ChatGPT, Perplexity, Gemini, Llama or others. Often, they are integrated in regular search engines such as Google.
-</p><p>
-**What you can find:** <br>
-Suggested search strategies, summaries, explanations, and recommendations for relevant repositories, publications, datasets, or infrastructures.
-</p><p>
-**Why is it useful?**<br>
-LLM-based assistants can help formulate search queries, identify relevant resources, and provide an initial overview of a topic.
-</p>
-```)
-
->[!CAUTION]
->**AI-summaries or chat interfaces do not replace authoritative data sources, and any results should be verified using the original repositories, aggregators, or publications.**
-
-</article>
 
 
-### 2.3 Scenario-based Quizzes
-#### Scenario 1: Archaeology
+### 2.2 Scenario-based Quizzes
+#### 2.2.1 Scenario 1: Archaeology
 <article>
 <!---
 style
@@ -2067,7 +2047,9 @@ No single service covers all her research needs. Combining different search reso
 ***********************************************************************
 </div>
 </article>
-#### Scenario 2: Biodiversity
+
+
+#### 2.2.2 Scenario 2: Biodiversity
 <article>
 <!--- question 2: WiNoDa_04_004_0866b_Drag-the-Words |
 license: CC BY 4.0 | authors: Anna Lisa Schwartz (ORCID: https://orcid.org/0000-0003-0391-3879) as part of WiNoDa Knowledge Lab | yearFrom: 2026 | contentType: Drag the words --->
@@ -3382,7 +3364,29 @@ The final identification of a specimen depends not only on the taxon, but also o
 </article>
 
 
-### 4.6 Quiz
+### 4.6 AI and LLM-based chatbots
+<article>
+@AnitaH(```Can AI-supported search tools be useful for my data research?```)
+
+@Winnie_(```<p> You probably mean chat bots based on **Large Language Models (LLMs)**?</p>
+<p>
+AI-based search tools are usually LLMs with a chatbot interface, e.g. ChatGPT, Perplexity, Gemini, Llama or others. Often, they are integrated in regular search engines such as Google.
+</p><p>
+**What you can find:** <br>
+Suggested search strategies, summaries, explanations, and recommendations for relevant repositories, publications, datasets, or infrastructures.
+</p><p>
+**Why is it useful?**<br>
+LLM-based assistants can help formulate search queries, identify relevant resources, and provide an initial overview of a topic.
+</p>
+```)
+
+>[!CAUTION]
+>**AI-summaries or chat interfaces do not replace authoritative data sources, and any results should be verified using the original repositories, aggregators, or publications.**
+
+</article>
+
+
+### 4.7 Quiz
 <article>
 <!---
 
