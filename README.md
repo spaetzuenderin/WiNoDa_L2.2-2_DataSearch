@@ -1676,7 +1676,7 @@ Museum portals provide access to detailed, institution-specific collection infor
 @Winnie_(``` [Platzhalter text]```)
 
 <details>
-<summary>Biodiversity Heritage Library (BHL)</summary>
+<summary>BHL (Biodiversity Heritage Library) - Open access digital library for biodiversity literature and archives</summary>
 
 **URL:** https://www.biodiversitylibrary.org
 
@@ -1690,7 +1690,7 @@ For taxonomists, it is important for finding the original description of a speci
 
 
 <details>
-<summary>GBD (Gnomon Bibliographische Datenbank) - Greco-Roman/classical antiquity</summary>
+<summary>GBD (Gnomon Bibliographische Datenbank) - Literature on Greco-Roman/classical antiquity</summary>
 
 **URL:** https://www.gbd.digital/gbd/
 
@@ -1704,7 +1704,7 @@ Gnomon is a standard reference tool for literature research in Classical Archaeo
 
 
 <details>
-<summary>GeoRef (by the American Geosciences Institute)</summary>
+<summary>GeoRef - Bbibliographic database for geoscience literature by the American Geosciences Institute</summary>
 
 **URL:** https://information.americangeosciences.org/georef (not open)
 
@@ -1723,11 +1723,9 @@ GeoRef supports searches for literature about specific rock formations, stratigr
 **URL**: [https://www.marinespecies.org/kinorhyncha/conservation_literature.php?p=sources](https://www.marinespecies.org/kinorhyncha/conservation_literature.php?p=sources()
 
 **What can you find?**
-
 A specialised bibliography of scientific publications on the preservation and conservation of natural history collections. Topics include microscope slide mounting media and coverslip seals, ageing and deterioration of preservation materials, wet collections, digitisation, glass deterioration and the history and chemical composition of natural polymers used in specimen preservation. The references also include historical literature dating back to the 16th century.
 
 **Why is it useful?**
-
 The database provides access to specialised literature on the history, preservation and long-term conservation of natural history specimens. It is particularly useful for understanding historical preservation techniques and materials, identifying potential conservation issues and finding scientific references for collection care and digitisation projects. 
 
 >[!NOTE]
@@ -1765,7 +1763,7 @@ Propylaeum Search provides a central entry point to archaeological literature an
 
 
 <details>
-<summary>Zenon - Central catalogue of DAI (German Archaeological Institute)</summary>
+<summary>Zenon - Central library catalogue of the German Archaeological Institute (DAI)</summary>
 
 **URL:** https://zenon.dainst.org
 
@@ -1779,12 +1777,14 @@ Zenon is the central catalogue of the German Archaeological Institute. It is par
 
 
 <details>
-<summary>Zoological Record</summary>
+<summary>Zoological Record - World's oldest continuing index of zoological literature and unofficial register of scientific names in zoology (closed source)</summary>
 
-**URL:** https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/zoological-record/ (not open)
+**URL:** https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/zoological-record/ 
 
 **What you can find:**
-The world’s largest index of zoological literature, founded in 1864 by the Zoological Society of London. The database is published electronically via Clarivate.
+The world’s largest index of zoological literature, founded in 1864 by the Zoological Society of London. 
+Most of the issues of The Zoological Record, published between 1870 and 1922, are available online at the Biodiversity Heritage Library. More recent issues are not available at open access to the public in a digitised image format.
+Since 2016 the database is published only electronically by Clarivate.
 
 **Why is it useful:**
 It serves as a global reference database for animal taxonomy, has indexed several thousand journal titles in over a hundred countries, and contains historical records dating back to the 19th century. Those that are no longer subject to copyright are also accessible via the BHL.
@@ -1792,12 +1792,6 @@ It serves as a global reference database for animal taxonomy, has indexed severa
 </details>
 
 </article>
-
-###### klären/angleichen: ASta
-- wir müssen die Formatierungen in allen Akkordions angleichen
-ohne Leerzeile
-
-- Titel der BHL etc erklärend ergänzen
 
 
 
