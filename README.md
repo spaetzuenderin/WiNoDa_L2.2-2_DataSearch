@@ -1485,7 +1485,6 @@ The Paleobiology Database (PBDB) is the global standard for paleontological rese
 **What you can find:** Archaeological image collections and visual documentation.
 
 **Why is it useful?**
-
 arkuBiD is particularly useful for teaching, comparative studies, and visual research. It provides access to curated image collections from archaeological contexts.
 
 </details>
@@ -1498,7 +1497,6 @@ arkuBiD is particularly useful for teaching, comparative studies, and visual res
 **What you can find:** Images, object records, monuments, and excavation documentation.
 
 **Why is it useful?**
-
 Besides serving as a repository, Arachne is a major source of visual documentation. Researchers can use it to explore archaeological objects and associated imagery in a structured way.
 
 </details>
@@ -1511,7 +1509,6 @@ Besides serving as a repository, Arachne is a major source of visual documentati
 **What you can find:** Archaeological and cultural heritage image collections.
 
 **Why is it useful?**
-
 Propylaeum_IMAGES offers access to image-based resources from various providers. It is especially useful when searching for visual material related to archaeological sites, objects, and heritage collections.
 
 </details>
@@ -1519,7 +1516,8 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 </article>
 
 ##### ergänzen: Karolin
-wirklich keine anderen Bilddatenbanken? nichtmal Wikimedia Commons / iNaturalist???
+ Wikimedia Commons 
+ iNaturalist???
 
 Disc 3D
 
