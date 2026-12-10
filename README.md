@@ -1709,9 +1709,10 @@ Museum portals provide access to detailed, institution-specific collection infor
 
 </article>
 
-##### klären
+##### klären - Karolin Todo
 - Winnie's Einleitungstext überarbeiten
 - es fehlt eine Art Disclaimer bei den Museen für die Auswahl. Ich bin sicher es gibt noch viel mehr, die hier nicht aufgezählt werden können...
+
 
 
 
@@ -4149,11 +4150,10 @@ Many of the forestry offices complied with the request, and the hand-completed f
 
 <!--- question: WiNoDa04005_0889b and WiNoDa04004_0873b  | license: CC BY 4.0 | authors: Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879 | yearFrom: 2026| contentType: Single Choice Set --->
 
-**As well as dragonflies, Susan is a big fan of brown bears and also grew up in southern Germany.** 
+As well as dragonflies, Susan is a big fan of brown bears and also grew up in southern Germany.
+She would therefore like to know where brown bears were found in Bavaria in the mid-19th century.
 
-**She would therefore like to know where brown bears were found in Bavaria in the mid-19th century.**
-
-**She asks you to search for the data set and answer the following question:**
+She asks you to search for the data set and answer the following question:
 
 ## **Which forestry office (location according to GADM) reported the brown bear (Ursus arctos)?**
 
