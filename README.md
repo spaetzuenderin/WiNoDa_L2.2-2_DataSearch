@@ -1,6 +1,6 @@
 <!--
 author:   Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879) and Karolin Heinle (MfN) (https://orcid.org/0009-0000-3409-4947)
-email:    asta.vonschroeder@dainst.de, alschwartz@gfbio.org, 
+email:    asta.vonschroeder@dainst.de, alschwartz@gfbio.org, karolin.heinle@mfn.berlin
 version: 1.0
 language: en
 narrator: English Female
