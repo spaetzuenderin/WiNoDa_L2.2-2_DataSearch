@@ -1978,7 +1978,10 @@ width="100%"-->
 
 
 
-### 2.2 Scenario-based Quizzes
+### 2.2 TODO Scenario-based Quizzes
+
+irgendeinen einleitenden Satz ergänzen
+
 #### 2.2.1 Scenario 1: Archaeology
 <article>
 <!---
@@ -3966,6 +3969,8 @@ data-text-failed="Not quite... Persistent identifiers only connect resources tha
 </article>
 
 ## TO-DO / WIP 6 – Practical exercises
+
+irgendeinen einleitenden Satz ergänzen und dafür den rest der Seite löschen
 
 - Independent search tasks
 - Reflection + comparison across systems
