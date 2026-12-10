@@ -1243,11 +1243,9 @@ In the following pages we will talk about the most common sources and their bene
 **URL:** [https://archaeologydataservice.ac.uk/](https://archaeologydataservice.ac.uk/)
 
 **What you can find:** 
-
 Archaeological datasets, excavation archives, reports, and grey literature.
 
 **Why is it useful?**
-
 ADS is one of the most established archaeological repositories. It provides long-term access to research data and excavation documentation and is often used as a reference source for archaeological datasets from the United Kingdom.
 
 </details>
@@ -1258,11 +1256,9 @@ ADS is one of the most established archaeological repositories. It provides long
 **URL:** [https://dans.knaw.nl/en/data-stations/archaeology](https://dans.knaw.nl/en/data-stations/archaeology)
 
 **What you can find:**
-
 Archaeological datasets and associated documentation.
 
 **Why is it useful?**
-
 DANS supports long-term preservation and sharing of research data. It offers access to archaeological datasets from the Netherlands and beyond.
 
 </details>
@@ -1275,7 +1271,6 @@ DANS supports long-term preservation and sharing of research data. It offers acc
 **What you can find:** Archaeological object records, images, monuments, excavation documentation, and related metadata.
 
 **Why is it useful?**
-
 Arachne provides access to a large collection of archaeological objects and visual documentation. It is particularly useful when searching for object-related information, images, and contextual information maintained by the German Archaeological Institute and its partners.
 
 </details>
@@ -1288,7 +1283,6 @@ Arachne provides access to a large collection of archaeological objects and visu
 **What you can find:** Archaeological datasets linked to places, objects, publications, and other resources.
 
 **Why is it useful?**
-
 Open Context emphasises FAIR and linked open data principles. It is particularly valuable when exploring relationships between datasets and connecting archaeological information across projects.
 
 </details>
@@ -1300,11 +1294,9 @@ Open Context emphasises FAIR and linked open data principles. It is particularly
 **URL:** [https://www.pangaea.de/](https://www.pangaea.de/)
 
 **What you can find:**
-
 You can find georeferenced datasets from Earth, environmental, biodiversity, and life sciences, including observational and experimental data with comprehensive metadata descripitions. 
 
 **Why is it useful?**
-
 PANGAEA provides FAIR and open access to curated research data, with datasets that can be cited using persistent DOIs. It is particularly useful for finding spatially and temporally referenced data from fields such as marine, polar, and environmental research. 
 
 
@@ -1316,11 +1308,9 @@ PANGAEA provides FAIR and open access to curated research data, with datasets th
 **URL:** [https://www.tdar.org/](https://www.tdar.org/)
 
 **What you can find:** 
-
 Archaeological datasets, documents, images, reports, and project archives.
 
 **Why is it useful?**
-
 tDAR provides access to a broad range of archaeological research outputs. It is especially useful for discovering project archives and grey literature from North American archaeology.
 
 </details>
