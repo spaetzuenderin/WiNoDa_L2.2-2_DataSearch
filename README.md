@@ -1549,8 +1549,12 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 
 </article>
 
-##### klären
+##### ergänzen: Karolin
 wirklich keine anderen Bilddatenbanken? nichtmal Wikimedia Commons / iNaturalist???
+
+Disc 3D
+
+sketchfab
 
 
 
