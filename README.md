@@ -1870,11 +1870,9 @@ Open Archaeology Data provides access to peer-reviewed archaeological data paper
 **URL:** [https://www.geonames.org/](https://www.geonames.org/)
 
 **What can you find?**
-
 Geographical names and locations for cities, countries, administrative units, natural features, populated places, and other geographic entities, together with coordinates and identifiers.
 
 **Why is it useful?**
-
 It provides persistent geographic identifiers and supports the standardization, geocoding, and linking of place-based data. GeoNames is a clear example of a Linked Data service.
 
 </details>
@@ -1937,11 +1935,9 @@ Wikidata can help researchers discover connections between archaeological resour
 **URL:** [https://whgazetteer.org/](https://whgazetteer.org/)
 
 **What can you find?**
-
 Historical and modern place names, geographic entities, variant names, spatial coordinates, time periods, and links between places and historical sources.
 
 **Why is it useful?**
-
 It is especially useful for resolving historical place names and connecting changing geographic entities across time and sources. WHG is also a strong example of a Linked Data service and a knowledge-graph-like gazetteer.
 
 </details>
