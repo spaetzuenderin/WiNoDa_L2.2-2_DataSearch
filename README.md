@@ -202,8 +202,8 @@ For completely new learning objectives within an existing topic, the sequential 
 Thus, the generic LOM-RDM remains a stable reference framework for the creation of disciplinary adaptations.
 
 
+>Schwartz, A. L. (2026). Learning Objectives Matrix for Object-Related Data in Natural Science Collections (LOM-NSC) (Version 1.0.0) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.24985419
 
->[PLATZHALTER: XXXX hier unsere LZM zitieren.]
 
 </details>
 
@@ -254,13 +254,6 @@ Thus, the generic LOM-RDM remains a stable reference framework for the creation 
 </details>
 
 </article>
-
-##### Hinweisliste
-
-- **Platzhalter:**
-  - [PLATZHALTER: XXXX hier unsere LZM zitieren.]
-
-
 
 
 ## Topic and setting
