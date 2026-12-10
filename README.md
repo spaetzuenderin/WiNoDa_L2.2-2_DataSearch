@@ -1760,7 +1760,7 @@ GeoRef supports searches for literature about specific rock formations, stratigr
 
 
 <details>
-<summary>Literature on the Conservation of Natural History Collections</summary>
+<summary>Literature on the Conservation of Natural History Collections (by Birger Neuhaus, MfN)</summary>
 
 **URL**: [https://www.marinespecies.org/kinorhyncha/conservation_literature.php?p=sources](https://www.marinespecies.org/kinorhyncha/conservation_literature.php?p=sources()
 
@@ -1779,7 +1779,7 @@ The database provides access to specialised literature on the history, preservat
 
 
 <details>
-<summary>Plazi Treatment Bank: Taxonomic Literature and Treatment Data</summary>
+<summary>Plazi Treatment Bank - Taxonomic Literature and Treatment Data</summary>
 
 **URL:** https://tb.plazi.org/GgServer/search
 
@@ -1835,8 +1835,10 @@ It serves as a global reference database for animal taxonomy, has indexed severa
 
 </article>
 
-###### klären/angleichen
+###### klären/angleichen: ASta
 - wir müssen die Formatierungen in allen Akkordions angleichen
+ohne Leerzeile
+
 - Titel der BHL etc erklärend ergänzen
 
 
