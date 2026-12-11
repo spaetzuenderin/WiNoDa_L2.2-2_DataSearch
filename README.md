@@ -4168,7 +4168,7 @@ LEGO® is a trademark of the LEGO Group, which does not sponsor or endorse this 
 We may use AI tools to assist with some or all of the following tasks as needed:
 
 - Planning course structure and content.
-- Creation and revision of teaching materials (e.g. slides, summaries, visualisations).
+- Creation and revision of teaching materials (e.g. slides, summaries, visualisations, LiaScript markdown).
 - Generation of exercises, quizzes or case studies.
 - Translations
 
