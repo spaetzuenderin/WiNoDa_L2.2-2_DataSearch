@@ -4135,9 +4135,7 @@ This course was created as part of
 
 ![CC BY icon](images/Attribution/by.png)<!-- width="10%"-->
 
-**Searching for object-related research data.** © 2026 by Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879) and Karolin Heinle (MfN) (https://orcid.org/0009-0000-3409-4947), all of whom are part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0.
-
-To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0.
+**Searching for object-related research data.** © 2026 by Dr. Asta von Schröder (DAI) (https://orcid.org/0009-0007-5852-771X) with Anna Lisa Schwartz (GFBio) (https://orcid.org/0000-0003-0391-3879) and Karolin Heinle (MfN) (https://orcid.org/0009-0000-3409-4947), all of whom are part of the WiNoDa Knowledge Lab. Licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0. (DOI forthcoming.)
 
 ---
 
@@ -4168,7 +4166,7 @@ LEGO® is a trademark of the LEGO Group, which does not sponsor or endorse this 
 We may use AI tools to assist with some or all of the following tasks as needed:
 
 - Planning course structure and content.
-- Creation and revision of teaching materials (e.g. slides, summaries, visualisations, LiaScript markdown).
+- Creation and revision of teaching materials (e.g. slides, summaries, visualisations).
 - Generation of exercises, quizzes or case studies.
 - Translations
 
