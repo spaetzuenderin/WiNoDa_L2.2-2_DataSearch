@@ -168,7 +168,7 @@ We also aimed to make the course engaging by including interactive material and 
 
 
 <details>
-<summary>Learning Objective Matrix on the Topic of Research Data Management (RDM)</summary>
+<summary>Learning Objective Matrix on the Topic of Research Data Management (LOM-RDM)</summary>
 
 The course creators of WiNoDa Knowledge lab used the **Learning Objective Matrix on the Topic of Research Data Management (RDM)** (from here on: LOM-RDM) as a basis for the creation of OER. 
 
@@ -180,7 +180,7 @@ Learning objectives from the LOM-RDM can be identified by their unique identifie
 </details>
 
 <details>
-<summary>WiNoDa specific adaptations</summary>
+<summary>WiNoDa specific adaptations (LOM-NSC)</summary>
 
 Where necessary and appropriate, the generic learning objectives of the LOM-RDM were **adapted to fit the specific needs of the WiNoDa community,** i.e. researchers, collection managers and other persons working with object-related data from natural science collections and the history of the Earth and humanity. Adapted learning objectives received a new ID.
 
