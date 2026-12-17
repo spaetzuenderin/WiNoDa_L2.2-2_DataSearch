@@ -1544,6 +1544,7 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 </details>
 
 <details>
+
 <summary> sumxxx </summary>
 **URL:** 
 **What you can find:** xxx
@@ -1552,6 +1553,7 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 
 
 <details>
+
 <summary>MorphoSource — a repository for 3D specimen data </summary>
 **URL:** https://www.morphosource.org/
 **What you can find:** 3D scans and models of scientific specimens and collection objects, including CT scans and surface models, with associated metadata.
