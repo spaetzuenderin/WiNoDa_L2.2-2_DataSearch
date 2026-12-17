@@ -1250,6 +1250,7 @@ ADS is one of the most established archaeological repositories. It provides long
 
 </details>
 
+
 <details>
 <summary>Dryad – Datasets from biology, ecology, evolution, and medicine</summary>
 
@@ -1278,10 +1279,8 @@ DANS supports long-term preservation and sharing of research data. It offers acc
 
 </details>
 
-
-
 <details>
-<summary>GFZ Data Services – Deutsches GeoForschungsZentrum, Helmholtz-Zentrum Potsdam>
+<summary>Dryad – Datasets from biology, ecology, evolution, and medicinGFZ Data Services – Deutsches GeoForschungsZentrum, Helmholtz-Zentrum Potsdam></summary>
 
 **URL:** [https://dataservices.gfz-potsdam.de/](https://dataservices.gfz-potsdam.de/)
 
