@@ -1250,26 +1250,20 @@ ADS is one of the most established archaeological repositories. It provides long
 
 </details>
 
-
 <details>
+<summary>ADS (Archaeology Data Service) - UK archaeological data</summary>
 
+**URL:** [https://archaeologydataservice.ac.uk/](https://archaeologydataservice.ac.uk/)
 
-<summary>Dryad – Datasets from biology, ecology, evolution, and medicine</summary>
-
-
-**URL:** [https://datadryad.org/](https://datadryad.org/)
-
-
-**What you can find:**
-
-
-Research datasets linked to published articles, mainly from biology, ecology, evolution, and medicine, but also from other fields. Each dataset comes with descriptive metadata and files.
+**What you can find:** 
+Archaeological datasets, excavation archives, reports, and grey literature.
 
 **Why is it useful?**
-
-Dryad curates and documents its datasets carefully and releases them under open licences. It is useful for finding the underlying data of published studies, especially in biodiversity and natural history research.
+ADS is one of the most established archaeological repositories. It provides long-term access to research data and excavation documentation and is often used as a reference source for archaeological datasets from the United Kingdom.
 
 </details>
+
+
 
 <details>
 <summary>DANS (Data Station Archaeology) - Dutch archaeological research data</summary>
