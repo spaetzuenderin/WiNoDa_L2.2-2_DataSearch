@@ -4254,9 +4254,33 @@ width="100%"-->
 
 ### Search for an Archaeopteryx specimen
 
-In the 19th century, the Bavarian government carried out a survey of selected vertebrates. To do this, a pre-printed questionnaire was sent to all forestry offices in existence at the time, asking them to record the relevant species on it.
+While preparing a study on Archaeopteryx specimens, you come across the following passage in the scientific literature:
+Nomenclature of Archaeopteryx: Misunderstandings and solution
+The generally accepted name Archaeopteryx lithographica von Meyer, 1861, for the ancient feathered birds from the Solnhofen limestones has been the subject of a number of nomenclatural analyses, terminating in two decisions by the International Commission on Zoological Nomenclature to conserve this name. Overlooked in these decisions was the determination of the type specimen for this binomen. A strong difference of opinion exists on whether the first found isolated feather impression or the London specimen of a feathered skeleton is the holotype. We conclude that the isolated feather impression (main slab in Berlin and counterslab in Munich) is the holotype of Archaeopteryx lithographica von Meyer, 1861. This isolated feather cannot be identified with certainty to any generic taxa and/or any specific taxa containing any of the Solnhofen feathered skeletons; hence the name Archaeopteryx lithographica would be a nomen dubium and cannot serve as the valid name for any generic or specific taxa containing the feathered skeletons. Resolution of this nomenclatural problem can be achieved by requesting the ICZN to set aside the isolated feather impression as the holotype and to declare the London specimen as the neotype, which we have done in a separate application to the ICZN.
+Source: Bühler, P. & Bock, W. J. (2002). Nomenclature of Archaeopteryx: Misunderstandings and solution. Journal für Ornithologie, 143, 269–286. https://doi.org/10.1046/j.1439-0361.2002.02006.x
 
-Many of the forestry offices complied with the request, and the hand-completed forms have been preserved in the Bavarian State Archives. The information has been transferred to a dataset and is now available to researchers.
+***A short introduction to type specimens***
+
+In zoological nomenclature, a holotype is the single name-bearing specimen designated in the original description of a species (or otherwise fixed under the rules of the ICZN).
+A neotype is a specimen subsequently designated as the name-bearing type when the original type material is lost, destroyed or otherwise requires replacement under the conditions of the ICZN Code. A neotype designation is subject to specific rules and must be formally accepted by the Commission when its plenary power is invoked.
+In this case, the authors argued that the isolated feather should no longer serve as the name-bearing type and proposed the London skeleton as a neotype.
+Task 1
+Check the ICZN decision
+Search the Biodiversity Heritage Library (BHL) for the application and the related decision. Was the application accepted? What did the ICZN decide about the neotype?
+https://www.biodiversitylibrary.org/
+Task 2 Find the neotype specimen.
+In Case 3390 (2007) and Opinion 2283 (2011) https://www.biodiversitylibrary.org/page/63436543#page/244/mode/1up , you found that the ICZN accepted the application. Now find the neotype specimen in GBIF and in the Natural History Museum, London collection database.
+There are many Archaeopteryx occurrences in GBIF. Use the metadata filter “Type status” to narrow down your search.
+•	What is the specimen’s catalogue number?
+•	What does the image in each database show: the fossil itself, a 3D scan, or a historical catalogue page?
+•	Compare the entries in GBIF and in the Museum's portal. How can you make sure that they are the same specimen?
+
+Task 3
+Find the scan of this specimen on DigiMorph.
+Use the specimen’s catalogue number to search for its scan on DigiMorph.
+
+
+
 
 </section>
 </article>
