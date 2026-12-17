@@ -1543,13 +1543,6 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 
 </details>
 
-<details>
-
-<summary> sumxxx </summary>
-**URL:** 
-**What you can find:** xxx
-**Why is it useful?** xxx
-</details> 
 
 
 <details>
@@ -1560,6 +1553,67 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 **Why is it useful?** MorphoSource lets users explore and access 3D digitisation of specimens from museums and research projects. Access conditions can vary by item.
 </details> 
 
+<details>
+
+<summary> Data DISC3D — a platform for 3D data from scientific collections </summary>
+**URL:** https://data.disc3d.org/
+**What you can find:**  3D data and models relating to scientific collections.
+**Why is it useful?** It provides a dedicated place to discover 3D digitisation of collection objects and complements collection portals that focus mainly on object records and images.
+</details>
+
+
+<details>
+
+<summary> Smithsonian 3D — 3D digitisation at the Smithsonian </summary>
+**URL:** https://3d.si.edu/
+**What you can find:** 3D models of objects from Smithsonian collections, including natural history specimens and cultural heritage objects.
+**Why is it useful?** The portal offers interactive ways to explore and view digitised objects, and some models can be downloaded.
+</details> 
+
+
+
+
+<details>
+<summary> xxx </summary>
+
+**URL:** xxx
+
+**What you can find:** xxx
+
+**Why is it useful?**xxx
+
+
+</details>
+
+
+
+
+<details>
+<summary> xxx </summary>
+
+**URL:** xxx
+
+**What you can find:** xxx
+
+**Why is it useful?**xxx
+
+
+</details>
+
+
+
+
+Sketchfab — a platform for sharing 3D models
+URL: https://sketchfab.com/
+What you can find: 3D models published by museums, universities, researchers, and other organisations.
+Why is it useful? Museum and research accounts use Sketchfab to present collection objects as interactive 3D models. Availability, metadata, and reuse permissions depend on the individual model.
+DigiMorph (Digital Morphology) — a digital archive of biological morphology
+URL: http://digimorph.org/
+What you can find: 3D visualisations and CT-based data of biological specimens, including vertebrates and fossils.
+Why is it useful? DigiMorph makes internal and external morphology available for online study, helping users examine features that may not be visible in standard photographs.
+
+
+For illustrations and other purposes, searches in Wikimedia Commons or the Biodiversity Heritage Library may also be useful; BHL is particularly rich in historical books and scientific illustrations.
 
 
 
@@ -1571,10 +1625,6 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 ##### ergänzen: Karolin
  Wikimedia Commons 
  iNaturalist???
-
-Disc 3D
-
-sketchfab
 
 
 
