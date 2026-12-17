@@ -704,7 +704,7 @@ license: CC BY 4.0 | authors: Asta v. Schröder (ORCID: https://orcid.org/0009-0
   <ul>
 <li>iDAI.objects/arachne (Archaeology): [https://arachne.dainst.org/](https://arachne.dainst.org/)</li>
 <li>PANGAEA (Earth and environmental sciences): [https://www.pangaea.de/](https://www.pangaea.de/)</li>
-<li>Dryad (Life sciences): [https://datadryad.org/](https://datadryad.org/)</li>
+<li> (Life sciences): [https://data.org/](https://datadryad.org/)</li>
   </ul>
 </li>
 </ul>
@@ -1275,6 +1275,19 @@ Archaeological datasets and associated documentation.
 
 **Why is it useful?**
 DANS supports long-term preservation and sharing of research data. It offers access to archaeological datasets from the Netherlands and beyond.
+
+</details>
+
+<details>
+<summary>GFZ Data Services – Deutsches GeoForschungsZentrum, Helmholtz-Zentrum Potsdam>
+
+**URL:** [https://dataservices.gfz-potsdam.de/](https://dataservices.gfz-potsdam.de/)
+
+**What you can find:** 
+Geoscientific datasets from the GFZ German Research Centre for Geosciences, for example in geomagnetism, seismology, geodesy, geochemistry, and remote sensing. Datasets receive DOIs and standardised metadata.
+
+**Why is it useful?**
+GFZ Data Services is a good example of a geoscience repository with persistent identifiers and structured metadata. It complements PANGAEA and is relevant for geological collections, where samples are only meaningful together with their context data.
 
 </details>
 
