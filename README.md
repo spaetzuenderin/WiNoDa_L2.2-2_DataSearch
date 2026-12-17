@@ -1627,20 +1627,11 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 
 
 
-
-</article>
-
-##### ergänzen: Karolin
- Wikimedia Commons 
- iNaturalist???
-
-
-
 #### 2.1.4 Where can I search for collection objects?
 <article>
 @AnitaH(```Where can I search for collection objects?```)
 
-@Winnie_(```Here is a list of resources where you can find data from natural history museums.```)
+@Winnie_(```Here is a list of resources where you can find data from natural history museums. We start with some important aggregators. Below we suggest some museums's portals where you can start your search, but of course there are many more.```)
 
 
 <details>
@@ -4230,6 +4221,42 @@ She asks you to search for the data set and answer the following question:
 
 [( )] Zwiesel
 
+
+</section>
+</article>
+
+</section>
+</article>
+
+
+### 6.3 Quiz - Scenario-based Exercise: Search for a Type Specimen
+<article>
+<!---
+style
+.lia-figure {
+  float: none !important;
+  max-width: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+--->
+
+<div style="display: flex; align-items: flex-start; gap: 1em;">
+<div style="flex: 0 0 30%; min-width: 0;">
+
+![Kai standing under a large question mark](images/Quiz-Kai.PNG)<!--
+
+width="100%"-->
+
+</div>
+
+<div class="persona--kai">
+
+### Search for an Archaeopteryx specimen
+
+In the 19th century, the Bavarian government carried out a survey of selected vertebrates. To do this, a pre-printed questionnaire was sent to all forestry offices in existence at the time, asking them to record the relevant species on it.
+
+Many of the forestry offices complied with the request, and the hand-completed forms have been preserved in the Bavarian State Archives. The information has been transferred to a dataset and is now available to researchers.
 
 </section>
 </article>
