@@ -1251,13 +1251,16 @@ ADS is one of the most established archaeological repositories. It provides long
 </details>
 
 <details>
+
 <summary>Dryad – Datasets from biology, ecology, evolution, and medicine</summary>
 
-**URL:** https://datadryad.org/  
+**URL:** [https://datadryad.org/](https://datadryad.org/)
 
-**What you can find:** Research datasets linked to published articles, mainly from biology, ecology, evolution, and medicine, but also from other fields. Each dataset comes with descriptive metadata and files.
+**What you can find:**
 
-**Why is it useful?**  
+Research datasets linked to published articles, mainly from biology, ecology, evolution, and medicine, but also from other fields. Each dataset comes with descriptive metadata and files.
+
+**Why is it useful?**
 
 Dryad curates and documents its datasets carefully and releases them under open licences. It is useful for finding the underlying data of published studies, especially in biodiversity and natural history research.
 
