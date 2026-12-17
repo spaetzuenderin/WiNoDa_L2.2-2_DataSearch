@@ -1235,7 +1235,7 @@ In the following pages we will talk about the most common sources and their bene
 <article>
 @AnitaH(```Which repositories are useful for my data research?```)
 
-@Winnie_(```The following repositories provide access to archaeological research data, documentation, object records, images, and project archives.```)
+@Winnie_(```The following is a small selection of repositories for research data, documentation, and project archives; collection-focused portals will be introduced later..```)
 
 <details>
 <summary>ADS (Archaeology Data Service) - UK archaeological data</summary>
@@ -1280,7 +1280,7 @@ DANS supports long-term preservation and sharing of research data. It offers acc
 </details>
 
 <details>
-<summary>Dryad – Datasets from biology, ecology, evolution, and medicinGFZ Data Services – Deutsches GeoForschungsZentrum, Helmholtz-Zentrum Potsdam></summary>
+<summary>GFZ Data Services – Deutsches GeoForschungsZentrum, Helmholtz-Zentrum Potsdam></summary>
 
 **URL:** [https://dataservices.gfz-potsdam.de/](https://dataservices.gfz-potsdam.de/)
 
@@ -1500,11 +1500,11 @@ The Paleobiology Database (PBDB) is the global standard for paleontological rese
 </article>
 
 
-#### 2.1.3 Image and collection databases
+#### 2.1.3 Image and 3D model databases
 <article>
-@AnitaH(```Which image and collection repositories are useful for my data research?```)
+@AnitaH(```Which image and 3D data repositories are useful for my research?```)
 
-@Winnie_(```The following image and collection repositories provide access to archaeological visual documentation, object records, and cultural heritage image collections.```)
+@Winnie_(```The following is a small selection of portals for finding images and 3D models of scientific collection objects. Many other resources are available; general collection portals are covered later.```)
 
 <details>
 <summary>arkuBiD - Archaeological image collections</summary>
@@ -1530,6 +1530,7 @@ Besides serving as a repository, Arachne is a major source of visual documentati
 
 </details>
 
+
 <details>
 <summary>Propylaeum_IMAGES - Archaeological/cultural heritage image collections</summary>
 
@@ -1541,6 +1542,27 @@ Besides serving as a repository, Arachne is a major source of visual documentati
 Propylaeum_IMAGES offers access to image-based resources from various providers. It is especially useful when searching for visual material related to archaeological sites, objects, and heritage collections.
 
 </details>
+
+<details>
+<summary> sumxxx </summary>
+**URL:** 
+**What you can find:** xxx
+**Why is it useful?** xxx
+</details> 
+
+
+<details>
+<summary>MorphoSource — a repository for 3D specimen data </summary>
+**URL:** https://www.morphosource.org/
+**What you can find:** 3D scans and models of scientific specimens and collection objects, including CT scans and surface models, with associated metadata.
+**Why is it useful?** MorphoSource lets users explore and access 3D digitisation of specimens from museums and research projects. Access conditions can vary by item.
+</details> 
+
+
+
+
+
+
 
 </article>
 
