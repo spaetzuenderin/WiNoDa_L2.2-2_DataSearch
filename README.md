@@ -1504,7 +1504,7 @@ The Paleobiology Database (PBDB) is the global standard for paleontological rese
 <article>
 @AnitaH(```Which image and 3D data repositories are useful for my research?```)
 
-@Winnie_(```The following is a small selection of portals for finding images and 3D models of scientific collection objects. Many other resources are available; general collection portals are covered later.```)
+@Winnie_(```The following is a small selection of portals for finding images and 3D models of scientific collection objects. Many other resources are available; general collection portals are covered later. For illustrations and other purposes, searches in Wikimedia Commons or the Biodiversity Heritage Library may also be useful; BHL is particularly rich in historical books and scientific illustrations.```)
 
 <details>
 <summary>arkuBiD - Archaeological image collections</summary>
@@ -1545,16 +1545,18 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 
 
 
-<details>
 
+<details>
 <summary>MorphoSource — a repository for 3D specimen data </summary>
 **URL:** https://www.morphosource.org/
 **What you can find:** 3D scans and models of scientific specimens and collection objects, including CT scans and surface models, with associated metadata.
 **Why is it useful?** MorphoSource lets users explore and access 3D digitisation of specimens from museums and research projects. Access conditions can vary by item.
 </details> 
 
-<details>
 
+
+
+<details>
 <summary> Data DISC3D — a platform for 3D data from scientific collections </summary>
 **URL:** https://data.disc3d.org/
 **What you can find:**  3D data and models relating to scientific collections.
@@ -1562,8 +1564,9 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 </details>
 
 
-<details>
 
+
+<details>
 <summary> Smithsonian 3D — 3D digitisation at the Smithsonian </summary>
 **URL:** https://3d.si.edu/
 **What you can find:** 3D models of objects from Smithsonian collections, including natural history specimens and cultural heritage objects.
@@ -1589,13 +1592,13 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 
 
 <details>
-<summary> xxx </summary>
+<summary> Sketchfab — a platform for sharing 3D models </summary>
 
-**URL:** xxx
+**URL:** https://sketchfab.com/
 
-**What you can find:** xxx
+**What you can find:** 3D models published by museums, universities, researchers, and other organisations.
 
-**Why is it useful?**xxx
+**Why is it useful?**Museum and research accounts use Sketchfab to present collection objects as interactive 3D models. Availability, metadata, and reuse permissions depend on the individual model. 
 
 
 </details>
@@ -1603,17 +1606,22 @@ Propylaeum_IMAGES offers access to image-based resources from various providers.
 
 
 
-Sketchfab — a platform for sharing 3D models
-URL: https://sketchfab.com/
-What you can find: 3D models published by museums, universities, researchers, and other organisations.
-Why is it useful? Museum and research accounts use Sketchfab to present collection objects as interactive 3D models. Availability, metadata, and reuse permissions depend on the individual model.
-DigiMorph (Digital Morphology) — a digital archive of biological morphology
-URL: http://digimorph.org/
-What you can find: 3D visualisations and CT-based data of biological specimens, including vertebrates and fossils.
-Why is it useful? DigiMorph makes internal and external morphology available for online study, helping users examine features that may not be visible in standard photographs.
+
+<details>
+<summary> DigiMorph (Digital Morphology) — a digital archive of biological morphology </summary>
+
+**URL:** http://digimorph.org/
+
+**What you can find:** 3D visualisations and CT-based data of biological specimens, including vertebrates and fossils.
+
+**Why is it useful?** DigiMorph makes internal and external morphology available for online study, helping users examine features that may not be visible in standard photographs.
 
 
-For illustrations and other purposes, searches in Wikimedia Commons or the Biodiversity Heritage Library may also be useful; BHL is particularly rich in historical books and scientific illustrations.
+
+</details>
+
+
+
 
 
 
